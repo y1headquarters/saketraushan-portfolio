@@ -480,3 +480,11 @@ a.c-card:hover .arrow { transform: rotate(-45deg); background: var(--accent); co
   .cursor-tag.c1 { top: 22%; left: 6%; }
   .cursor-tag.c2 { top: 70%; right: 8%; }
 }
+
+/* link to the portfolio template */
+.topright { display: flex; align-items: center; gap: 16px; }
+.tpl-link {
+  padding: 7px 12px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, .55);
+  font-weight: 500; transition: background .3s, color .3s;
+}
+.tpl-link:hover { background: #fff; color: #000; }
