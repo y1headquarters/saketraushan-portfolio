@@ -121,3 +121,4 @@ button.tun__pill-more:is(:hover, :focus-visible) { color: var(--n0); border-colo
 /* real company marks inside the tunnel pills */
 .tun__logo { border-radius: 25%; overflow: hidden; }
 .tun__logo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tun__logo img { border-radius: 25%; }
