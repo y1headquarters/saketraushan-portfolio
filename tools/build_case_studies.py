@@ -8,8 +8,8 @@ import html, json, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP = {"y1-financial-identity"}  # Y1 has its own hand-written page (work/y1.html)
-ORDER = ["y1", "raushco", "car-subscription", "contactless-retail", "customer-purchase-account"]
-TITLES = {"y1": "Y1 Card to Y1 Money"}
+ORDER = ["raushco", "car-subscription", "contactless-retail", "customer-purchase-account"]
+TITLES = {}
 
 e = lambda s: html.escape(str(s or ""), quote=True)
 
@@ -42,6 +42,8 @@ def section(i, s):
     bullets = (s.get("list") or []) + (s.get("findings") or [])
     if bullets:
         body += "<ul>" + "".join(f"<li>{e(b)}</li>" for b in bullets) + "</ul>"
+    if s.get("note"):
+        body += f'<p class="credit-note">{e(s["note"])} <a href="https://surbhisingh.me/" target="_blank" rel="noopener">surbhisingh.me ↗</a></p>'
     q = s.get("quote")
     quote = ""
     if q:

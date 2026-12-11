@@ -244,17 +244,17 @@
   "slug": "raushco",
   "name": "Y1 Money to Raushco",
   "client": "Raushco",
-  "years": "2026 – current",
+  "years": "2025 – current",
   "role": "Founder & CEO; brand, product, design and engineering",
   "tags": [
    "Fintech",
    "Rebrand",
    "iOS + Android"
   ],
-  "summary": "Y1 grew beyond a deposit app. I renamed it Raushco, built a brand for “the new private banking”, and rebuilt the apps natively for iOS and Android — without asking a single customer to start again.",
+  "summary": "From India’s bank deposit app to India’s first modern neo bank. I founded Y1 Money, grew it into Raushco, and rebuilt the brand and the apps without asking a single customer to start again.",
   "metric": {
-   "value": "8+",
-   "caption": "banking partners in one app"
+   "value": "₹2.5M+",
+   "caption": "in assets within eight months of launch"
   },
   "cover": "/assets/work/raushco-brand/envelope-front.webp",
   "tools": "Figma, SwiftUI, Jetpack Compose, Claude",
@@ -262,10 +262,10 @@
    {
     "id": "context",
     "heading": "Context",
-    "title": "A new name. A broader way to manage your finances.",
+    "title": "From India’s bank deposit app to India’s first modern neo bank",
     "body": [
-     "Y1 started as a deposit app. By 2026 customers were also asking for savings accounts, cards, gold and retirement — a banking relationship, not a single product. The name Y1 no longer described what we were building.",
-     "So Y1 became Raushco: one platform for everyday banking, savings and long-term wealth, through regulated partner banks. Raushco is a fintech company, not a bank."
+     "Y1 Money began as India’s bank deposit app: the simplest way to book a fixed or recurring deposit with higher-yield partner banks, insured up to ₹5 lakh by DICGC.",
+     "As customers grew, they asked for more — savings accounts, cards, gold, retirement. A banking relationship, not a single product. So Y1 Money became Raushco: one platform for everyday banking, savings and long-term wealth, through regulated partner banks. Raushco is a fintech company, not a bank."
     ],
     "cards": [
      {
@@ -288,6 +288,56 @@
     "images": []
    },
    {
+    "id": "y1money",
+    "heading": "Where it started",
+    "title": "Y1 Money — India’s bank deposit app",
+    "body": [
+     "The first product put the deposit first: banks and their rates up front, then how much, fixed or recurring, and which bank — with the real rate, yield and maturity amount on the booking screen.",
+     "It worked. Within eight months Y1 Money passed ₹2.5M in assets, and three months after launch it was selected for Shark Tank India Season 4, Round 1."
+    ],
+    "stats": [
+     {
+      "value": "2500+",
+      "caption": "app downloads"
+     },
+     {
+      "value": "₹2.5M+",
+      "caption": "assets within 8 months"
+     },
+     {
+      "value": "Round 1",
+      "caption": "Shark Tank India Season 4"
+     }
+    ],
+    "images": [
+     {
+      "src": "/assets/work/y1/v2-onboarding-1-deposit-app.webp",
+      "caption": "India’s bank deposit app"
+     },
+     {
+      "src": "/assets/work/y1/v2-home-fd.webp",
+      "caption": "Banks and rates up front"
+     },
+     {
+      "src": "/assets/work/y1/v2-deposit-keypad.webp",
+      "caption": "Amount first"
+     },
+     {
+      "src": "/assets/work/y1/v2-deposit-choose-bank.webp",
+      "caption": "Choose a bank"
+     },
+     {
+      "src": "/assets/work/y1/v2-fd-detail-999d-1L.webp",
+      "caption": "Book at the real rate"
+     },
+     {
+      "src": "/assets/work/y1/v2-onboarding-5-dicgc.webp",
+      "caption": "Why it’s safe"
+     }
+    ],
+    "note": "Y1 Money product design with Surbhi Singh."
+   },
+   {
     "id": "role",
     "heading": "My role",
     "title": "Founder, end to end",
@@ -295,6 +345,36 @@
      "I led the rebrand and the product: naming, identity and collateral, the app design, and building the native apps hands-on with AI — alongside partner integrations, App Store and Play releases, and the customer communication."
     ],
     "images": []
+   },
+   {
+    "id": "workshops",
+    "heading": "Workshops",
+    "title": "Design is a team sport",
+    "body": [
+     "Design is a team sport. At Y1, I translate business strategy into product roadmaps through cross-functional collaboration and close partnership with engineering. These are some of the design thinking workshops I led to tackle complex problems and shape product vision."
+    ],
+    "images": [
+     {
+      "src": "/assets/work/y1-financial-identity/workshop-customer-journey-map.webp",
+      "caption": "Customer journey mapping: visualising an end-to-end experience for the Y1 platform and with partners."
+     },
+     {
+      "src": "/assets/work/y1-financial-identity/workshop-purpose-positioning-placement.webp",
+      "caption": "Purpose, positioning, placement: a long-term cross-functional collaboration that aligned platform teams and enabled seamless product integration."
+     },
+     {
+      "src": "/assets/work/y1-financial-identity/workshop-functional-framework.webp",
+      "caption": "Functional framework: high-level functional flows and data elements mapped to help engineers build the data schemas and app framework."
+     },
+     {
+      "src": "/assets/work/y1-financial-identity/workshop-brand-architecture.webp",
+      "caption": "Brand architecture: mapping user flows and multi-step, cross-platform information architecture with engineers and PMs."
+     },
+     {
+      "src": "/assets/work/y1-financial-identity/workshop-diagnosis-insight-action.webp",
+      "caption": "Diagnosis, insight, action: diagnosing problems and identifying opportunities with the Y1 team."
+     }
+    ]
    },
    {
     "id": "brand",

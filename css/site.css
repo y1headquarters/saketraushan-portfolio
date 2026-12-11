@@ -528,3 +528,4 @@ blockquote.quote cite { display: block; margin-top: 14px; font-style: normal; fo
 .pillnav .cta:hover { background: var(--accent); }
 .funnel div:last-child { background: var(--accent); }
 .foot-cells i { background: var(--accent); }
+.credit-note { margin-top: 18px; font-size: 14px !important; color: #8c8c8c !important; } .credit-note a { text-decoration: underline; text-underline-offset: 3px; }
