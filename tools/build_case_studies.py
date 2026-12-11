@@ -44,6 +44,14 @@ def section(i, s):
         body += "<ul>" + "".join(f"<li>{e(b)}</li>" for b in bullets) + "</ul>"
     if s.get("note"):
         body += f'<p class="credit-note">{e(s["note"])} <a href="https://surbhisingh.me/" target="_blank" rel="noopener">surbhisingh.me ↗</a></p>'
+    if s.get("slipbook"):
+        srcs = json.dumps(s["slipbook"]).replace('"', "&quot;")
+        body += (f'<div class="slipbook rv" data-slipbook="{srcs}" tabindex="0" role="group" aria-label="Raushco deposit slip book — use arrow keys to flip">'
+                 '<div class="sb-stage"><div class="sb-book"><div class="sb-binding"></div></div></div>'
+                 '<div class="sb-ui"><button type="button" class="sb-prev" aria-label="Previous slip"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 11V3M3 7l4-4 4 4"/></svg></button>'
+                 '<span class="sb-count">01 / 18</span>'
+                 '<button type="button" class="sb-next" aria-label="Next slip"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 3v8M3 7l4 4 4-4"/></svg></button></div>'
+                 '<span class="sb-hint">Tap or swipe up to flip</span></div>')
     q = s.get("quote")
     quote = ""
     if q:
@@ -116,6 +124,7 @@ def page(p, nxt):
 </nav>
 <div class="lightbox" aria-hidden="true"><img alt=""></div>
 <script src="/js/site.js"></script>
+<script src="/js/slipbook.js"></script>
 </body>
 </html>
 """

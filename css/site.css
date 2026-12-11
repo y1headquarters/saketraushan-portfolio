@@ -529,3 +529,33 @@ blockquote.quote cite { display: block; margin-top: 14px; font-style: normal; fo
 .funnel div:last-child { background: var(--accent); }
 .foot-cells i { background: var(--accent); }
 .credit-note { margin-top: 18px; font-size: 14px !important; color: #8c8c8c !important; } .credit-note a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- 3D deposit-slip book ---------- */
+.slipbook { --rx: 18deg; --ry: 0deg; position: relative; margin: 32px 0 8px; padding: 46% 0 0; outline: none; user-select: none; -webkit-user-select: none; }
+.slipbook:focus-visible .sb-book { outline: 2px solid var(--accent); outline-offset: 10px; }
+.sb-stage { position: absolute; left: 4%; right: 4%; bottom: 64px; aspect-ratio: 2 / 1; perspective: 2200px; perspective-origin: 50% 20%; }
+.sb-book { position: absolute; inset: 0; transform-style: preserve-3d; transform: rotateX(var(--rx)) rotateY(var(--ry)); transition: transform .6s cubic-bezier(.22,1,.36,1); cursor: pointer; touch-action: pan-y; }
+.sb-book::before { content: ""; position: absolute; left: 2%; right: 2%; top: 100%; height: 40px; background: radial-gradient(50% 100% at 50% 0, rgba(16,16,40,.28), transparent 70%); transform: translateZ(-40px); filter: blur(6px); }
+.sb-binding { position: absolute; left: -1.5%; right: -1.5%; top: -14px; height: 18px; border-radius: 6px; background: linear-gradient(#2d2c38, #18171f); box-shadow: 0 4px 10px rgba(0,0,0,.25); transform: translateZ(14px); z-index: 400; }
+.sb-binding::after { content: ""; position: absolute; left: 3%; right: 3%; top: 7px; height: 4px; background: repeating-linear-gradient(90deg, #6f6d80 0 6px, transparent 6px 16px); border-radius: 2px; opacity: .8; }
+.sb-leaf { position: absolute; inset: 0; transform-origin: 50% 0; transform-style: preserve-3d; transform: translateZ(calc(var(--d, 0) * -2.2px)) translateY(calc(var(--d, 0) * 1.6px)); transition: transform 1s cubic-bezier(.3,.72,.2,1), box-shadow .6s; will-change: transform; }
+.sb-leaf.is-flipped { transform: translateZ(calc(var(--d, 0) * 1.4px)) rotateX(168deg); }
+.sb-face { position: absolute; inset: 0; border-radius: 6px; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: #f5f4fb; box-shadow: 0 1px 0 rgba(0,0,0,.06), 0 10px 24px -14px rgba(20,20,60,.35); }
+.sb-front img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+.sb-front::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 10px; background: repeating-linear-gradient(90deg, rgba(0,0,0,.18) 0 2px, transparent 2px 7px); opacity: .5; }
+.sb-back { transform: rotateX(180deg); background: linear-gradient(#ecebf6, #e2e1ef); display: grid; place-items: center; }
+.sb-back span { width: 44px; height: 44px; border-radius: 10px; background: url(/assets/logos/raushco-mark.png) center / cover; opacity: .18; }
+@media (hover: hover) { .sb-leaf:not(.is-flipped):hover { transform: translateZ(calc(var(--d, 0) * -2.2px)) rotateX(-6deg); } }
+.sb-ui { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: center; align-items: center; gap: 14px; }
+.sb-ui button { width: 42px; height: 42px; border-radius: 10px; border: 1px solid #e9e9e9; background: #fff; display: grid; place-items: center; cursor: pointer; transition: background .3s, border-color .3s, opacity .3s; }
+.sb-ui button:hover { border-color: #dadada; }
+.sb-ui button:disabled { opacity: .35; cursor: default; }
+.sb-count { font-family: var(--mono); font-size: 12px; font-weight: 300; letter-spacing: .04em; color: #757575; min-width: 64px; text-align: center; }
+.sb-hint { position: absolute; right: 0; bottom: 12px; font-family: var(--mono); font-size: 11px; font-weight: 300; text-transform: uppercase; letter-spacing: .04em; color: #a9a9a9; }
+@media (max-width: 640px) { .slipbook { padding-top: 58%; } .sb-hint { display: none; } }
+@media (prefers-reduced-motion: reduce) { .sb-leaf, .sb-book { transition: none; } }
+/* slip book: flipped slips stand up past the binding, then fall away */
+.slipbook { padding-top: calc(64% + 70px); }
+.sb-leaf.is-flipped { transform: rotateX(104deg); opacity: 1; transition: transform 1s cubic-bezier(.3,.72,.2,1), opacity .35s ease .55s; }
+.sb-leaf.is-flipped.is-gone { opacity: 0; }
+@media (max-width: 640px) { .slipbook { padding-top: calc(70% + 70px); } }
