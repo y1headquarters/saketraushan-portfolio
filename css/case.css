@@ -222,14 +222,12 @@ h1 { font-family: var(--serif); font-weight: 700; letter-spacing: -.022em; font-
 .collection { letter-spacing: -.015em; font-variation-settings: "opsz" 36; }
 .statrow b, .next b, blockquote { font-family: var(--serif); }
 
-/* collapsed rail: hovering it opens the full sidebar over the page, like the reference */
+/* reference behaviour: the rail is the default; hovering it expands the sidebar to 322px and
+   pushes the article across (handled in case.js by lifting .side-collapsed while hovered) */
+:root { --side: 322px; }
 @media (min-width: 901px) {
-  body.side-collapsed .side:hover .side-full,
-  body.side-collapsed .side:focus-within .side-full { opacity: 1; pointer-events: auto; background: var(--page); box-shadow: 12px 0 40px -16px rgba(0,0,0,.18); transition: opacity .25s .08s; }
-  body.side-collapsed .side:hover .side-rail,
-  body.side-collapsed .side:focus-within .side-rail { opacity: 0; pointer-events: none; }
-  body.side-collapsed .side:hover .side-toggle { z-index: 3; }
   .side-full { z-index: 2; }
+  .side-full, .side-rail { transition: opacity .28s ease; }
 }
 
 /* "Get in touch with Saket Raushan": pinned top-right, appears once you start reading */

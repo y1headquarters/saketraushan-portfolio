@@ -9,7 +9,7 @@
   const toggle = $('.side-toggle');
   let collapsed = false;
   let saved = null; try { saved = localStorage.getItem('case-side'); } catch (e) {}
-  collapsed = saved ? saved === 'collapsed' : innerWidth < 1300;
+  collapsed = saved !== 'open'; // rail by default at every desktop width, like the reference
   const ICON_SIDE = toggle.innerHTML;
   const ICON_MENU = '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h14M3 10h14M3 14h14"/></svg>';
   const apply = () => {
@@ -27,6 +27,18 @@
   $$('.side-full a').forEach((a) => a.addEventListener('click', () => { if (mobile()) { document.body.classList.remove('side-open'); apply(); } }));
   addEventListener('resize', apply);
   apply();
+
+  /* hover (or keyboard focus) on the rail expands the sidebar and pushes the article; leaving collapses it */
+  const side = $('.side'); let peekT;
+  const peek = (on) => {
+    if (mobile() || !collapsed) return;
+    clearTimeout(peekT);
+    peekT = setTimeout(() => document.body.classList.toggle('side-collapsed', !on), on ? 60 : 200);
+  };
+  side.addEventListener('mouseenter', () => peek(true));
+  side.addEventListener('mouseleave', () => peek(false));
+  side.addEventListener('focusin', () => peek(true));
+  side.addEventListener('focusout', (e) => { if (!side.contains(e.relatedTarget)) peek(false); });
 
   /* highlight the section being read */
   const links = $$('.nav-link[data-spy]');
