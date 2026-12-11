@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Work — Saket Raushan</title>
+  <meta name="description" content="All projects by Saket Raushan: fintech, mobility and retail products, from Raushco and Y1 to work at Nagarro.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&family=Geist+Mono:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #000; --fg: #fff; --muted: #6e6a65; --muted-2: #7c7873; --line: #1c1b1a; --line-2: #2a2927; --or: #ff5900; --pad: 100px; --header-h: 60px; }
+    @media (max-width: 1100px) { :root { --pad: 40px; } }
+    @media (max-width: 640px) { :root { --pad: 20px; } }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased; }
+    body { background: var(--bg); color: var(--fg); font-family: "PP Neue Montreal", "Inter Tight", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 14px; line-height: 20px; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    :focus-visible { outline: 2px solid var(--or); outline-offset: 3px; }
+
+    header { position: sticky; top: 0; z-index: 20; height: var(--header-h); display: flex; align-items: center; justify-content: space-between; padding: 0 var(--pad); background: linear-gradient(#000 60%, rgba(0,0,0,0)); }
+    header .name { font-size: 18px; font-weight: 500; line-height: 24px; display: inline-flex; align-items: center; gap: 10px; }
+    header .name i { width: 22px; height: 22px; border-radius: 6px; background: var(--or); display: grid; place-items: center; }
+    header nav { display: flex; gap: 36px; }
+    header nav a { color: rgba(255,255,255,.6); transition: color .2s; }
+    header nav a:hover, header nav a[aria-current] { color: #fff; }
+
+    .intro { padding: 80px var(--pad) 0; max-width: calc(680px + var(--pad)); }
+    .intro p { font-size: 32px; line-height: 36px; letter-spacing: -.01em; }
+    .intro p + p { margin-top: 16px; color: var(--muted); }
+    .intro .w { display: inline-block; opacity: 0; transform: translateY(10px); filter: blur(6px); transition: opacity .6s, transform .7s cubic-bezier(.22,1,.36,1), filter .6s; transition-delay: calc(var(--k) * 22ms); }
+    .ready .intro .w { opacity: 1; transform: none; filter: none; }
+
+    .table-wrap { padding: 196px var(--pad) 140px; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+    col.c1 { width: 24%; } col.c2 { width: 43.9%; } col.c3 { width: 17.8%; } col.c4 { width: 10.7%; } col.c5 { width: 3.6%; }
+    th { position: sticky; top: var(--header-h); z-index: 5; background: #000; text-align: left; font-weight: 400; color: var(--muted); padding: 24px 12px 12px 0; border-bottom: 1px solid var(--line-2); }
+    th:last-child, td:last-child { text-align: right; padding-right: 0; }
+    td { vertical-align: top; padding: 20px 12px 20px 0; color: var(--muted); border-bottom: 1px solid var(--line); }
+    td.b { color: #fff; font-weight: 500; }
+    tr.row { transition: opacity .3s; }
+    tr.row[hidden] { display: none; }
+    tbody:hover tr.row:not(:hover) td { color: #4a4744; }
+    tbody:hover tr.row:not(:hover) td.b { color: #8a8682; }
+    .proj a { color: #fff; }
+    .proj .more { color: var(--muted); margin-left: 6px; white-space: nowrap; transition: color .2s; }
+    .proj a:hover .more { color: #fff; }
+    .proj .more::after { content: " ›"; }
+    .proj .soon { margin-left: 6px; font-family: "Geist Mono", monospace; font-size: 11px; font-weight: 300; text-transform: uppercase; letter-spacing: .02em; color: var(--or); }
+    .thumbs { display: flex; gap: 8px; margin-top: 16px; flex-wrap: wrap; }
+    .thumbs a, .thumbs span { display: block; width: 86px; height: 48px; overflow: hidden; background: #111; border-radius: 2px; }
+    .thumbs img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s cubic-bezier(.22,1,.36,1), opacity .3s; }
+    .thumbs a:hover img { transform: scale(1.06); }
+    .thumbs .tall { width: 48px; }
+    body.compact .thumbs { display: none; }
+    .empty { padding: 40px 0; color: var(--muted); display: none; }
+
+    .bar { position: fixed; z-index: 30; left: 0; right: 0; bottom: 0; height: 52px; display: flex; align-items: center; justify-content: space-between; padding: 0 var(--pad); background: rgba(0,0,0,.86); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid var(--line); }
+    .bar label { display: flex; align-items: center; gap: 10px; color: var(--muted); flex: 1; max-width: 420px; }
+    .bar input { flex: 1; background: none; border: 0; outline: 0; color: #fff; font: inherit; }
+    .bar input::placeholder { color: var(--muted); }
+    .bar button { display: inline-flex; align-items: center; gap: 8px; background: none; border: 0; color: var(--muted); font: inherit; cursor: pointer; transition: color .2s; }
+    .bar button:hover { color: #fff; }
+
+    footer { padding: 48px var(--pad) 90px; display: grid; grid-template-columns: 1fr auto auto; gap: 120px; color: var(--muted-2); line-height: 24px; border-top: 1px solid var(--line); }
+    footer a:hover { color: #fff; }
+    footer .copy { grid-column: 1 / -1; font-size: 12px; line-height: 20px; margin-top: 30px; }
+    footer .col { display: flex; flex-direction: column; }
+
+    @media (max-width: 900px) {
+      col.c3, col.c4, th.h3, th.h4, td.s, td.l { display: none; }
+      col.c1 { width: 32%; } col.c2 { width: 54%; } col.c5 { width: 14%; }
+      footer { grid-template-columns: 1fr 1fr; gap: 30px; }
+    }
+    @media (max-width: 640px) {
+      .intro { padding-top: 48px; } .intro p { font-size: 24px; line-height: 28px; }
+      .table-wrap { padding-top: 100px; }
+      header nav { gap: 20px; }
+      td.b { font-size: 13px; }
+      footer { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { .intro .w { transition: none; opacity: 1; transform: none; filter: none; } }
+  </style>
+</head>
+<body>
+<header>
+  <a class="name" href="/"><i><svg width="14" height="14" viewBox="0 0 32 32"><g fill="#fff"><rect x="12.23" y="5.85" width="11.8" height="3.3" rx="1.1"/><rect x="7.98" y="10.1" width="3.3" height="3.3" rx="1.1"/><rect x="12.23" y="14.35" width="7.55" height="3.3" rx="1.1"/><rect x="20.73" y="18.6" width="3.3" height="3.3" rx="1.1"/><rect x="7.98" y="22.85" width="11.8" height="3.3" rx="1.1"/></g></svg></i>Saket Raushan</a>
+  <nav><a href="/">Home</a><a href="/work/" aria-current="page">Work</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
+</header>
+
+<section class="intro" aria-label="Introduction">
+  <p data-split>Over ten years building products people trust with their money and their time.</p>
+  <p data-split>From India's bank deposit app to car subscriptions and contactless retail — founder work at Raushco and Y1, and product design at Samsung R&amp;D and Nagarro.</p>
+</section>
+
+<section class="table-wrap" aria-label="All projects">
+  <table>
+    <colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup>
+    <thead><tr><th>Brand</th><th>Project</th><th class="h3">Sector</th><th class="h4">Location</th><th>Year</th></tr></thead>
+    <tbody>
+      <tr class="row">
+        <td class="b">Raushco</td>
+        <td class="proj"><span style="color:#fff">Deposits, FD-backed cards &amp; NPS app</span><span class="soon">Case study soon</span>
+          <div class="thumbs"><span class="tall"><img src="/assets/work/raushco/7-onboarding-welcome.webp" alt="" loading="lazy"></span><span class="tall"><img src="/assets/work/raushco/1-home.webp" alt="" loading="lazy"></span><span class="tall"><img src="/assets/work/raushco/5-cards.webp" alt="" loading="lazy"></span><span class="tall"><img src="/assets/work/raushco/3-deposit.webp" alt="" loading="lazy"></span><span><img src="/assets/work/raushco/feature-graphic.webp" alt="" loading="lazy"></span></div></td>
+        <td class="s">Fintech</td><td class="l">India</td><td>2026</td>
+      </tr>
+      <tr class="row">
+        <td class="b">Y1</td>
+        <td class="proj"><a href="/work/y1.html">Y1 Card to Y1 Money<span class="more">Read more</span></a>
+          <div class="thumbs"><a href="/work/y1.html"><img src="/assets/tiles/w-y1-before-after.webp" alt="" loading="lazy"></a><a href="/work/y1.html"><img src="/assets/tiles/w-y1-deposit.webp" alt="" loading="lazy"></a><a href="/work/y1.html"><img src="/assets/tiles/w-y1-onboarding.webp" alt="" loading="lazy"></a><a href="/work/y1.html"><img src="/assets/tiles/w-jini.webp" alt="" loading="lazy"></a><a href="/work/y1.html"><img src="/assets/tiles/w-kyc.webp" alt="" loading="lazy"></a></div></td>
+        <td class="s">Fintech</td><td class="l">India</td><td>2025</td>
+      </tr>
+      <tr class="row">
+        <td class="b">Maruti Suzuki Subscribe</td>
+        <td class="proj"><a href="/work/car-subscription.html">Car subscription &amp; peer rental platform<span class="more">Read more</span></a>
+          <div class="thumbs"><a href="/work/car-subscription.html"><img src="/assets/work/car-subscription/home-card.webp" alt="" loading="lazy"></a><a href="/work/car-subscription.html"><img src="/assets/work/car-subscription/cover.webp" alt="" loading="lazy"></a><a href="/work/car-subscription.html"><img src="/assets/work/car-subscription/ui-01.webp" alt="" loading="lazy"></a><a href="/work/car-subscription.html"><img src="/assets/work/car-subscription/ui-02.webp" alt="" loading="lazy"></a><a href="/work/car-subscription.html"><img src="/assets/work/car-subscription/impact.webp" alt="" loading="lazy"></a></div></td>
+        <td class="s">Automobile &amp; Mobility</td><td class="l">India</td><td data-year-unknown>—</td>
+      </tr>
+      <tr class="row">
+        <td class="b">Nagarro</td>
+        <td class="proj"><a href="/work/contactless-retail.html">Contactless in-store shopping<span class="more">Read more</span></a>
+          <div class="thumbs"><a href="/work/contactless-retail.html"><img src="/assets/work/contactless-retail/home-card.webp" alt="" loading="lazy"></a><a href="/work/contactless-retail.html"><img src="/assets/work/contactless-retail/cover.webp" alt="" loading="lazy"></a></div></td>
+        <td class="s">Retail</td><td class="l">India</td><td data-year-unknown>—</td>
+      </tr>
+      <tr class="row">
+        <td class="b">Nagarro</td>
+        <td class="proj"><a href="/work/customer-purchase-account.html">Customer purchase &amp; account platform<span class="more">Read more</span></a>
+          <div class="thumbs"><a href="/work/customer-purchase-account.html"><img src="/assets/work/customer-purchase-account/cover.webp" alt="" loading="lazy"></a><a href="/work/customer-purchase-account.html"><img src="/assets/work/customer-purchase-account/impact-homepage.webp" alt="" loading="lazy"></a><a href="/work/customer-purchase-account.html"><img src="/assets/work/customer-purchase-account/proto-product-details.webp" alt="" loading="lazy"></a><a href="/work/customer-purchase-account.html"><img src="/assets/work/customer-purchase-account/design-system-01.webp" alt="" loading="lazy"></a></div></td>
+        <td class="s">Retail &amp; B2B</td><td class="l">India</td><td data-year-unknown>—</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="empty">No projects match that filter.</p>
+</section>
+
+<footer>
+  <div class="col"><a href="/">Home</a><a href="/work/">Work</a><a href="/#about">About</a><a href="/#contact">Contact</a><a href="/template/">Portfolio template</a></div>
+  <div class="col"><a href="mailto:saketraushan2208@gmail.com">Email</a><a href="https://www.raushco.com" target="_blank" rel="noopener">Raushco</a></div>
+  <div></div>
+  <p class="copy">©<span data-year>2026</span> Saket Raushan</p>
+</footer>
+
+<div class="bar" role="search">
+  <label><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/></svg><input type="search" placeholder="Filter…" aria-label="Filter projects"></label>
+  <button type="button" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4h12M2 8h12M2 12h12"/></svg><span>View</span></button>
+</div>
+
+<script>
+(() => {
+  // intro words blur in
+  let k = 0;
+  document.querySelectorAll('[data-split]').forEach((p) => {
+    const words = p.textContent.trim().split(/\s+/); p.textContent = '';
+    words.forEach((w, i) => { const s = document.createElement('span'); s.className = 'w'; s.style.setProperty('--k', k++); s.textContent = w; p.append(s); if (i < words.length - 1) p.append(' '); });
+  });
+  requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.add('ready')));
+  // filter
+  const input = document.querySelector('.bar input'), rows = [...document.querySelectorAll('tr.row')], empty = document.querySelector('.empty');
+  input.addEventListener('input', () => {
+    const q = input.value.trim().toLowerCase(); let n = 0;
+    rows.forEach((r) => { const hit = !q || r.textContent.toLowerCase().includes(q); r.hidden = !hit; n += hit; });
+    empty.style.display = n ? 'none' : 'block';
+  });
+  addEventListener('keydown', (e) => { if (e.key === '/' && document.activeElement !== input) { e.preventDefault(); input.focus(); } });
+  // view toggle: with images / compact list
+  const btn = document.querySelector('.bar button');
+  btn.addEventListener('click', () => { const on = document.body.classList.toggle('compact'); btn.setAttribute('aria-pressed', on); });
+  document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+})();
+</script>
+</body>
+</html>
