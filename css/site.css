@@ -492,7 +492,7 @@ a.c-card:hover .arrow { transform: rotate(-45deg); background: var(--accent); co
 /* =========================================================
    2026-12-11: case studies aligned with the homepage system
    ========================================================= */
-@font-face { font-family: "PP Neue Montreal"; src: url("/assets/fonts/PPNeueMontreal-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+/* enable when the licensed files are in /assets/fonts/: @font-face { font-family: "PP Neue Montreal"; src: url("/assets/fonts/PPNeueMontreal-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; } */
 :root {
   --bg: #fbfbf9; --bg-2: #f4f4f4; --card: #ffffff; --ink: #101010; --ink-2: #4a4a4a; --muted: #757575; --line: #e9e9e9;
   --accent: #ff5900;

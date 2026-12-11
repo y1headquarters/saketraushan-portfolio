@@ -1,6 +1,6 @@
 /* saketraushan.com — shared foundations (tokens follow the reference design spec) */
-@font-face { font-family: "PP Neue Montreal"; src: url("/assets/fonts/PPNeueMontreal-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
-@font-face { font-family: "PP Neue Montreal"; src: url("/assets/fonts/PPNeueMontreal-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+/* enable when the licensed files are in /assets/fonts/: @font-face { font-family: "PP Neue Montreal"; src: url("/assets/fonts/PPNeueMontreal-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; } */
+/* enable when the licensed files are in /assets/fonts/: @font-face { font-family: "PP Neue Montreal"; src: url("/assets/fonts/PPNeueMontreal-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; } */
 :root {
   --r-frame: 32px; --r-surface: 16px; --r-surface-sm: 12px; --r-inset: 8px; --r-control: 8px; --r-control-sm: 6px; --r-badge: 6px; --r-dock: 16px; --r-dock-item: 10px;
   --n0: #fff; --n100: #f4f4f4; --n200: #dadada; --n300: #b9b9b9; --n400: #a9a9a9; --n500: #8c8c8c; --n600: #757575; --n700: #3d3c3c; --n800: #2a2a2a; --n900: #02060a;
