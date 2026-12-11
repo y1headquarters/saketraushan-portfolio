@@ -8,7 +8,8 @@
   /* sidebar collapse (desktop) / drawer (mobile) */
   const toggle = $('.side-toggle');
   let collapsed = false;
-  try { collapsed = localStorage.getItem('case-side') === 'collapsed'; } catch (e) {}
+  let saved = null; try { saved = localStorage.getItem('case-side'); } catch (e) {}
+  collapsed = saved ? saved === 'collapsed' : innerWidth < 1300;
   const ICON_SIDE = toggle.innerHTML;
   const ICON_MENU = '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h14M3 10h14M3 14h14"/></svg>';
   const apply = () => {
@@ -22,6 +23,7 @@
     else { collapsed = !collapsed; try { localStorage.setItem('case-side', collapsed ? 'collapsed' : 'open'); } catch (e) {} }
     apply();
   });
+  const rs = $('.rail-search'); if (rs) rs.addEventListener('click', () => { collapsed = false; try { localStorage.setItem('case-side', 'open'); } catch (e) {} apply(); });
   $$('.side-full a').forEach((a) => a.addEventListener('click', () => { if (mobile()) { document.body.classList.remove('side-open'); apply(); } }));
   addEventListener('resize', apply);
   apply();

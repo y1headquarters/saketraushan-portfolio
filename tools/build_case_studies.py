@@ -97,10 +97,12 @@ def sidebar(cur, by):
     <a class="nav-all" href="/work/">{grid}All projects</a>
     <div class="side-foot"><a href="/">Home</a><a href="/assets/saket-raushan-resume.pdf" target="_blank" rel="noopener">Resume</a></div>
   </div>
-  <div class="side-rail" aria-hidden="true">
-    <a class="brand-mark" href="/" tabindex="-1">{MARK}</a>
-    <div class="rail-lines">{''.join('<i></i>' for _ in cur['sections'][:9])}</div>
-    <a class="rail-all" href="/work/" tabindex="-1">{grid}</a>
+  <div class="side-rail">
+    <a class="brand-mark" href="/" aria-label="Home">{MARK}</a>
+    <div class="rail-mid"><div class="rail-lines" aria-hidden="true">{''.join('<i></i>' for _ in cur['sections'][:5])}</div>
+    <a class="rail-all" href="/work/" aria-label="All projects">{grid}</a></div>
+    <button class="rail-search" type="button" aria-label="Show chapters"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg></button>
+    <span class="rail-div" aria-hidden="true"></span>
   </div>
   <button class="side-toggle" type="button" aria-label="Collapse sidebar" aria-expanded="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3v12M15 9H6m3-4L5 9l4 4"/></svg></button>
 </aside>"""
@@ -146,9 +148,8 @@ def page(p, by, nxt):
       <span class="share">Share <a href="{e(share_x)}" target="_blank" rel="noopener" aria-label="Share on X"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M12.2 1.5h2.2l-4.8 5.5 5.6 7.5h-4.4L7.4 10l-3.9 4.5H1.3l5.1-5.9L1 1.5h4.5l3.1 4.1zm-.8 11.7h1.2L4.7 2.7H3.4z"/></svg></a><a href="{e(share_in)}" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 1.5h12a.5.5 0 0 1 .5.5v12a.5.5 0 0 1-.5.5H2a.5.5 0 0 1-.5-.5V2a.5.5 0 0 1 .5-.5zm2.3 5V12h1.8V6.5zm.9-2.8a1 1 0 1 0 0 2.1 1 1 0 0 0 0-2.1zM7.4 6.5V12h1.8V9.3c0-.8.2-1.4 1.1-1.4.8 0 .9.7.9 1.4V12H13V9c0-1.6-.4-2.7-2.2-2.7-.9 0-1.5.5-1.7.9V6.5z"/></svg></a></span>
     </div>
     <div class="callout">
-      <div class="tags">{tags}</div>
-      <p class="callout-title">{e(p.get('summary'))}</p>
-      <div class="facts">{meta_html}</div>
+      <p class="callout-title">{e(p.get('client'))} · {e(p.get('years') or (p.get('tags') or [''])[0])}</p>
+      <p class="callout-text">{e(p.get('summary'))}</p>
       <a class="btn" href="/#contact">Get in touch</a>
     </div>
     {cover}
