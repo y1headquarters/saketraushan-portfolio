@@ -31,3 +31,18 @@
   .trusted .trusted__track { flex-wrap: wrap; justify-content: center; animation: none; }
   .trusted .trusted__track[aria-hidden="true"] { display: none; }
 }
+
+/* real company logos, rendered as uniform grey marks */
+.trusted .tl { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 120px; height: 56px; color: #8b8b87; }
+.trusted .tl img { display: block; filter: grayscale(1) brightness(0); opacity: .55; }
+.trusted .tl.tl-col { flex-direction: column; gap: 4px; }
+.trusted .tl small { font-family: var(--font-mono); font-size: 8.5px; font-weight: 400; letter-spacing: .06em; text-transform: uppercase; opacity: .9; }
+.trusted .tl b { font-size: 17px; font-weight: 500; letter-spacing: -.02em; color: #77776f; }
+.trusted .tl-mark { width: 22px; height: 22px; }
+.trusted .tl-y1 { height: 26px; width: auto; }
+.trusted .tl-raushco { width: 110px; height: auto; }
+.trusted .tl-nagarro { width: 104px; height: auto; }
+.trusted .tl-samsung { width: 100px; height: auto; }
+.trusted .tl-maruti { width: 96px; height: auto; }
+.trusted .tl-landmark { width: 108px; height: auto; }
+@media (width <= 640px) { .trusted .tl { width: 100px; height: 46px; } .trusted .tl-nagarro, .trusted .tl-samsung, .trusted .tl-landmark { width: 86px; } .trusted .tl-maruti { width: 80px; } }
