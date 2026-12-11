@@ -249,16 +249,16 @@
   "name": "Y1 Money to Raushco",
   "client": "Raushco",
   "years": "2025 – current",
-  "role": "Founder & CEO; brand, product, design and engineering",
+  "role": "Founder & CEO; product, design, brand and engineering",
   "tags": [
    "Fintech",
    "Rebrand",
    "iOS + Android"
   ],
-  "summary": "From India’s bank deposit app to India’s first modern neo bank. I founded Y1 Money, grew it into Raushco, and rebuilt the brand and the apps without asking a single customer to start again.",
+  "summary": "From India’s bank deposit app to India’s first modern neo bank. I founded Y1, listened closely to our first users, and grew the product into Raushco — one home for deposits, cards, gold and retirement.",
   "metric": {
    "value": "₹1 Cr+",
-   "caption": "AUM, with ₹1.35 Cr+ GTV"
+   "caption": "AUM within 1.4 years, with ₹1.35 Cr+ GTV"
   },
   "cover": "/assets/work/raushco-brand/envelope-front.webp",
   "tools": "Figma, SwiftUI, Jetpack Compose, Claude",
@@ -266,91 +266,53 @@
    {
     "id": "context",
     "heading": "Context",
-    "title": "From India’s bank deposit app to India’s first modern neo bank",
+    "title": "Safe assets can build real wealth",
     "body": [
-     "Y1 Money began as India’s bank deposit app: the simplest way to book a fixed or recurring deposit with higher-yield partner banks, insured up to ₹5 lakh by DICGC.",
-     "As customers grew, they asked for more — savings accounts, cards, gold, retirement. A banking relationship, not a single product. So Y1 Money became Raushco: one platform for everyday banking, savings and long-term wealth, through regulated partner banks. Raushco is a fintech company, not a bank."
+     "I started Y1 with one belief: a generation shouldn’t have to gamble hard-earned money on high-risk bets to grow it. Smaller banks now pay more on fixed deposits, deposits are insured up to ₹5 lakh by DICGC, and gold, silver and NPS grow steadily over the long term.",
+     "The products existed. What people needed was a simple, trusted way to use them — and that became the job of Y1, and later Raushco."
     ],
     "cards": [
      {
-      "label": "Problem",
-      "text": "A single-product name and app for what had become a multi-product banking platform."
+      "label": "Vision",
+      "text": "Make safe, long-term wealth building simple enough for anyone to start today."
      },
      {
       "label": "Challenge",
-      "text": "Rebrand and rebuild without breaking trust — or asking existing customers to re-register, re-download or move money."
+      "text": "Earn trust for a new financial brand, and turn interest into a first deposit."
      },
      {
-      "label": "Solution",
-      "text": "A new identity, native iOS and Android apps, and a rollout that carried every customer and investment across."
+      "label": "Approach",
+      "text": "Talk to users early, lead with the deposit, and grow the product one trusted step at a time."
      },
      {
-      "label": "Scope",
-      "text": "Savings & banking, fixed & recurring deposits, FD-backed credit cards, digital gold & silver, and NPS."
+      "label": "Today",
+      "text": "Raushco: deposits, FD-backed cards, gold, silver and NPS in one place, through partner banks."
      }
     ],
     "images": []
-   },
-   {
-    "id": "y1money",
-    "heading": "Where it started",
-    "title": "Y1 Money — India’s bank deposit app",
-    "body": [
-     "The first product put the deposit first: banks and their rates up front, then how much, fixed or recurring, and which bank — with the real rate, yield and maturity amount on the booking screen.",
-     "It worked. Y1 Money grew past ₹1 Cr in assets under management and ₹1.35 Cr in gross transaction value, and three months after launch it was selected for Shark Tank India Season 4, Round 1."
-    ],
-    "stats": [
-     {
-      "value": "2500+",
-      "caption": "app downloads"
-     },
-     {
-      "value": "₹1 Cr+",
-      "caption": "assets under management"
-     },
-     {
-      "value": "₹1.35 Cr+",
-      "caption": "gross transaction value"
-     },
-     {
-      "value": "Round 1",
-      "caption": "Shark Tank India Season 4"
-     }
-    ],
-    "images": [
-     {
-      "src": "/assets/work/y1/v2-onboarding-1-deposit-app.webp",
-      "caption": "India’s bank deposit app"
-     },
-     {
-      "src": "/assets/work/y1/v2-home-fd.webp",
-      "caption": "Banks and rates up front"
-     },
-     {
-      "src": "/assets/work/y1/v2-deposit-keypad.webp",
-      "caption": "Amount first"
-     },
-     {
-      "src": "/assets/work/y1/v2-deposit-choose-bank.webp",
-      "caption": "Choose a bank"
-     },
-     {
-      "src": "/assets/work/y1/v2-fd-detail-999d-1L.webp",
-      "caption": "Book at the real rate"
-     },
-     {
-      "src": "/assets/work/y1/v2-onboarding-5-dicgc.webp",
-      "caption": "Why it’s safe"
-     }
-    ],
-    "note": "Y1 Money product design with Surbhi Singh."
    },
    {
     "id": "role",
     "heading": "My role",
     "title": "Founder, end to end",
     "body": [
-     "I led the rebrand and the product: naming, identity and collateral, the app design, and building the native apps hands-on with AI — alongside partner integrations, App Store and Play releases, and the customer communication."
+     "As founder and CEO I owned the vision, product, design and brand, built the native apps hands-on with AI, brought on banking and fintech partners, and set up the team’s design and research practice."
+    ],
+    "list": [
+     "Product strategy, roadmap and fundraising story",
+     "UX/UI and interaction design, design system",
+     "Brand identity, naming and collateral",
+     "Partnerships with banks and fintech platforms",
+     "Hands-on iOS and Android builds"
+    ],
+    "images": []
+   },
+   {
+    "id": "start",
+    "heading": "Where we began",
+    "title": "Y1: goals you could hold",
+    "body": [
+     "The first version turned a goal — a trip, an emergency fund — into a goal backed by a fixed deposit, a recurring deposit or gold, with JINI, a friendly guide that turns five questions into your number for retiring early. It brought in our first community of users; the next step was making Y1 the easiest way to book a deposit."
     ],
     "images": []
    },
@@ -385,56 +347,100 @@
     ]
    },
    {
-    "id": "brand",
-    "heading": "Brand",
-    "title": "Banking made meaningful",
+    "id": "users",
+    "heading": "Listening to users",
+    "title": "What our first users told us",
     "body": [
-     "The identity is built on a serif R, a deep ink and a confident blue: calm, established and built to last. The line under the wordmark — India Saving, भारतीय बचत — says who it is for.",
-     "It runs from the app icon to printed collateral: letterheads, envelopes, and deposit slips that turn a savings goal into something you can hold."
+     "We ran interviews and usability sessions with early users, together with product design consultant Surbhi Singh, and I sat in on them myself. Four themes came through clearly:"
+    ],
+    "cards": [
+     {
+      "label": "Lead with the deposit",
+      "text": "People came to grow their savings safely. They wanted to find the deposit in one tap."
+     },
+     {
+      "label": "Clarity builds trust",
+      "text": "The clearer the first screen, the more confident people felt about a new financial brand."
+     },
+     {
+      "label": "Show the real numbers",
+      "text": "Rate, bank and maturity amount up front made the decision easy."
+     },
+     {
+      "label": "Ask for less, sooner",
+      "text": "Identity checks felt natural when they came right before booking, not before exploring."
+     }
+    ],
+    "quote": {
+     "text": "How might we make booking a safe deposit the first and easiest thing in the app?",
+     "author": "The brief that shaped Y1 Money"
+    },
+    "images": []
+   },
+   {
+    "id": "decisions",
+    "heading": "Decisions",
+    "title": "Lead with the deposit",
+    "list": [
+     "Rebuild, don’t reskin — a fresh, deposit-first design that says what the app is on the very first screen.",
+     "Amount first, then fixed or recurring, then the bank — with every partner’s rate visible.",
+     "The real rate on the button: “Book FD at 6.75%”, with yield and maturity amount on the booking screen.",
+     "Partner hand-off for gold and NPS at launch, with the in-app flow designed and ready.",
+     "Measure what matters: deposits booked became the north-star number."
+    ],
+    "body": [],
+    "images": []
+   },
+   {
+    "id": "y1money",
+    "heading": "Y1 Money",
+    "title": "India’s bank deposit app",
+    "body": [
+     "Y1 Money put banks and their rates up front, made the amount the first question, and showed exactly what you’d get before you booked. Onboarding makes five clear claims — what it is, what you earn, the card, retirement and why it’s safe."
     ],
     "images": [
      {
-      "src": "/assets/work/raushco-brand/envelope-front.webp",
-      "caption": "Envelope — front: “The new private banking.”"
+      "src": "/assets/work/y1/v2-onboarding-1-deposit-app.webp",
+      "caption": "India’s bank deposit app"
      },
      {
-      "src": "/assets/work/raushco-brand/envelope-back.webp",
-      "caption": "Envelope — back: “Money for need, not for greed.”"
+      "src": "/assets/work/y1/v2-onboarding-2-850.webp",
+      "caption": "What you earn"
      },
      {
-      "src": "/assets/work/raushco-brand/deposit-slip.webp",
-      "caption": "Deposit slip — the brand line on paper"
+      "src": "/assets/work/y1/v2-home-fd.webp",
+      "caption": "Banks and rates up front"
      },
      {
-      "src": "/assets/work/raushco-brand/deposit-slip-cheque.webp",
-      "caption": "Deposit slip — a savings goal written out like a cheque"
+      "src": "/assets/work/y1/v2-deposit-keypad.webp",
+      "caption": "Amount first"
+     },
+     {
+      "src": "/assets/work/y1/v2-deposit-fd-or-rd.webp",
+      "caption": "Fixed or recurring"
+     },
+     {
+      "src": "/assets/work/y1/v2-deposit-choose-bank.webp",
+      "caption": "Choose a bank"
+     },
+     {
+      "src": "/assets/work/y1/v2-fd-detail-999d-1L.webp",
+      "caption": "Book at the real rate"
+     },
+     {
+      "src": "/assets/work/y1/v2-kyc-aadhaar-intro.webp",
+      "caption": "Verify Aadhaar"
      }
-    ]
-   },
-   {
-    "id": "rollout",
-    "heading": "Rollout",
-    "title": "Same commitment, new name",
-    "body": [
-     "Every customer received a letter explaining the change: no action required, existing investments and accounts continue with the same partners, and the same people behind the product. The app shipped as an update to the existing App Store listing, so nobody had to download anything new."
     ],
-    "images": [
-     {
-      "src": "/assets/work/raushco-brand/letter.webp",
-      "caption": "The rebrand letter sent to every customer"
-     },
-     {
-      "src": "/assets/work/raushco-brand/poster.webp",
-      "caption": "Launch poster — “Banking made meaningful.”"
-     }
-    ]
+    "note": "Y1 Money product design with Surbhi Singh."
    },
    {
-    "id": "design",
-    "heading": "The app",
-    "title": "One home for everything you save",
+    "id": "neobank",
+    "heading": "Raushco",
+    "title": "India’s first modern neo bank",
     "body": [
-     "The new home leads with your Raushco balance and its growth, then the month's money in and out, then your cards. Deposits from 8+ partner banks, FD-backed RuPay credit cards, accounts and transactions each get their own tab. iOS (SwiftUI) and Android (Compose) are built to match pixel for pixel, with passkeys and an app lock for security."
+     "As customers grew, they asked for more — savings accounts, cards, gold and retirement. So Y1 Money became Raushco: one platform for everyday banking, savings and long-term wealth through regulated partner banks. Raushco is a fintech company, not a bank.",
+     "The new apps are native — SwiftUI on iOS, Jetpack Compose on Android — and match pixel for pixel. Home leads with your Raushco balance and its growth; deposits from 8+ partner banks, FD-backed RuPay credit cards, accounts and transactions each have their own place, secured with passkeys and an app lock."
     ],
     "images": [
      {
@@ -442,16 +448,12 @@
       "caption": "Welcome"
      },
      {
-      "src": "/assets/work/raushco/8-onboarding-info.webp",
-      "caption": "Onboarding"
-     },
-     {
       "src": "/assets/work/raushco/1-home.webp",
       "caption": "Home — balance and growth"
      },
      {
       "src": "/assets/work/raushco/3-deposit.webp",
-      "caption": "Deposit"
+      "caption": "Deposits"
      },
      {
       "src": "/assets/work/raushco/5-cards.webp",
@@ -468,24 +470,72 @@
     ]
    },
    {
+    "id": "brand",
+    "heading": "Brand",
+    "title": "Banking made meaningful",
+    "body": [
+     "The identity is built on a serif R, a deep ink and a confident blue — calm, established and built to last. The line under the wordmark, India Saving — भारतीय बचत, says who it is for. It runs from the app icon to letterheads, envelopes and deposit slips that turn a savings goal into something you can hold."
+    ],
+    "images": [
+     {
+      "src": "/assets/work/raushco-brand/envelope-front.webp",
+      "caption": "Envelope — front: “The new private banking.”"
+     },
+     {
+      "src": "/assets/work/raushco-brand/envelope-back.webp",
+      "caption": "Envelope — back: “Money for need, not for greed.”"
+     },
+     {
+      "src": "/assets/work/raushco-brand/deposit-slip.webp",
+      "caption": "Deposit slip"
+     },
+     {
+      "src": "/assets/work/raushco-brand/deposit-slip-cheque.webp",
+      "caption": "A savings goal written out like a cheque"
+     }
+    ]
+   },
+   {
+    "id": "rollout",
+    "heading": "Rollout",
+    "title": "Same commitment, new name",
+    "body": [
+     "Every customer received a letter: no action required, investments continue with the same partners, and the same team behind the product. The app shipped as an update to the existing listing, so nobody had to download anything new."
+    ],
+    "images": [
+     {
+      "src": "/assets/work/raushco-brand/letter.webp",
+      "caption": "The letter sent to every customer"
+     },
+     {
+      "src": "/assets/work/raushco-brand/poster.webp",
+      "caption": "Launch poster"
+     }
+    ]
+   },
+   {
     "id": "outcome",
     "heading": "Outcome",
-    "title": "From a deposit app to a banking platform",
+    "title": "Growing, one trusted step at a time",
     "body": [
-     "Raushco is live on iOS and Android with deposits, FD-backed cards, gold, silver and NPS in one place — and every Y1 customer and investment carried over."
+     "Within 1.4 years the platform grew past ₹1 Cr in assets under management and ₹1.35 Cr in gross transaction value, and three months after launch Y1 was selected for Shark Tank India Season 4, Round 1."
     ],
     "stats": [
+     {
+      "value": "₹1 Cr+",
+      "caption": "AUM within 1.4 years"
+     },
+     {
+      "value": "₹1.35 Cr+",
+      "caption": "gross transaction value"
+     },
      {
       "value": "8+",
       "caption": "banking partners in one app"
      },
      {
-      "value": "2",
-      "caption": "native apps, iOS and Android"
-     },
-     {
-      "value": "0",
-      "caption": "customers asked to start again"
+      "value": "Round 1",
+      "caption": "Shark Tank India Season 4"
      }
     ],
     "images": [
@@ -494,6 +544,19 @@
       "caption": "Raushco — banking, reimagined for India"
      }
     ]
+   },
+   {
+    "id": "reflection",
+    "heading": "Reflection",
+    "title": "What I took from it",
+    "list": [
+     "Stay close to users at every stage — conversations reveal what dashboards can’t.",
+     "Ask one more question; the most useful insights come after the first polite answer.",
+     "Let the product evolve — the goal card found its right place as Raushco’s FD-backed credit card.",
+     "Trust is the product in finance: clarity, real numbers and a calm brand do the heavy lifting."
+    ],
+    "body": [],
+    "images": []
    }
   ]
  },
