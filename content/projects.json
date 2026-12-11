@@ -351,7 +351,7 @@
     "heading": "Listening to users",
     "title": "What our first users told us",
     "body": [
-     "We ran interviews and usability sessions with early users, together with product design consultant Surbhi Singh, and I sat in on them myself. Four themes came through clearly:"
+     "We ran interviews and usability sessions with early users and I sat in on them myself. Four themes came through clearly:"
     ],
     "cards": [
      {
@@ -431,8 +431,7 @@
       "src": "/assets/work/y1/v2-kyc-aadhaar-intro.webp",
       "caption": "Verify Aadhaar"
      }
-    ],
-    "note": "Y1 Money product design with Surbhi Singh."
+    ]
    },
    {
     "id": "neobank",
