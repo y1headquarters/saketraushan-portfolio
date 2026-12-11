@@ -13,8 +13,8 @@
   ],
   "summary": "Designed a PAN/Aadhaar-inspired financial identity and neo-bank experience that helps people build wealth through safe assets like FDs, digital gold and NPS.",
   "metric": {
-   "value": "₹2.5M+",
-   "caption": "assets under management within 8 months"
+   "value": "₹1 Cr+",
+   "caption": "AUM, with ₹1.35 Cr+ GTV"
   },
   "cover": "/assets/work/y1-financial-identity/cover.webp",
   "tools": "Figma, Miro, Notion, Webflow, MS Word, MS Excel, Framer, Keycloak, ChronicleHQ, Angular, Ionic, Capacitor, mTalkz, VS Code, Android Studio, Node.js, MySQL, AWS",
@@ -222,8 +222,12 @@
       "caption": "app downloads"
      },
      {
-      "value": "₹2.5M+",
-      "caption": "AUM within 8 months"
+      "value": "₹1 Cr+",
+      "caption": "assets under management"
+     },
+     {
+      "value": "₹1.35 Cr+",
+      "caption": "gross transaction value"
      },
      {
       "value": "Round 1",
@@ -253,8 +257,8 @@
   ],
   "summary": "From India’s bank deposit app to India’s first modern neo bank. I founded Y1 Money, grew it into Raushco, and rebuilt the brand and the apps without asking a single customer to start again.",
   "metric": {
-   "value": "₹2.5M+",
-   "caption": "in assets within eight months of launch"
+   "value": "₹1 Cr+",
+   "caption": "AUM, with ₹1.35 Cr+ GTV"
   },
   "cover": "/assets/work/raushco-brand/envelope-front.webp",
   "tools": "Figma, SwiftUI, Jetpack Compose, Claude",
@@ -293,7 +297,7 @@
     "title": "Y1 Money — India’s bank deposit app",
     "body": [
      "The first product put the deposit first: banks and their rates up front, then how much, fixed or recurring, and which bank — with the real rate, yield and maturity amount on the booking screen.",
-     "It worked. Within eight months Y1 Money passed ₹2.5M in assets, and three months after launch it was selected for Shark Tank India Season 4, Round 1."
+     "It worked. Y1 Money grew past ₹1 Cr in assets under management and ₹1.35 Cr in gross transaction value, and three months after launch it was selected for Shark Tank India Season 4, Round 1."
     ],
     "stats": [
      {
@@ -301,8 +305,12 @@
       "caption": "app downloads"
      },
      {
-      "value": "₹2.5M+",
-      "caption": "assets within 8 months"
+      "value": "₹1 Cr+",
+      "caption": "assets under management"
+     },
+     {
+      "value": "₹1.35 Cr+",
+      "caption": "gross transaction value"
      },
      {
       "value": "Round 1",
