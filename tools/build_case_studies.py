@@ -125,6 +125,7 @@ def page(p, nxt):
 <div class="lightbox" aria-hidden="true"><img alt=""></div>
 <script src="/js/site.js"></script>
 <script src="/js/slipbook.js"></script>
+<script src="/js/gallery.js"></script>
 </body>
 </html>
 """
