@@ -174,9 +174,9 @@ CARDS = [
     ("ai", "right", "top", "tr", "AI-Native",
      "I prototype and build in code with Claude &mdash; SwiftUI, Compose, web and backend &mdash; so designs reach users instead of dying in handoff.",
      "AI does the fast part. The taste, the cuts and the final call stay mine."),
-    ("listen", "right", "bottom", "br", "Listen to the people who left",
-     "Funnels show where people drop. Only conversations show why. I go and ask, and I bring the team along.",
-     "The users who deleted the app taught us more than the ones who stayed."),
+    ("listen", "right", "bottom", "br", "Listen to users, early and often",
+     "Numbers show what is happening. Conversations show why. I talk to users myself, and I bring the team along.",
+     "Our best product decisions came straight from user conversations."),
 ]
 
 

@@ -8,7 +8,7 @@ import html, json, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SKIP = {"y1-financial-identity"}  # Y1 has its own hand-written page (work/y1.html)
-ORDER = ["y1", "car-subscription", "contactless-retail", "customer-purchase-account"]
+ORDER = ["y1", "raushco", "car-subscription", "contactless-retail", "customer-purchase-account"]
 TITLES = {"y1": "Y1 Card to Y1 Money"}
 
 e = lambda s: html.escape(str(s or ""), quote=True)
@@ -17,7 +17,7 @@ e = lambda s: html.escape(str(s or ""), quote=True)
 def gallery(images):
     if not images:
         return ""
-    wide = all(not im["src"].split("/")[-1].startswith(("ui-", "screen")) for im in images) and len(images) <= 3
+    wide = all(not im["src"].split("/")[-1].startswith(("ui-", "screen")) for im in images) and (len(images) <= 3 or "raushco-brand" in images[0]["src"])
     figs = "".join(
         f'<figure><img src="{e(im["src"])}" alt="{e(im.get("caption") or "")}" loading="lazy">'
         + (f'<figcaption>{e(im["caption"])}</figcaption>' if im.get("caption") else "")

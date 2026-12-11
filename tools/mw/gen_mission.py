@@ -124,7 +124,7 @@ art = "\n".join([
 
 statements = [
     ("Trust", "People don&#39;t move money on a hunch. They move it when the doubt is gone.", "Rate, bank and payout belong on the screen before anyone asks.", True),
-    ("Clarity", "One confusing word can empty a funnel.", "Y1 lost 193 of 200 sign-ups to the word &ldquo;card&rdquo;.", False),
+    ("Clarity", "Clarity beats cleverness.", "Say what it is on the first screen — people decide in seconds.", False),
     ("Ship", "Nothing is real until it&#39;s in people&#39;s hands.", "Small releases, every week, on iOS and Android.", True),
 ]
 lis = []
