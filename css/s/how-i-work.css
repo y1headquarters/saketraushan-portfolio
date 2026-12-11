@@ -77,7 +77,7 @@
 #how-i-work .tile--chip { --s: 89.589; --r: 9.319; border: 1px solid var(--n0); }
 #how-i-work .chip-label, #how-i-work .face-label { position: absolute; left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u)); width: 0; height: 0; display: flex; align-items: center; justify-content: center; }
 #how-i-work .chip-label__text, #how-i-work .face-label__text { display: block; flex: none; font-family: var(--font-mono); font-weight: 300; font-size: calc(24 * var(--u)); line-height: 1.2; letter-spacing: .02em; text-transform: uppercase; white-space: nowrap; color: var(--primary); transform: rotate(30deg) skew(30deg) scaleY(.866025); }
-#how-i-work .face-label__text { font-size: calc(44 * var(--u)); transform: rotate(-25deg) skew(35deg) scaleY(.819152) rotate(90deg); }
+#how-i-work .face-label__text { font-size: calc(52 * var(--u)); transform: rotate(-25deg) skew(35deg) scaleY(.819152) rotate(90deg); }
 #how-i-work .pixels { position: absolute; left: calc(var(--x) * var(--u)); top: calc(var(--y) * var(--u)); width: calc(62 * var(--u)); height: calc(22 * var(--u)); display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); grid-template-rows: repeat(3, minmax(0, 1fr)); gap: calc(2 * var(--u)); transform: rotate(-25deg) skew(-25deg) scaleY(.906308); translate: var(--centre); }
 #how-i-work .pixels i { display: block; background: var(--primary); border-radius: calc(1 * var(--u)); }
 
