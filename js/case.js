@@ -42,7 +42,9 @@
     const on = links[cur];
     if (on && !mobile()) { const box = $('.side-full'); const r = on.getBoundingClientRect(); if (r.top < 80 || r.bottom > innerHeight - 120) box.scrollBy({ top: r.top - innerHeight / 2, behavior: 'smooth' }); }
   };
-  addEventListener('scroll', spy, { passive: true });
+  const cta = () => document.body.classList.toggle('cta-on', scrollY > 280);
+  addEventListener('scroll', () => { spy(); cta(); }, { passive: true });
+  cta();
   spy();
 
   /* copy link */
