@@ -1,15 +1,23 @@
 #!/usr/bin/env python3
 """Build work/<slug>.html case-study pages from content/projects.json.
 
-Usage:  python3 tools/build_case_studies.py [slug ...]
-(no args = every project except the hand-written Y1 page)
+Layout: a "manual" reading view — grey sidebar with every project as a chapter group
+(the open project lists its sections, highlighted as you scroll), collapsible to an icon
+rail; a white reading panel with a serif title, read-time / copy-link / share row, a grey
+summary callout and a single 700px reading column.
+
+Usage:  python3 tools/build_case_studies.py [slug ...]   (no args = every published project)
 """
-import html, json, os, sys
+import html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SKIP = {"y1-financial-identity"}  # Y1 has its own hand-written page (work/y1.html)
 ORDER = ["raushco", "car-subscription", "contactless-retail", "customer-purchase-account"]
-TITLES = {}
+SHORT = {"raushco": "Y1 Money → Raushco", "car-subscription": "Maruti Suzuki Subscribe",
+         "contactless-retail": "Max & Lifestyle Buddy", "customer-purchase-account": "Customer Purchase & Account"}
+SITE = "https://saketraushan.com"
+MARK = ('<svg viewBox="0 0 32 32" aria-hidden="true"><g fill="#fff"><rect x="12.23" y="5.85" width="11.8" height="3.3" rx="1.1"/>'
+        '<rect x="7.98" y="10.1" width="3.3" height="3.3" rx="1.1"/><rect x="12.23" y="14.35" width="7.55" height="3.3" rx="1.1"/>'
+        '<rect x="20.73" y="18.6" width="3.3" height="3.3" rx="1.1"/><rect x="7.98" y="22.85" width="11.8" height="3.3" rx="1.1"/></g></svg>')
 
 e = lambda s: html.escape(str(s or ""), quote=True)
 
@@ -24,58 +32,91 @@ def gallery(images):
         + "</figure>"
         for im in images
     )
-    return f'<div class="gallery {"wide" if wide else ""} rv">{figs}</div>'
+    return f'<div class="gallery{" wide" if wide else ""}">{figs}</div>'
 
 
 def stats(rows):
     if not rows:
         return ""
     cells = "".join(f'<div><b>{e(r["value"])}</b><span>{e(r["caption"])}</span></div>' for r in rows)
-    return f'<div class="statrow n{min(len(rows), 4)} rv">{cells}</div>'
+    return f'<div class="statrow n{min(len(rows), 4)}">{cells}</div>'
 
 
-def section(i, s):
-    body = "".join(f"<p>{e(p)}</p>" for p in s.get("body", []))
-    cards = s.get("cards") or []
-    if cards:
-        body += '<div class="cards-3">' + "".join(f'<div><b>{e(c.get("label"))}</b><span>{e(c.get("text"))}</span></div>' for c in cards) + "</div>"
+def slipbook(srcs):
+    data = json.dumps(srcs).replace('"', "&quot;")
+    return (f'<div class="slipbook" data-slipbook="{data}" tabindex="0" role="group" aria-label="Raushco deposit slip book — use arrow keys to flip">'
+            '<div class="sb-stage"><div class="sb-book"><div class="sb-binding"></div></div></div>'
+            '<div class="sb-ui"><button type="button" class="sb-prev" aria-label="Previous slip"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 11V3M3 7l4-4 4 4"/></svg></button>'
+            f'<span class="sb-count">01 / {len(srcs):02d}</span>'
+            '<button type="button" class="sb-next" aria-label="Next slip"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 3v8M3 7l4 4 4-4"/></svg></button></div>'
+            '<span class="sb-hint">Tap or swipe up to flip</span></div>')
+
+
+def section(s, first):
+    out = [] if first else ['<p class="sep">—</p>']
+    out.append(f'<section class="chapter" id="{e(s["id"])}"><h2>{e(s.get("title") or s["heading"])}</h2>')
+    out += [f"<p>{e(p)}</p>" for p in s.get("body", [])]
+    if s.get("cards"):
+        out.append('<div class="cards">' + "".join(f'<div><b>{e(c.get("label"))}</b><span>{e(c.get("text"))}</span></div>' for c in s["cards"]) + "</div>")
     bullets = (s.get("list") or []) + (s.get("findings") or [])
     if bullets:
-        body += "<ul>" + "".join(f"<li>{e(b)}</li>" for b in bullets) + "</ul>"
-    if s.get("note"):
-        body += f'<p class="credit-note">{e(s["note"])} <a href="https://surbhisingh.me/" target="_blank" rel="noopener">surbhisingh.me ↗</a></p>'
+        out.append("<ul>" + "".join(f"<li>{e(b)}</li>" for b in bullets) + "</ul>")
     if s.get("slipbook"):
-        srcs = json.dumps(s["slipbook"]).replace('"', "&quot;")
-        body += (f'<div class="slipbook rv" data-slipbook="{srcs}" tabindex="0" role="group" aria-label="Raushco deposit slip book — use arrow keys to flip">'
-                 '<div class="sb-stage"><div class="sb-book"><div class="sb-binding"></div></div></div>'
-                 '<div class="sb-ui"><button type="button" class="sb-prev" aria-label="Previous slip"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 11V3M3 7l4-4 4 4"/></svg></button>'
-                 '<span class="sb-count">01 / 18</span>'
-                 '<button type="button" class="sb-next" aria-label="Next slip"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 3v8M3 7l4 4 4-4"/></svg></button></div>'
-                 '<span class="sb-hint">Tap or swipe up to flip</span></div>')
+        out.append(slipbook(s["slipbook"]))
+    out.append(stats(s.get("stats")))
+    out.append(gallery(s.get("images")))
     q = s.get("quote")
-    quote = ""
     if q:
-        quote = f'<blockquote class="quote rv">“{e(q["text"])}”<cite>{e(q.get("author"))}{(" · " + e(q.get("role"))) if q.get("role") else ""}</cite></blockquote>'
-    return f"""
-  <section class="cs-sec" id="{e(s['id'])}">
-    <aside><span class="sec-num">{i:02d}</span> <span class="sec-label">{e(s['heading'])}</span></aside>
-    <div>
-      <div class="rv"><h2>{e(s.get('title') or s['heading'])}</h2>{body}</div>
-      {stats(s.get('stats'))}
-      {gallery(s.get('images'))}
-      {quote}
-    </div>
-  </section>"""
+        out.append(f'<blockquote>“{e(q["text"])}”<cite>{e(q.get("author"))}{(" · " + e(q.get("role"))) if q.get("role") else ""}</cite></blockquote>')
+    out.append("</section>")
+    return "\n".join(x for x in out if x)
 
 
-def page(p, nxt):
-    meta = [("Role", p.get("role", "").split(";")[0]), ("Client", p.get("client")), ("Tools", p.get("tools")), ("Outcome", (p["metric"]["value"] + " " + p["metric"]["caption"]) if p.get("metric") else None)]
+def words(p):
+    t = p.get("summary", "") + " " + " ".join(" ".join(s.get("body", []) + (s.get("list") or []) + [c.get("text", "") for c in (s.get("cards") or [])]) for s in p["sections"])
+    return len(re.findall(r"\w+", t))
+
+
+def sidebar(cur, by):
+    groups = []
+    for slug in ORDER:
+        if slug not in by:
+            continue
+        on = slug == cur["slug"]
+        chapters = ""
+        if on:
+            chapters = '<div class="nav-chapters">' + "".join(
+                f'<a class="nav-link" href="#{e(s["id"])}" data-spy="{e(s["id"])}">{e(s["heading"])}</a>' for s in cur["sections"]) + "</div>"
+        groups.append(f'<div class="nav-group{" is-open" if on else ""}"><a class="nav-group-title" href="/work/{slug}.html"><i></i>{e(SHORT.get(slug, by[slug]["name"]))}</a>{chapters}</div>')
+    grid = '<svg width="30" height="14" viewBox="0 0 30 14" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="7.5" height="13" rx="1"/><rect x="11.25" y=".5" width="7.5" height="13" rx="1"/><rect x="22" y=".5" width="7.5" height="13" rx="1"/></svg>'
+    return f"""<aside class="side" aria-label="Case studies">
+  <div class="side-full">
+    <a class="brand" href="/"><span class="brand-mark">{MARK}</span><span class="brand-title">Saket’s<br>Work</span></a>
+    <h2 class="collection">Selected Case Studies</h2>
+    <nav class="nav">{''.join(groups)}</nav>
+    <a class="nav-all" href="/work/">{grid}All projects</a>
+    <div class="side-foot"><a href="/">Home</a><a href="/assets/saket-raushan-resume.pdf" target="_blank" rel="noopener">Resume</a></div>
+  </div>
+  <div class="side-rail" aria-hidden="true">
+    <a class="brand-mark" href="/" tabindex="-1">{MARK}</a>
+    <div class="rail-lines">{''.join('<i></i>' for _ in cur['sections'][:9])}</div>
+    <a class="rail-all" href="/work/" tabindex="-1">{grid}</a>
+  </div>
+  <button class="side-toggle" type="button" aria-label="Collapse sidebar" aria-expanded="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3v12M15 9H6m3-4L5 9l4 4"/></svg></button>
+</aside>"""
+
+
+def page(p, by, nxt):
+    url = f"{SITE}/work/{p['slug']}.html"
+    mins = max(1, round(words(p) / 200))
+    meta = [("Role", p.get("role", "").split(";")[0]), ("Client", p.get("client")), ("Years", p.get("years")), ("Outcome", (p["metric"]["value"] + " " + p["metric"]["caption"]) if p.get("metric") else None)]
     meta_html = "".join(f"<div><span>{k}</span>{e(v)}</div>" for k, v in meta if v)
-    tags = "".join(f'<span class="tag">{e(t)}</span>' for t in p.get("tags", []))
-    secs = "".join(section(i + 1, s) for i, s in enumerate(p["sections"]))
-    nav = "".join(f'<a class="opt" data-sec="{e(s["id"])}" href="#{e(s["id"])}">{e(s["heading"])}</a>' for s in p["sections"][:5])
-    cover = f'<div class="cs-cover-img rv"><img class="zoom" src="{e(p["cover"])}" alt="{e(p["name"])}"></div>' if p.get("cover") else ""
-    nxt_html = f'<a class="next-cs" href="/work/{e(nxt[0])}.html"><span>Next case study</span><b>{e(nxt[1])} →</b></a>' if nxt else ""
+    tags = "".join(f"<span>{e(t)}</span>" for t in p.get("tags", []))
+    cover = f'<figure class="cover"><img class="zoom" src="{e(p["cover"])}" alt="{e(p["name"])}"></figure>' if p.get("cover") else ""
+    body = "\n".join(section(s, i == 0) for i, s in enumerate(p["sections"]))
+    nxt_html = (f'<a class="next" href="/work/{e(nxt)}.html"><span>Next case study</span><b>{e(by[nxt]["name"])} →</b></a>') if nxt else ""
+    share_x = f"https://twitter.com/intent/tweet?url={url}&text={html.escape(p['name'])}"
+    share_in = f"https://www.linkedin.com/sharing/share-offsite/?url={url}"
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -83,47 +124,42 @@ def page(p, nxt):
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{e(p['name'])} — Saket Raushan</title>
   <meta name="description" content="{e(p.get('summary'))}">
-  <meta property="og:image" content="https://saketraushan.com{e(p.get('cover') or '')}">
-  <meta name="theme-color" content="#fbfbf9">
+  <meta property="og:title" content="{e(p['name'])} — Saket Raushan">
+  <meta property="og:description" content="{e(p.get('summary'))}">
+  <meta property="og:image" content="{SITE}{e(p.get('cover') or '')}">
+  <meta name="theme-color" content="#fafafa">
   <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Geist+Mono:wght@300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/site.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/case.css">
 </head>
 <body>
-<header class="topbar">
-  <a class="name" href="/">Saket Raushan</a>
-  <span class="topright"><span class="role">Case study · {e(p.get('client'))}</span><a class="tpl-link" href="/assets/saket-raushan-resume.pdf" target="_blank" rel="noopener">Resume ↗</a></span>
-</header>
-<main class="wrap">
-  <section class="cs-hero" id="top">
-    <a class="back-link" href="/#projects">← All work</a>
-    <div class="tags rv">{tags}</div>
-    <h1 class="split">{e(p['name'])}</h1>
-    <p class="lede rv">{e(p.get('summary'))}</p>
-    <div class="meta-row rv">{meta_html}</div>
-  </section>
-  {cover}
-  {secs}
-  {nxt_html}
+{sidebar(p, by)}
+<main class="main">
+  <a class="top-cta" href="/#contact"><span class="brand-mark">{MARK}</span><span><small>Get in touch with</small>Saket Raushan</span></a>
+  <article class="article">
+    <h1>{e(p['name'])}</h1>
+    <div class="meta-line">
+      <span><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.3"/><path d="M8 4.5V8l2.4 1.6"/></svg>{mins}min read</span>
+      <button type="button" class="copy-link" data-url="{e(url)}"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6.6 9.4a3 3 0 0 0 4.2 0l2.1-2.1a3 3 0 0 0-4.2-4.2l-.9.9M9.4 6.6a3 3 0 0 0-4.2 0L3.1 8.7a3 3 0 0 0 4.2 4.2l.9-.9"/></svg><span>Get link</span></button>
+      <span class="share">Share <a href="{e(share_x)}" target="_blank" rel="noopener" aria-label="Share on X"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M12.2 1.5h2.2l-4.8 5.5 5.6 7.5h-4.4L7.4 10l-3.9 4.5H1.3l5.1-5.9L1 1.5h4.5l3.1 4.1zm-.8 11.7h1.2L4.7 2.7H3.4z"/></svg></a><a href="{e(share_in)}" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M2 1.5h12a.5.5 0 0 1 .5.5v12a.5.5 0 0 1-.5.5H2a.5.5 0 0 1-.5-.5V2a.5.5 0 0 1 .5-.5zm2.3 5V12h1.8V6.5zm.9-2.8a1 1 0 1 0 0 2.1 1 1 0 0 0 0-2.1zM7.4 6.5V12h1.8V9.3c0-.8.2-1.4 1.1-1.4.8 0 .9.7.9 1.4V12H13V9c0-1.6-.4-2.7-2.2-2.7-.9 0-1.5.5-1.7.9V6.5z"/></svg></a></span>
+    </div>
+    <div class="callout">
+      <div class="tags">{tags}</div>
+      <p class="callout-title">{e(p.get('summary'))}</p>
+      <div class="facts">{meta_html}</div>
+      <a class="btn" href="/#contact">Get in touch</a>
+    </div>
+    {cover}
+    {body}
+    {nxt_html}
+  </article>
+  <footer class="foot"><span>© <span data-year>2026</span> Saket Raushan</span><a href="/">Home</a><a href="/work/">All projects</a><a href="/template/">Portfolio template</a></footer>
 </main>
-<footer class="foot">
-  <div class="foot-grid" aria-hidden="true"></div>
-  <div class="foot-cells" aria-hidden="true"></div>
-  <div class="wrap">
-    <p class="foot-name">Saket Raushan</p>
-    <div class="foot-meta"><span>© <span data-year>2026</span> · All rights reserved.</span><span>India</span><a href="/template/">Portfolio template ↗</a><a href="/">Home ↗</a></div>
-  </div>
-</footer>
-<nav class="pillnav" aria-label="Case study sections">
-  <a class="logo-dot" href="/" aria-label="Home"><svg width="16" height="16" viewBox="0 0 32 32"><g fill="#fff"><rect x="12.23" y="5.85" width="11.8" height="3.3" rx="1.1"/><rect x="7.98" y="10.1" width="3.3" height="3.3" rx="1.1"/><rect x="12.23" y="14.35" width="7.55" height="3.3" rx="1.1"/><rect x="20.73" y="18.6" width="3.3" height="3.3" rx="1.1"/><rect x="7.98" y="22.85" width="11.8" height="3.3" rx="1.1"/></g></svg></a>
-  {nav}
-  <span class="pct opt">0%</span>
-  <a class="cta" href="/#contact">Get in Touch</a>
-</nav>
 <div class="lightbox" aria-hidden="true"><img alt=""></div>
-<script src="/js/site.js"></script>
+<div class="toast" role="status" aria-live="polite">Link copied</div>
+<script src="/js/case.js"></script>
 <script src="/js/slipbook.js"></script>
 <script src="/js/gallery.js"></script>
 </body>
@@ -134,14 +170,12 @@ def page(p, nxt):
 def main():
     data = json.load(open(os.path.join(ROOT, "content/projects.json")))
     by = {p["slug"]: p for p in data}
-    want = sys.argv[1:] or [p["slug"] for p in data if p["slug"] not in SKIP]
+    want = sys.argv[1:] or [s for s in ORDER if s in by]
     for slug in want:
-        p = by[slug]
         i = ORDER.index(slug) if slug in ORDER else -1
-        ns = ORDER[(i + 1) % len(ORDER)] if i >= 0 else None
-        nxt = (ns, TITLES.get(ns) or by[ns]["name"]) if ns else None
+        nxt = ORDER[(i + 1) % len(ORDER)] if i >= 0 else None
         out = os.path.join(ROOT, "work", slug + ".html")
-        open(out, "w").write(page(p, nxt))
+        open(out, "w").write(page(by[slug], by, nxt))
         print("wrote", out)
 
 
