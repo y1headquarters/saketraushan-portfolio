@@ -1,0 +1,718 @@
+[
+  {
+    "slug": "y1-financial-identity",
+    "name": "Building Financial Identity & Wealth Habits",
+    "client": "Y1 (founder)",
+    "years": null,
+    "role": "Founder & CEO; chief design officer, product owner, product strategy, end-to-end UX/UI and interaction design, business architect",
+    "tags": [
+      "Fintech",
+      "Wealth",
+      "B2C",
+      "0→1"
+    ],
+    "summary": "Designed a PAN/Aadhaar-inspired financial identity and neo-bank experience that helps people build wealth through safe assets like FDs, digital gold and NPS.",
+    "metric": {
+      "value": "₹2.5M+",
+      "caption": "assets under management within 8 months"
+    },
+    "cover": "/assets/work/y1-financial-identity/cover.webp",
+    "tools": "Figma, Miro, Notion, Webflow, MS Word, MS Excel, Framer, Keycloak, ChronicleHQ, Angular, Ionic, Capacitor, mTalkz, VS Code, Android Studio, Node.js, MySQL, AWS",
+    "note": "Overlaps with the existing work/y1.html case study; use this for the Webflow-era framing, workshop boards and early UI. Problem and Challenge fields on the Webflow page were duplicates of outcome bullets, so they are folded into the outcome.",
+    "sections": [
+      {
+        "id": "context",
+        "heading": "Overview",
+        "body": [
+          "Designed a PAN/Aadhaar-inspired financial identity system enabling users to build wealth through safe assets like FDs, digital gold, and NPS. Created a neo-bank experience with goal-based investing and prepaid spending, along with Jini, a FIRE calculator to help users plan long-term financial independence."
+        ],
+        "cards": [
+          {
+            "label": "Solution",
+            "text": "Designed a neo-bank experience combining financial identity, goal-based investments, and prepaid spending."
+          },
+          {
+            "label": "Impact",
+            "text": "Enabled simpler, more disciplined financial behavior with a scalable foundation for long-term wealth creation."
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/work/y1-financial-identity/banner.webp",
+            "caption": "Y1"
+          }
+        ]
+      },
+      {
+        "id": "role",
+        "heading": "Role",
+        "body": [
+          "Chief design officer, product owner, product strategy, end-to-end UX/UI and interaction design, and business architect.",
+          "As an entrepreneur, I led cross-functional teams across design, development, and partnerships, turning ideas into scalable products — from onboarding leading fintech partners in India to driving execution from 0→1."
+        ],
+        "list": [
+          "Led end-to-end product development from concept to launch",
+          "Managed cross-functional teams across design, engineering, and business",
+          "Onboarded partnerships with leading fintech players in India",
+          "Built and executed early-stage growth and distribution strategy",
+          "Focused on rapid iteration, user feedback, and product-market alignment"
+        ],
+        "images": []
+      },
+      {
+        "id": "discovery",
+        "heading": "Discover",
+        "body": [
+          "Explored gaps in how emerging users manage money — fragmented across savings, investments, and spending. Identified the need for a single platform that simplifies wealth-building using trusted financial instruments.",
+          "Conducted surveys to understand user behavior around savings, investments, and spending patterns.",
+          "Analyzed emerging fintech platforms across savings, digital gold, and neo-banking to understand positioning, user experience, and gaps."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/y1-financial-identity/competitive-analysis.webp",
+            "caption": "Competitive market analysis"
+          }
+        ]
+      },
+      {
+        "id": "workshops",
+        "heading": "Workshops",
+        "body": [
+          "Design is a team sport. At Y1, I translate business strategy into product roadmaps through cross-functional collaboration and close partnership with engineering. These are some of the design thinking workshops I led to tackle complex problems and shape product vision."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/y1-financial-identity/workshop-customer-journey-map.webp",
+            "caption": "Customer journey mapping: visualising an end-to-end experience for the Y1 platform and with partners."
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/workshop-purpose-positioning-placement.webp",
+            "caption": "Purpose, positioning, placement: a long-term cross-functional collaboration that aligned platform teams and enabled seamless product integration."
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/workshop-functional-framework.webp",
+            "caption": "Functional framework: high-level functional flows and data elements mapped to help engineers build the data schemas and app framework."
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/workshop-brand-architecture.webp",
+            "caption": "Brand architecture: mapping user flows and multi-step, cross-platform information architecture with engineers and PMs."
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/workshop-diagnosis-insight-action.webp",
+            "caption": "Diagnosis, insight, action: diagnosing problems and identifying opportunities with the Y1 team."
+          }
+        ]
+      },
+      {
+        "id": "design-system",
+        "heading": "UX research and design system",
+        "body": [
+          "Designed a premium, dark-focused visual system to evoke trust, sophistication, and financial control — aligned with wealth and high-value financial experiences.",
+          "Due to NDA and confidentiality constraints, some project details and proprietary materials are not included."
+        ],
+        "images": []
+      },
+      {
+        "id": "ideate",
+        "heading": "Cooking up a better experience",
+        "body": [
+          "Defined the vision for a modern financial identity platform focused on safe wealth creation and controlled spending. Aligned on building a unified experience combining investments and prepaid financial behavior.",
+          "Started with low-fidelity sketches to quickly explore layout structures, information hierarchy, and key user flows before moving into high-fidelity designs.",
+          "Created low-fidelity wireframes through a combination of paper sketches, references from existing fintech apps, and rapid iterations to explore flows and layouts."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/y1-financial-identity/wireframe-01.webp",
+            "caption": "Low-fidelity wireframes"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/wireframe-02.webp",
+            "caption": "Low-fidelity wireframes"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/wireframe-03.webp",
+            "caption": "Low-fidelity wireframes"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/wireframe-04.webp",
+            "caption": "Low-fidelity wireframes"
+          }
+        ]
+      },
+      {
+        "id": "design",
+        "heading": "A highly curated experience",
+        "body": [
+          "Translated wireframes into high-fidelity prototypes with a focus on clarity, trust, and a premium financial experience."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/y1-financial-identity/cover.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/ui-01.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/ui-02.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/ui-03.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/ui-04.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/ui-05.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/ui-06.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/ui-07.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/ui-08.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/ui-09.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/ui-10.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/ui-11.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/ui-12.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/y1-financial-identity/ui-13.webp",
+            "caption": "High-fidelity UI"
+          }
+        ]
+      },
+      {
+        "id": "outcome",
+        "heading": "Impact",
+        "body": [
+          "Achieved early traction while building a unified platform that enables disciplined, goal-based wealth creation through safe financial products."
+        ],
+        "list": [
+          "Simplified wealth-building for emerging users",
+          "Encouraged disciplined financial behavior",
+          "Reduced friction between saving, investing, and spending",
+          "Created a scalable foundation for future financial products"
+        ],
+        "stats": [
+          {
+            "value": "2500+",
+            "caption": "app downloads"
+          },
+          {
+            "value": "₹2.5M+",
+            "caption": "AUM within 8 months"
+          },
+          {
+            "value": "Round 1",
+            "caption": "Shark Tank India Season 4, selected within three months of launch"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/work/y1-financial-identity/impact.webp",
+            "caption": null
+          }
+        ]
+      }
+    ],
+    "card_image": "/assets/work/y1-financial-identity/cover.webp"
+  },
+  {
+    "slug": "car-subscription",
+    "name": "Flexible Car Subscription & Peer Rental Platform",
+    "client": "Maruti Suzuki Subscribe (at Nagarro)",
+    "years": null,
+    "role": "Product designer; product strategy, UX/UI and interaction design",
+    "tags": [
+      "Automobile",
+      "Mobility",
+      "Subscription"
+    ],
+    "summary": "Designed a shared-mobility experience where people subscribe to a car on a fixed monthly plan and rent it out on selected days to offset the cost.",
+    "metric": {
+      "value": "10K+",
+      "caption": "users across 25+ cities"
+    },
+    "cover": "/assets/work/car-subscription/cover.webp",
+    "tools": "Figma, Miro, MS PowerPoint, Adobe Illustrator, Adobe Photoshop",
+    "note": "Client name comes from the page (\"Maruti Subscribe\") and the Anubhavv Tuli testimonial. The Webflow \"Key takeaways\" block on this page was copied from the contactless project, so it is omitted.",
+    "sections": [
+      {
+        "id": "context",
+        "heading": "Overview",
+        "body": [
+          "Designed a shared mobility experience that allows users to subscribe to a vehicle through a fixed monthly plan while also enabling them to rent out their car on selected days to offset subscription costs."
+        ],
+        "cards": [
+          {
+            "label": "Problem",
+            "text": "Low asset utilization and limited growth in traditional rental models constrained market expansion."
+          },
+          {
+            "label": "Challenge",
+            "text": "Drive market growth profitably — without VC backing — while pioneering a new mobility model in an untested market."
+          },
+          {
+            "label": "Solution",
+            "text": "Defined a dual-model strategy — subscription and peer rental — backed by market validation and phased rollout."
+          },
+          {
+            "label": "Impact",
+            "text": "Expanded market opportunity, improved unit economics, and established an early lead in flexible mobility."
+          }
+        ],
+        "images": []
+      },
+      {
+        "id": "discovery",
+        "heading": "Discover",
+        "body": [
+          "A subscription model for millennials who would rather rent a car than buy one, in an era where Uber, Ola, Zoomcar and similar services exist.",
+          "A survey of 20 participants identified which products and features people currently use, which cars they own, and their pain points, to determine which solution would be best to implement.",
+          "In-depth interviews with 5 participants then surfaced pain points, frustrations, needs and desires with existing products, to determine how Subscribe could improve the experience and support revenue growth.",
+          "A competitive market analysis identified competitors’ positioning to define the market strategy for Maruti Subscribe’s features and information structure."
+        ],
+        "stats": [
+          {
+            "value": "20",
+            "caption": "survey participants"
+          },
+          {
+            "value": "5",
+            "caption": "in-depth interviews"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/work/car-subscription/competitive-analysis.webp",
+            "caption": "Competitive market analysis"
+          }
+        ]
+      },
+      {
+        "id": "design-system",
+        "heading": "UX research and design system",
+        "body": [
+          "After the user interviews, all participant responses were synthesized to identify themes, opportunities, and features the client brand could focus on and improve.",
+          "Due to NDA and confidentiality constraints, some project details and proprietary materials are not included."
+        ],
+        "images": []
+      },
+      {
+        "id": "ideate",
+        "heading": "Cooking up a better experience",
+        "body": [
+          "Quick sketches got ideas on paper to establish which elements each screen needed, and to brainstorm specific UX flows and UI elements.",
+          "Using feedback and insights from research, analysis and sketching, a low-fidelity prototype was created to begin user testing.",
+          "Due to NDA, the sketches and low-fidelity prototype cannot be shared."
+        ],
+        "images": []
+      },
+      {
+        "id": "design",
+        "heading": "A highly curated experience",
+        "body": [
+          "A customer-centric interface with appealing aesthetics and an engaging experience."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/car-subscription/ui-01.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/car-subscription/ui-02.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/car-subscription/ui-03.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/car-subscription/ui-04.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/car-subscription/ui-05.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/car-subscription/ui-06.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/car-subscription/ui-07.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/car-subscription/ui-08.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/car-subscription/ui-09.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/car-subscription/ui-10.webp",
+            "caption": "High-fidelity UI"
+          }
+        ]
+      },
+      {
+        "id": "outcome",
+        "heading": "Impact",
+        "body": [
+          "Scaled adoption to 10K+ users with 50%+ annual growth, expanding across 25+ cities and delivering ~44% YoY revenue growth, while improving vehicle utilization and unit economics, enabling a profit-first model without external funding, increasing long-term retention, and establishing an early leadership position in subscription-based mobility."
+        ],
+        "stats": [
+          {
+            "value": "10K+",
+            "caption": "users"
+          },
+          {
+            "value": "25+",
+            "caption": "cities"
+          },
+          {
+            "value": "~44%",
+            "caption": "YoY revenue growth"
+          },
+          {
+            "value": "65%+",
+            "caption": "of users on 3–4 year plans"
+          }
+        ],
+        "quote": {
+          "text": "Saket is a vibrant UI/UX designer, we worked together for launching Maruti Suzuki Subscribe and his vision to provide a great customer experience helped us make this product successful.",
+          "author": "Anubhavv Tuli, Director, Nagarro"
+        },
+        "images": [
+          {
+            "src": "/assets/work/car-subscription/impact.webp",
+            "caption": null
+          }
+        ]
+      }
+    ],
+    "card_image": "/assets/work/car-subscription/home-card.webp"
+  },
+  {
+    "slug": "contactless-retail",
+    "name": "Contactless In-Store Shopping Experience",
+    "client": "Nagarro",
+    "years": null,
+    "role": "Product designer; product strategy, UX/UI and interaction design",
+    "tags": [
+      "Retail",
+      "Mobile web",
+      "Post-COVID"
+    ],
+    "summary": "Designed a lightweight, QR-first mobile web journey that lets shoppers browse, compare and buy in physical stores without touching products or installing an app.",
+    "metric": null,
+    "cover": "/assets/work/contactless-retail/cover.webp",
+    "tools": "Figma, Miro, MS PowerPoint, Adobe Illustrator, Adobe Photoshop",
+    "sections": [
+      {
+        "id": "context",
+        "heading": "Overview",
+        "body": [
+          "Designed a lightweight, QR-first shopping journey for post-COVID retail: a multi-functional platform enabling customers to explore and purchase products in physical stores without touching them, supporting contactless browsing, product discovery, and checkout."
+        ],
+        "cards": [
+          {
+            "label": "Problem",
+            "text": "Customers needed a safe, contactless way to explore products in-store without relying on physical interaction or app downloads."
+          },
+          {
+            "label": "Challenge",
+            "text": "Design a fast, no-app, QR-based experience that works seamlessly on mobile browsers under low connectivity conditions."
+          },
+          {
+            "label": "Solution",
+            "text": "A lightweight, QR-powered mobile web experience enabling instant, contactless product discovery without app installation."
+          },
+          {
+            "label": "Impact",
+            "text": "Reduced in-store friction, faster customer decision-making, and increased engagement through a seamless digital layer."
+          }
+        ],
+        "images": []
+      },
+      {
+        "id": "discovery",
+        "heading": "Discover",
+        "body": [
+          "A contactless in-store experience was explored for customers returning post-COVID, focusing on reducing physical interaction while enabling seamless product discovery through mobile devices.",
+          "A survey of in-store shoppers looked at browsing behavior, safety concerns, and how customers interact with products and staff during their shopping journey.",
+          "Quick interviews identified key pain points, expectations, and mobile usage patterns, to determine how a QR-based web experience could improve in-store engagement.",
+          "In the Indian retail context, most in-store digital solutions rely on heavy apps or basic QR use cases, leaving a gap for a fast, lightweight, and truly contactless web-based experience."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/contactless-retail/competitive-analysis.webp",
+            "caption": "Competitive market analysis"
+          }
+        ]
+      },
+      {
+        "id": "insights",
+        "heading": "Key takeaways",
+        "body": [],
+        "findings": [
+          "Customers prefer minimal physical interaction with products and store staff while browsing in-store",
+          "Users are more likely to engage with instant mobile web experiences than download apps",
+          "Slow or heavy web pages lead to drop-offs, especially on unstable store networks",
+          "Quick access to relevant product information is critical for faster decision-making",
+          "Too much information creates friction; users prefer concise, scannable content",
+          "Contextual, visual-first experiences feel more intuitive and reduce dependency on assistance"
+        ],
+        "images": []
+      },
+      {
+        "id": "design-system",
+        "heading": "UX research and design system",
+        "body": [
+          "A unified, scalable design system supports multiple retail experiences with a shared UX foundation and adaptable visual themes: a single system with dual UI themes, consistent in experience while allowing distinct brand expressions.",
+          "Due to NDA and confidentiality constraints, some project details and proprietary materials are not included."
+        ],
+        "images": []
+      },
+      {
+        "id": "ideate",
+        "heading": "Cooking up a better experience",
+        "body": [
+          "Quick explorations mapped how users would interact with QR codes in-store and what information hierarchy would enable fast decision-making.",
+          "Rough sketches explored different QR entry points, user flows, and UI patterns for quick in-aisle interactions while minimizing steps and cognitive load.",
+          "Using insights from research and early explorations, a low-fidelity prototype tested usability, performance expectations, and ease of navigation in real store scenarios.",
+          "Due to NDA, the sketches and low-fidelity prototype cannot be shared."
+        ],
+        "images": []
+      },
+      {
+        "id": "design",
+        "heading": "A highly curated experience",
+        "body": [
+          "A high-fidelity UI translated the QR-based experience into a fast, intuitive mobile web interface, focused on clarity, speed, and ease of use in real in-store conditions.",
+          "Screens take a visual-first approach so product information is easy to scan, with minimal steps for browsing, comparing, and deciding.",
+          "The final prototype emphasized performance-optimized components, consistent design patterns, and responsive layouts for seamless use across devices and varying network conditions."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/contactless-retail/ui-01.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/contactless-retail/ui-02.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/contactless-retail/ui-03.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/contactless-retail/ui-04.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/contactless-retail/ui-05.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/contactless-retail/ui-06.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/contactless-retail/ui-07.webp",
+            "caption": "High-fidelity UI"
+          },
+          {
+            "src": "/assets/work/contactless-retail/ui-08.webp",
+            "caption": "High-fidelity UI"
+          }
+        ]
+      },
+      {
+        "id": "outcome",
+        "heading": "Impact",
+        "body": [
+          "Improved in-store efficiency and user experience by enabling a seamless, contactless shopping journey that reduces friction and accelerates decision-making."
+        ],
+        "images": []
+      }
+    ],
+    "card_image": "/assets/work/contactless-retail/home-card.webp"
+  },
+  {
+    "slug": "customer-purchase-account",
+    "name": "Transforming Customer Purchase & Account Experience",
+    "client": "Nagarro",
+    "years": null,
+    "role": "Product designer; product strategy, UX/UI and interaction design",
+    "tags": [
+      "Retail",
+      "B2B",
+      "Platform"
+    ],
+    "summary": "Designed one platform that brings marketing, product discovery, purchasing and post-sales service together for buyers, businesses, dealers and admins.",
+    "metric": null,
+    "cover": "/assets/work/customer-purchase-account/cover.webp",
+    "tools": "Figma, Miro, MS PowerPoint, Adobe Illustrator, Adobe Photoshop",
+    "note": "End client is not named on the Webflow page (some image filenames reference a brand); left as Nagarro. Webflow Key takeaways block was copied from the contactless project, so omitted. Impact paragraph on the page duplicated the prototype text, so the overview Impact line is used.",
+    "sections": [
+      {
+        "id": "context",
+        "heading": "Overview",
+        "body": [
+          "Designed a unified digital experience that brings together marketing, product discovery, purchasing, and post-sales service into a single platform. By mapping end-to-end user journeys across multiple user types, the solution simplifies complex workflows, improves navigation, and enables seamless interaction across the entire customer lifecycle."
+        ],
+        "cards": [
+          {
+            "label": "Problem",
+            "text": "Disconnected journeys across discovery, purchase, and service created friction and inefficiencies for users."
+          },
+          {
+            "label": "Challenge",
+            "text": "Unify complex multi-user workflows (buyer, business, dealer, admin) into a seamless digital experience."
+          },
+          {
+            "label": "Solution",
+            "text": "An end-to-end platform integrating product discovery, ordering, account management, and support — backed by structured journeys, improved navigation, and intelligent search."
+          },
+          {
+            "label": "Impact",
+            "text": "Streamlined user journeys, reduced friction, and a consistent, scalable digital experience across the lifecycle."
+          }
+        ],
+        "images": []
+      },
+      {
+        "id": "discovery",
+        "heading": "Discover",
+        "body": [
+          "Explored how users interact across fragmented touchpoints — website, product discovery, purchasing, and post-sales service — to identify gaps in the overall experience.",
+          "Stakeholder discussions and product walkthroughs uncovered existing workflows across user types (buyer, business, dealer, admin).",
+          "Mapped current user journeys and analyzed platform gaps through industry benchmarking and feature comparisons, evaluating leading platforms for feature coverage, user experience, and gaps across discovery and purchase."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/customer-purchase-account/competitive-analysis.webp",
+            "caption": "Competitive market analysis"
+          }
+        ]
+      },
+      {
+        "id": "design-system",
+        "heading": "UX research and design system",
+        "body": [
+          "Defined a scalable and consistent design framework to unify experiences across key user journeys and touchpoints.",
+          "Due to NDA and confidentiality constraints, some project details and proprietary materials are not included."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/customer-purchase-account/design-system-01.webp",
+            "caption": "Design framework"
+          },
+          {
+            "src": "/assets/work/customer-purchase-account/design-system-02.webp",
+            "caption": "Design framework"
+          },
+          {
+            "src": "/assets/work/customer-purchase-account/design-system-03.webp",
+            "caption": "Design framework"
+          }
+        ]
+      },
+      {
+        "id": "ideate",
+        "heading": "Cooking up a better experience",
+        "body": [
+          "Started with stakeholder alignment on business goals, user segments, and existing system constraints to establish a clear foundation.",
+          "Explored multiple layout directions through quick sketches and collaborative discussions to align user flows and system structure."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/customer-purchase-account/ideate-landing.webp",
+            "caption": "Landing"
+          },
+          {
+            "src": "/assets/work/customer-purchase-account/ideate-software-3.webp",
+            "caption": "Software"
+          },
+          {
+            "src": "/assets/work/customer-purchase-account/ideate-software-1.webp",
+            "caption": "Software"
+          },
+          {
+            "src": "/assets/work/customer-purchase-account/ideate-relocation.webp",
+            "caption": "Relocation"
+          }
+        ]
+      },
+      {
+        "id": "design",
+        "heading": "A highly curated experience",
+        "body": [
+          "A high-fidelity prototype delivers a seamless, scalable, user-centric experience across marketing, purchase, and account journeys."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/customer-purchase-account/proto-renewal-35.webp",
+            "caption": "Renewal"
+          },
+          {
+            "src": "/assets/work/customer-purchase-account/proto-retail-account.webp",
+            "caption": "Account (retail)"
+          },
+          {
+            "src": "/assets/work/customer-purchase-account/proto-invoices.webp",
+            "caption": "Invoices"
+          },
+          {
+            "src": "/assets/work/customer-purchase-account/proto-renewal-38.webp",
+            "caption": "Renewal"
+          },
+          {
+            "src": "/assets/work/customer-purchase-account/proto-product-details.webp",
+            "caption": "Product details page"
+          }
+        ]
+      },
+      {
+        "id": "outcome",
+        "heading": "Impact",
+        "body": [
+          "Streamlined user journeys, reduced friction, and enabled a consistent, scalable digital experience across the customer lifecycle."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/customer-purchase-account/impact-homepage.webp",
+            "caption": "Homepage"
+          }
+        ]
+      }
+    ],
+    "card_image": "/assets/work/customer-purchase-account/home-card.webp"
+  }
+]

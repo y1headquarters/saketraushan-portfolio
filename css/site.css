@@ -488,3 +488,43 @@ a.c-card:hover .arrow { transform: rotate(-45deg); background: var(--accent); co
   font-weight: 500; transition: background .3s, color .3s;
 }
 .tpl-link:hover { background: #fff; color: #000; }
+
+/* =========================================================
+   2026-12-11: case studies aligned with the homepage system
+   ========================================================= */
+@font-face { font-family: "PP Neue Montreal"; src: url("/assets/fonts/PPNeueMontreal-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+:root {
+  --bg: #fbfbf9; --bg-2: #f4f4f4; --card: #ffffff; --ink: #101010; --ink-2: #4a4a4a; --muted: #757575; --line: #e9e9e9;
+  --accent: #ff5900;
+  --sans: "PP Neue Montreal", "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mono: "Geist Mono", ui-monospace, Menlo, monospace;
+}
+body { font-weight: 400; }
+.mono, .sec-num, .sec-label, .meta-row div span, .cs-cover figcaption { font-family: var(--mono); font-weight: 300; letter-spacing: .02em; }
+.cs-hero h1, .cs-sec h2, .next-cs b, .foot-name { font-weight: 500; }
+.cs-hero h1 { letter-spacing: -.03em; }
+.cs-sec h2 { letter-spacing: -.025em; }
+.tag { font-family: var(--mono); font-size: 12px; font-weight: 300; text-transform: uppercase; letter-spacing: .02em; padding: 2px 6px; border-radius: 6px; border: 1px solid #dadada; background: #fff; color: #757575; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; }
+.cs-sec p, .cs-sec li { font-size: 17px; line-height: 1.55; letter-spacing: -.005em; color: #555; }
+.cs-sec ul { margin: 14px 0 0; }
+.cs-cover-img { border-radius: 16px; padding: 2px; background: rgba(244,244,244,.8); }
+.cs-cover-img img { width: 100%; border-radius: 12px; cursor: zoom-in; }
+.statrow { display: grid; gap: 2px; padding: 2px; border-radius: 16px; background: rgba(244,244,244,.8); margin: 28px 0 6px; }
+.statrow.n1 { grid-template-columns: 1fr; } .statrow.n2 { grid-template-columns: repeat(2, 1fr); } .statrow.n3 { grid-template-columns: repeat(3, 1fr); } .statrow.n4 { grid-template-columns: repeat(4, 1fr); }
+.statrow div { background: #fff; border-radius: 12px; padding: 22px 22px 18px; min-height: 130px; display: flex; flex-direction: column; justify-content: space-between; }
+.statrow b { font-size: clamp(32px, 3.4vw, 46px); font-weight: 500; letter-spacing: -.03em; line-height: 1; }
+.statrow span { font-size: 14px; color: #757575; line-height: 1.3; }
+@media (max-width: 760px) { .statrow.n3, .statrow.n4 { grid-template-columns: 1fr 1fr; } }
+.gallery.wide { flex-direction: column; overflow: visible; }
+.gallery.wide figure { width: 100%; }
+.gallery.wide img { border-radius: 12px; }
+.cards-3 div { border-radius: 12px; }
+.cards-3 b { font-family: var(--mono); font-size: 12px; font-weight: 400; text-transform: uppercase; letter-spacing: .02em; color: var(--accent); }
+blockquote.quote { margin: 30px 0 0; padding: 22px 24px; border: 0; border-radius: 16px; background: #101010; color: #fff; font-size: 20px; line-height: 1.4; letter-spacing: -.02em; max-width: 46ch; }
+blockquote.quote cite { display: block; margin-top: 14px; font-style: normal; font-family: var(--mono); font-size: 12px; font-weight: 300; text-transform: uppercase; letter-spacing: .02em; color: #a9a9a9; }
+.pillnav { background: #101010; border: 1px solid #3d3c3c; border-radius: 14px; }
+.pillnav .logo-dot { background: var(--accent); }
+.pillnav .cta:hover { background: var(--accent); }
+.funnel div:last-child { background: var(--accent); }
+.foot-cells i { background: var(--accent); }
