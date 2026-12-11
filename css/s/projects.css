@@ -127,3 +127,5 @@
 
 /* "All projects" link under the three rows */
 .projects .projects__more { display: flex; justify-content: center; }
+.projects .tile--y1 { background: #0a1a8c; overflow: clip; }
+.projects .tile--y1 .tile__photo { inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }

@@ -86,7 +86,7 @@ def page(p, nxt):
 <body>
 <header class="topbar">
   <a class="name" href="/">Saket Raushan</a>
-  <span class="topright"><span class="role">Case study · {e(p.get('client'))}</span><a class="tpl-link" href="/template/">Portfolio template ↗</a></span>
+  <span class="topright"><span class="role">Case study · {e(p.get('client'))}</span><a class="tpl-link" href="/assets/saket-raushan-resume.pdf" target="_blank" rel="noopener">Resume ↗</a></span>
 </header>
 <main class="wrap">
   <section class="cs-hero" id="top">
