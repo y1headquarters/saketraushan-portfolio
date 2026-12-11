@@ -1,0 +1,58 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="ni-fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a45"/><stop offset=".5" stop-color="#ff5c06"/><stop offset="1" stop-color="#ec4c00"/></linearGradient>
+    <linearGradient id="ni-rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+  </defs>
+  <symbol id="ni-tile" viewBox="0 0 28 28"><rect width="28" height="28" rx="8" fill="url(#ni-fill)"/><rect x=".5" y=".5" width="27" height="27" rx="7.5" fill="none" stroke="url(#ni-rim)"/></symbol>
+  <symbol id="ni-hero" viewBox="0 0 28 28"><use href="#ni-tile"/><svg x="1" y="1" width="26" height="26" viewBox="0 0 32 32"><g fill="#fff"><rect x="12.23" y="5.85" width="11.8" height="3.3" rx="1.1"/><rect x="7.98" y="10.1" width="3.3" height="3.3" rx="1.1"/><rect x="12.23" y="14.35" width="7.55" height="3.3" rx="1.1"/><rect x="20.73" y="18.6" width="3.3" height="3.3" rx="1.1"/><rect x="7.98" y="22.85" width="11.8" height="3.3" rx="1.1"/></g></svg></symbol>
+  <symbol id="ni-mission" viewBox="0 0 28 28"><use href="#ni-tile"/><g fill="none" stroke="#fff"><circle data-level="1" cx="14" cy="14" r="8.4" stroke-width="2.2"/><circle data-level="2" cx="14" cy="14" r="4.6" stroke-width="2.2"/></g><circle data-level="3" cx="14" cy="14" r="1.7" fill="#fff"/></symbol>
+  <symbol id="ni-projects" viewBox="0 0 28 28"><use href="#ni-tile"/><g fill="#fff"><rect x="7" y="7" width="6" height="6" rx="1.8"/><rect x="15" y="7" width="6" height="6" rx="1.8" opacity=".55"/><rect x="7" y="15" width="6" height="6" rx="1.8" opacity=".55"/><rect x="15" y="15" width="6" height="6" rx="1.8"/></g></symbol>
+  <symbol id="ni-how-i-work" viewBox="0 0 28 28"><use href="#ni-tile"/><g fill="#fff"><rect x="6.5" y="7.5" width="9" height="3.4" rx="1.2"/><rect x="10" y="12.3" width="9" height="3.4" rx="1.2" opacity=".75"/><rect x="13.5" y="17.1" width="8" height="3.4" rx="1.2"/></g></symbol>
+  <symbol id="ni-services" viewBox="0 0 28 28"><use href="#ni-tile"/><path fill="#fff" d="M14 5.5c.5 4.6 3.9 8 8.5 8.5-4.6.5-8 3.9-8.5 8.5-.5-4.6-3.9-8-8.5-8.5 4.6-.5 8-3.9 8.5-8.5Z"/></symbol>
+  <symbol id="ni-about" viewBox="0 0 28 28"><use href="#ni-tile"/><g fill="#fff"><rect x="9.2" y="9" width="3" height="4.2" rx="1.2"/><rect x="15.8" y="9" width="3" height="4.2" rx="1.2"/></g><path d="M9 16.4c1.2 1.9 2.9 2.9 5 2.9s3.8-1 5-2.9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></symbol>
+</svg>
+<nav id="site-nav" class="nav" aria-label="Primary" data-nav data-open="false">
+  <div class="nav__bar">
+    <span class="nav__pill" aria-hidden="true" data-nav-pill></span>
+    <ul class="nav__list" role="list">
+      <li><a class="nav__link" href="#hero" data-nav-link="hero" aria-current="location"><span class="nav__icon" data-nav-icon="hero" aria-hidden="true"><svg class="nav__glyph"><use href="#ni-hero"/></svg></span><span class="nav__text" style="--label-w:25px">Hey</span></a></li>
+      <li><a class="nav__link" href="#mission" data-nav-link="mission"><span class="nav__icon" data-nav-icon="mission" aria-hidden="true"><svg class="nav__glyph" viewBox="0 0 28 28"><use href="#ni-tile"/><g fill="none" stroke="#fff"><circle data-level="1" cx="14" cy="14" r="8.4" stroke-width="2.2"/><circle data-level="2" cx="14" cy="14" r="4.6" stroke-width="2.2"/></g><circle data-level="3" cx="14" cy="14" r="1.7" fill="#fff"/></svg></span><span class="nav__text" style="--label-w:46px">Mission</span></a></li>
+      <li><a class="nav__link" href="#projects" data-nav-link="projects"><span class="nav__icon" data-nav-icon="projects" aria-hidden="true"><svg class="nav__glyph"><use href="#ni-projects"/></svg></span><span class="nav__text" style="--label-w:49px">Projects</span></a></li>
+      <li><a class="nav__link" href="#how-i-work" data-nav-link="how-i-work"><span class="nav__icon" data-nav-icon="how-i-work" aria-hidden="true"><svg class="nav__glyph"><use href="#ni-how-i-work"/></svg></span><span class="nav__text" style="--label-w:66px">How I work</span></a></li>
+      <li><a class="nav__link" href="#services" data-nav-link="services"><span class="nav__icon" data-nav-icon="services" aria-hidden="true"><svg class="nav__glyph"><use href="#ni-services"/></svg></span><span class="nav__text" style="--label-w:31px">Skills</span></a></li>
+      <li><a class="nav__link" href="#about" data-nav-link="about"><span class="nav__icon" data-nav-icon="about" aria-hidden="true"><svg class="nav__glyph"><use href="#ni-about"/></svg></span><span class="nav__text" style="--label-w:20px">Me</span></a></li>
+    </ul>
+    <div class="nav__current" aria-hidden="true" data-nav-current-pill>
+      <span class="nav__current-icon">
+        <span class="nav__icon is-current" data-nav-icon="hero"><svg class="nav__glyph"><use href="#ni-hero"/></svg></span>
+        <span class="nav__icon" data-nav-icon="mission"><svg class="nav__glyph" viewBox="0 0 28 28"><use href="#ni-tile"/><g fill="none" stroke="#fff"><circle data-level="1" cx="14" cy="14" r="8.4" stroke-width="2.2"/><circle data-level="2" cx="14" cy="14" r="4.6" stroke-width="2.2"/></g><circle data-level="3" cx="14" cy="14" r="1.7" fill="#fff"/></svg></span>
+        <span class="nav__icon" data-nav-icon="projects"><svg class="nav__glyph"><use href="#ni-projects"/></svg></span>
+        <span class="nav__icon" data-nav-icon="how-i-work"><svg class="nav__glyph"><use href="#ni-how-i-work"/></svg></span>
+        <span class="nav__icon" data-nav-icon="services"><svg class="nav__glyph"><use href="#ni-services"/></svg></span>
+        <span class="nav__icon" data-nav-icon="about"><svg class="nav__glyph"><use href="#ni-about"/></svg></span>
+      </span>
+      <span class="nav__text nav__label" data-nav-current-label>Hey</span>
+    </div>
+    <div class="nav__actions">
+      <a class="nav__cta" href="#contact" data-nav-link="contact"><span class="nav__text trim" style="--label-w:80px">Get in Touch</span></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Menu" data-nav-toggle><span class="nav__burger" aria-hidden="true"><span></span><span></span></span></button>
+    </div>
+  </div>
+  <div class="nav__progress">
+    <span class="nav__meta mono trim" aria-hidden="true" data-nav-index>01</span>
+    <span class="nav__ticks" role="slider" tabindex="0" aria-label="Page position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0% — Hey" data-nav-progress data-count="115"><span class="nav__handle" aria-hidden="true"></span><span class="nav__preview" aria-hidden="true" data-nav-preview></span></span>
+    <span class="nav__meta nav__meta--end mono trim" aria-hidden="true" data-nav-percent>00%</span>
+    <button class="nav__sound" type="button" data-sound-toggle data-state="on" aria-pressed="true" aria-label="Interaction sounds"><span class="sr-only" data-sound-label>Sound on</span><svg class="nav__sound-glyph" width="11" height="9" viewBox="0 0 11 9" fill="currentColor" aria-hidden="true"><path d="M.5 3.2h1.9L5.2.4v8.2L2.4 5.8H.5z"/><g class="nav__sound-waves" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6.8 3a2.2 2.2 0 0 1 0 3"/><path d="M8.2 1.2a4.6 4.6 0 0 1 0 6.6"/></g><path class="nav__sound-mute" d="M7.1 3.1l2.8 2.8m0-2.8L7.1 5.9" fill="none" stroke="currentColor" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="nav__menu" id="site-nav-menu" data-nav-menu inert>
+    <ul class="nav__menu-list" role="list">
+      <li><a class="nav__menu-link" href="#hero" data-nav-link="hero" aria-current="location"><span class="nav__text">Hey</span><span class="nav__menu-dot" aria-hidden="true"></span></a></li>
+      <li><a class="nav__menu-link" href="#mission" data-nav-link="mission"><span class="nav__text">Mission</span><span class="nav__menu-dot" aria-hidden="true"></span></a></li>
+      <li><a class="nav__menu-link" href="#projects" data-nav-link="projects"><span class="nav__text">Projects</span><span class="nav__menu-dot" aria-hidden="true"></span></a></li>
+      <li><a class="nav__menu-link" href="#how-i-work" data-nav-link="how-i-work"><span class="nav__text">How I work</span><span class="nav__menu-dot" aria-hidden="true"></span></a></li>
+      <li><a class="nav__menu-link" href="#services" data-nav-link="services"><span class="nav__text">Skills</span><span class="nav__menu-dot" aria-hidden="true"></span></a></li>
+      <li><a class="nav__menu-link" href="#about" data-nav-link="about"><span class="nav__text">Me</span><span class="nav__menu-dot" aria-hidden="true"></span></a></li>
+    </ul>
+  </div>
+</nav>
+<div class="pblur pblur--bottom pblur--fixed nav-blur" style="--pb-size:clamp(104px, 15vh, 150px);--pb-tint-o:0;--pb-fallback:transparent;--pb-z:999" aria-hidden="true"><span class="pblur__layer" style="--b:2px;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 20%,#000 40%,transparent 60%);mask-image:linear-gradient(to bottom,transparent 0%,#000 20%,#000 40%,transparent 60%)"></span><span class="pblur__layer" style="--b:4px;-webkit-mask-image:linear-gradient(to bottom,transparent 20%,#000 40%,#000 60%,transparent 80%);mask-image:linear-gradient(to bottom,transparent 20%,#000 40%,#000 60%,transparent 80%)"></span><span class="pblur__layer" style="--b:8px;-webkit-mask-image:linear-gradient(to bottom,transparent 40%,#000 60%,#000 80%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 40%,#000 60%,#000 80%,transparent 100%)"></span><span class="pblur__layer" style="--b:16px;-webkit-mask-image:linear-gradient(to bottom,transparent 60%,#000 80%);mask-image:linear-gradient(to bottom,transparent 60%,#000 80%)"></span><span class="pblur__wash"></span></div>

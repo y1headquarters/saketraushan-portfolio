@@ -1,0 +1,129 @@
+/* 02 · Projects + "And many more new friends" dock */
+.projects { --baseline-fix: .5px; background: var(--paper); flex-direction: column; align-items: center; gap: 48px; padding-block: 80px; display: flex; position: relative; }
+.projects .projects__inner { flex-direction: column; gap: 48px; display: flex; }
+.projects .projects__head { flex-direction: column; align-items: flex-start; gap: 24px; display: flex; }
+.projects .projects__title { top: var(--baseline-fix); letter-spacing: -.03em; color: var(--ink); font-size: clamp(34px, 24px + 1.6667vw, 48px); font-weight: 500; line-height: round(1.15em, 1px); position: relative; }
+.projects .projects__list { flex-direction: column; gap: 40px; display: flex; }
+
+.projects .project { border-radius: var(--r-surface); background: #f4f4f4cc; grid-template-columns: minmax(0, 405fr) minmax(176px, 182fr) minmax(0, 685fr); gap: 2px; height: 458px; padding: 2px; display: grid; position: relative; }
+.projects .card { border-radius: var(--r-surface-sm); background: var(--n0); flex-direction: column; justify-content: space-between; align-items: flex-start; gap: 32px; min-width: 0; padding: 24px; display: flex; position: relative; overflow: clip; }
+.projects .info__body { flex-direction: column; align-items: flex-start; gap: 16px; width: 100%; display: flex; }
+.projects .info__tags { flex-wrap: wrap; gap: 4px; display: flex; }
+.projects .info__tags li { display: flex; }
+.projects .info__client, .projects .info__years { height: 9px; }
+.projects .info__client { color: var(--n900); font-weight: 400; }
+.projects .info__years { color: var(--n600); }
+.projects .info__title { top: var(--baseline-fix); max-width: var(--title-w, 100%); letter-spacing: -.01em; color: var(--ink); font-size: 20px; font-weight: 500; line-height: 1.15; position: relative; }
+.projects .info__desc { letter-spacing: -.005em; color: var(--n600); text-wrap: pretty; font-size: 14px; font-weight: 400; line-height: 20px; }
+.projects .info__cta { display: flex; }
+.projects .info__cta .btn--off .btn__label { color: var(--n400); }
+
+.projects .metric__value { letter-spacing: -.005em; color: var(--ink); white-space: nowrap; font-size: 42px; font-weight: 400; line-height: 48px; position: relative; }
+.projects .metric__num { display: inline-block; }
+.projects .metric__caption { top: var(--baseline-fix); letter-spacing: -.005em; max-width: 134px; color: var(--ink); font-size: 16px; font-weight: 400; line-height: 18px; position: relative; }
+
+.projects .media { --u: min(calc(100cqw / 685), calc(100cqh / 454)); border-radius: var(--r-surface-sm); isolation: isolate; background: #efefef; min-width: 0; position: relative; overflow: clip; container-type: size; }
+.projects .media::after { content: ""; z-index: 2; border-radius: inherit; box-shadow: inset 0 0 0 1.5px var(--n0); pointer-events: none; position: absolute; inset: 0; }
+.projects .media__img { max-width: none; position: absolute; top: 0; left: 0; }
+.projects .media__img--cover { object-fit: cover; object-position: 50% 50%; width: 100%; height: 100%; }
+.projects .media__label { z-index: 1; color: var(--n0); mix-blend-mode: exclusion; pointer-events: none; position: absolute; bottom: 16px; left: 16px; }
+.projects .media__link { z-index: 3; border-radius: var(--r-surface-sm); position: absolute; inset: 0; }
+
+/* hovering the picture lights up the card's CTA */
+@media (hover: hover) {
+  .projects .project:has(.media__link:hover) .info__cta .btn--light { border-color: var(--n200); box-shadow: 0 6px 20px -10px #02060a2e; }
+  .projects .project:has(.media__link:hover) .info__cta .btn__glyph { transform: translate(2.5px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .projects .media__img { transition: scale .4s var(--ease-out); }
+  .projects .project:has(:focus-visible) .media__img { scale: 1.03; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .projects .project:has(.media__link:hover) .media__img { scale: 1.03; }
+}
+
+@media (width <= 1200px) {
+  .projects { gap: 44px; padding-block: 72px; }
+  .projects .projects__inner { gap: 44px; }
+  .projects .projects__list { gap: 32px; }
+  .projects .project { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); height: auto; container-type: inline-size; }
+  .projects .card { min-height: 360px; }
+  .projects .info__desc { max-width: 460px; }
+  .projects .metric__caption { text-wrap: balance; max-width: 200px; }
+  .projects .media { grid-column: 1 / -1; height: round(56.25cqw, 1px); }
+  .projects .media__img--cover { object-position: 50% 30%; }
+}
+@media (width <= 640px) {
+  .projects { gap: 40px; padding-block: 56px; }
+  .projects .projects__inner { gap: 36px; }
+  .projects .projects__head { gap: 20px; }
+  .projects .projects__list { gap: 24px; }
+  .projects .project { border-radius: max(0px, var(--r-surface) - 2px); grid-template-columns: minmax(0, 1fr); }
+  .projects .card { border-radius: max(0px, var(--r-surface-sm) - 2px); min-height: 0; padding: 20px; }
+  .projects .info { gap: 40px; }
+  .projects .metric { flex-direction: row; align-items: flex-end; gap: 24px; }
+  .projects .metric__value { font-size: 40px; line-height: 1; }
+  .projects .metric__caption { text-align: right; max-width: 160px; }
+  .projects .media { border-radius: max(0px, var(--r-surface-sm) - 2px); height: round(75cqw, 1px); }
+  .projects .media__label { bottom: 14px; left: 14px; }
+}
+
+/* ---- friends dock ---- */
+.projects .friends { --tile: 72px; --dock-gap: 6px; --dock-radius: 20px; flex-direction: column; align-items: center; gap: 16px; width: 100%; display: flex; }
+.projects .friends__title { top: var(--baseline-fix, .5px); letter-spacing: -.005em; color: var(--ink); text-align: center; font-size: 16px; font-weight: 400; line-height: 18px; position: relative; }
+.projects .friends__rule { width: 100%; height: 0; display: block; position: relative; }
+.projects .friends__rule::before { content: ""; background: repeating-linear-gradient(90deg, #eaeaeabf 0 3px, #0000 3px 9px) 50% 0 / 100% 1px no-repeat; position: absolute; inset: -.5px 0; }
+.projects .friends__bar { position: relative; }
+.projects .friends__dock { isolation: isolate; justify-content: center; align-items: center; gap: var(--dock-gap); padding: var(--dock-gap); border-radius: var(--dock-radius); flex-wrap: wrap; display: flex; position: relative; }
+.projects .friends__dock::before { content: ""; z-index: -1; border-radius: inherit; transform: scaleX(var(--dock-sx, 1)); background: #f4f4f4cc; position: absolute; inset: 0; box-shadow: inset 0 0 0 1px #e9e9e9bf, 0 24px 56px #02060a0d; }
+
+.projects .tile { width: var(--tile); height: var(--tile); transform-origin: 50% 100%; border-radius: 25%; flex: none; position: relative; box-shadow: var(--icon-shadow); overflow: clip; }
+.projects .tile__art { pointer-events: none; max-width: none; position: absolute; transition: translate .45s var(--ease-out), scale .45s var(--ease-out); }
+.projects .tile::after { content: ""; border-radius: inherit; pointer-events: none; opacity: 0; mix-blend-mode: overlay; background: linear-gradient(115deg, #0000 26%, #ffffffe6 48%, #0000 70%) 130% 0 / 250% 100% no-repeat; position: absolute; inset: 0; }
+
+.projects .tile--raushco { background: #0c0c0c; }
+.projects .tile--raushco .tile__art { width: 100%; height: 100%; inset: 0; object-fit: cover; }
+.projects .tile--y1 { background: radial-gradient(90% 70% at 30% 15%, #3a3a3a 0%, #151515 55%, #050505 100%); }
+.projects .tile--y1 .tile__glyph { inset: 0; display: grid; place-items: center; color: #f4f4f4; font-family: Georgia, "Times New Roman", serif; font-size: calc(var(--tile) * .42); letter-spacing: -.04em; line-height: 1; text-shadow: 0 1px 0 #0006; }
+.projects .tile--site { background: var(--primary); }
+.projects .tile--site .tile__art { inset: 0; width: 100%; height: 100%; border-radius: 0; }
+.projects .tile--more { background: var(--n0); box-shadow: var(--icon-shadow), inset 0 0 0 1px var(--line); }
+.projects .tile--more .tile__plus { width: 38.8889%; height: 38.8889%; top: 30.5556%; left: 30.5556%; border-radius: 28.57%; background: var(--n900); }
+.projects .tile--more .tile__plus::before, .projects .tile--more .tile__plus::after { content: ""; position: absolute; left: 50%; top: 50%; width: 46%; height: 1.5px; border-radius: 1px; background: var(--n0); translate: -50% -50%; }
+.projects .tile--more .tile__plus::after { rotate: 90deg; }
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .projects .tile:hover::after { opacity: 1; transition: background-position .9s var(--ease-out), opacity .15s linear; background-position: -30% 0; }
+  .projects .tile--y1:hover .tile__art { translate: 0 -9%; scale: 1.12; }
+  .projects .tile--raushco:hover .tile__art, .projects .tile--site:hover .tile__art, .projects .tile--more:hover .tile__art { scale: 1.06; }
+}
+.projects .tile__link { border-radius: inherit; display: block; position: absolute; inset: 0; }
+.projects .tile__link:focus-visible { outline-offset: 4px; border-radius: 25%; }
+.projects .tile__hl { border-radius: inherit; background: var(--primary); mix-blend-mode: multiply; --hole: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' rx='8'/%3E%3C/svg%3E"); -webkit-mask: linear-gradient(#000 0 0), var(--hole) 50% 50% / 38.8889% 38.8889% no-repeat; -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0), var(--hole) 50% 50% / 38.8889% 38.8889% no-repeat; mask-composite: exclude; opacity: 0; transition: opacity .3s var(--ease-out); pointer-events: none; position: absolute; inset: 0; }
+.projects .tile__link:hover .tile__hl, .projects .tile__link:focus-visible .tile__hl { opacity: 1; }
+
+/* hover preview above the dock */
+.projects .friends__modal { --open-ease: cubic-bezier(.16, 1, .3, 1); z-index: 20; border: 1px solid var(--n700); background: var(--ink); transform-origin: 50% 100%; clip-path: inset(62% 8% 0 round 18px); filter: blur(6px); opacity: 0; visibility: hidden; pointer-events: none; width: 312px; border-radius: 18px; padding: 6px; position: absolute; bottom: calc(100% + 32px); left: 50%; translate: -50% 18px; scale: .9; box-shadow: 0 30px 70px -20px #02060a73; transition: opacity .25s var(--ease-out), translate .22s var(--ease-out), scale .22s var(--ease-out), clip-path .22s var(--ease-out), filter .18s var(--ease-out), visibility 0s linear .22s; }
+.projects .friends__modal.is-open { opacity: 1; visibility: visible; clip-path: inset(0 round 18px); filter: blur(0); translate: -50% 0; scale: 1; transition: opacity .2s var(--ease-out), translate .4s var(--open-ease), scale .4s var(--open-ease), clip-path .35s var(--open-ease), filter .25s var(--ease-out), visibility 0s; }
+.projects .friends__modal:has(.fmodal__item--banner.is-active) { width: auto; }
+.projects .fmodal__item { display: none; }
+.projects .fmodal__item.is-active { display: block; }
+.projects .fmodal__screen { aspect-ratio: 640 / 720; background: #000; border-radius: 12px; overflow: clip; }
+.projects .fmodal__screen img { object-fit: cover; width: 100%; height: 100%; max-width: none; transition: scale .5s var(--open-ease); scale: 1.08; }
+.projects .friends__modal.is-open .fmodal__screen img { scale: 1; }
+.projects .fmodal__caption { justify-content: space-between; align-items: baseline; gap: 8px; padding: 10px 6px 4px; display: flex; opacity: 0; translate: 0 6px; transition: opacity .2s, translate .3s var(--ease-out); }
+.projects .friends__modal.is-open .fmodal__caption { opacity: 1; translate: 0; transition: opacity .25s var(--ease-out) 80ms, translate .3s var(--open-ease) 80ms; }
+.projects .fmodal__item--banner .fmodal__caption { white-space: nowrap; gap: 24px; padding: 6px 8px 4px; }
+.projects .fmodal__name { color: var(--n0); letter-spacing: -.02em; font-size: 14px; font-weight: 500; }
+.projects .fmodal__note { color: var(--n500); text-align: right; font-size: 10px; }
+@media (prefers-reduced-motion: reduce) { .projects .friends__modal { filter: none; } }
+@media (hover: none), (pointer: coarse) { .projects .friends__modal { display: none; } }
+
+@media (width <= 640px) { .projects .friends { gap: 14px; } }
+@media (width <= 520px) {
+  .projects .friends { --tile: min(52px, round(down, (100vw - 40px - 38px) / 6, 1px)); --dock-gap: 5px; --dock-radius: 16px; }
+  .projects .friends__dock { flex-wrap: nowrap; }
+}
+
+/* "All projects" link under the three rows */
+.projects .projects__more { display: flex; justify-content: center; }

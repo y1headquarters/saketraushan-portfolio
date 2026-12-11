@@ -13,279 +13,717 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Geist+Mono:wght@300;400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/home.css">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/s/hero.css">
+  <link rel="stylesheet" href="/css/s/mission.css">
+  <link rel="stylesheet" href="/css/s/projects.css">
+  <link rel="stylesheet" href="/css/s/services.css">
+  <link rel="stylesheet" href="/css/s/about.css">
+  <link rel="stylesheet" href="/css/s/trusted.css">
+  <link rel="stylesheet" href="/css/s/contact.css">
+  <link rel="stylesheet" href="/css/s/footer.css">
+  <link rel="stylesheet" href="/css/s/nav.css">
 </head>
 <body>
-
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="m" viewBox="0 0 32 32">
     <g fill="none" stroke="#fff" stroke-opacity=".14" stroke-width=".3"><circle cx="16" cy="16" r="12.4"/><rect x="4" y="4" width="24" height="24" rx="6.4"/><path d="M2 2L30 30M30 2L2 30"/></g>
     <g fill="#fff"><rect x="12.23" y="5.85" width="11.8" height="3.3" rx="1.1"/><rect x="7.98" y="10.1" width="3.3" height="3.3" rx="1.1"/><rect x="12.23" y="14.35" width="7.55" height="3.3" rx="1.1"/><rect x="20.73" y="18.6" width="3.3" height="3.3" rx="1.1"/><rect x="7.98" y="22.85" width="11.8" height="3.3" rx="1.1"/></g>
   </symbol>
-  <symbol id="plus" viewBox="0 0 14 14"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></symbol>
-  <symbol id="arr" viewBox="0 0 16 18"><path d="M1.5 1.2l12.3 7.1-5.6 1.4-2.6 5.6z" stroke="#fff" stroke-width="1.1" stroke-linejoin="round"/></symbol>
+  <symbol id="btn-plus" viewBox="0 0 36 36"><rect width="36" height="36" rx="6" fill="currentColor" opacity=".08"/><g class="btn__glyph"><path d="M18 12v12M12 18h12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></g></symbol>
 </svg>
 
-<!-- ================= HERO → TUNNEL ================= -->
-<section class="hero" id="hey">
-  <div class="hero-pin">
-    <div class="brand-row">
-      <a href="#hey">Saket Raushan</a>
-      <span class="r"><span>AI-Native</span><span>Founder · Product</span><a class="tpl" href="/template/">Portfolio template ↗</a></span>
-    </div>
-
-    <div class="tiles back" aria-hidden="true"></div>
-
-    <div class="hero-copy">
-      <h1 class="h-title">I build products that<br>
-        <span class="h-pill"><span class="mark"><svg><use href="#m"/></svg></span><span class="txt"><span class="roll" data-words="earn trust|people get|ship weekly|grow by word"></span></span></span>
-      </h1>
-      <p class="h-lede">Anyone can ship a screen now, so the whole job is judgment: what people will trust with their money, and what to cut.</p>
-      <a class="btn dark" href="#contact">Get in Touch <span class="ic"><svg><use href="#plus"/></svg></span></a>
-    </div>
-
-    <div class="cur" data-c="0"><svg><path d="M1.5 1.2l12.3 7.1-5.6 1.4-2.6 5.6z" fill="#101010"/></svg><span>Saver</span></div>
-    <div class="cur" data-c="1"><svg><path d="M1.5 1.2l12.3 7.1-5.6 1.4-2.6 5.6z" fill="#101010"/></svg><span>Engineer</span></div>
-    <div class="cur hot" data-c="2"><svg><path d="M1.5 1.2l12.3 7.1-5.6 1.4-2.6 5.6z" fill="#fa5c35"/></svg><span>Bank partner</span></div>
-
-    <div class="bottom-blur"></div>
-    <div class="dark-veil"></div>
-    <div class="tiles front" aria-hidden="true"></div>
-
-    <div class="tun-copy">
-      <p class="tun-g"><span class="ws">Building</span> <span class="tpill w"><span class="mark"><svg><use href="#m"/></svg></span><span class="t">Raushco</span><span class="tpop"><b>Founder &amp; head of product</b><span>Deposits, cards &amp; NPS</span><span>iOS + Android</span><span>Design to backend</span></span></span><span class="ws">,</span>
-        <span class="sub"><span class="ws">and still hands-on in every screen.</span></span></p>
-      <p class="tun-g"><span class="ws">Before that, at</span> <span class="tpill w"><span class="mark" style="background:#1428a0"><svg viewBox="0 0 32 32"><text x="16" y="22" text-anchor="middle" font-size="17" font-weight="700" fill="#fff" font-family="Inter Tight,Arial">S</text></svg></span><span class="t">Samsung R&amp;D<span class="plus">+2</span></span><span class="tpop"><b>Earlier roles</b><span>Samsung R&amp;D</span><span>Nagarro</span><span>Early-stage startups</span></span></span><span class="ws">:</span>
-        <span class="sub"><span class="ws">10+ years in product, long enough to know what matters.</span></span></p>
-      <p class="tun-g"><span class="tpill w"><span class="mark"><svg><use href="#m"/></svg></span><span class="t">AI-Native</span></span> <span class="ws">in the build.</span>
-        <span class="sub"><span class="ws">Human in the judgment.</span></span></p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= 01 MISSION ================= -->
-<section class="mission" id="mission">
-  <div class="m-stage">
-    <div class="m-panel">
-      <div class="gridl" data-grid="mission"></div>
-      <div class="m-label slabel"><span class="tk"></span><span class="mono">01</span><span class="tag d mono">Mission</span><span class="tk"></span></div>
-      <div class="m-stmts">
-        <p class="stmt"><span class="tag o mono">Trust</span><span class="a">People don't move money on a hunch. They move it when the doubt is gone.</span> Rate, bank and payout belong on the screen before anyone asks.</p>
-        <p class="stmt"><span class="tag o mono">Clarity</span><span class="a">One confusing word can empty a funnel.</span> Y1 lost 193 of 200 sign-ups to the word "card".</p>
-        <p class="stmt"><span class="tag hot mono">Ship</span><span class="a">Nothing is real until it's in people's hands.</span> Small releases, every week, on iOS and Android.</p>
+<main>
+<!-- ===== hero ===== -->
+<section id="hero" class="tun tun--experience tun--flat" data-tunnel data-flat data-square-scale="1.12" aria-labelledby="hero-title">
+  <div class="tun__stage" data-tun-stage>
+    <div class="tun__dark" data-tun-dark aria-hidden="true"></div>
+    <div class="tun__view" aria-hidden="true">
+      <div class="tun__world" data-tun-world>
+        <div class="tun__slot" data-ring="0"><div class="tun__tile tun__tile--art" style="--ar:1;--tone:#e4e4e2" data-tun-tile data-ring="0" data-i="0" data-ar="1"><img src="/assets/tiles/s-raushco-icon.webp" alt="" decoding="async" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="0"><div class="tun__tile tun__tile--art" style="--ar:1.7778;--tone:#eaeae8" data-tun-tile data-ring="0" data-i="1" data-ar="1.7778"><img src="/assets/tiles/w-raushco-app.webp" alt="" decoding="async" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="0"><div class="tun__tile tun__tile--art" style="--ar:1;--tone:#dfdfdd" data-tun-tile data-ring="0" data-i="2" data-ar="1"><img src="/assets/tiles/s-y1-card.webp" alt="" decoding="async" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="0"><div class="tun__tile tun__tile--art" style="--ar:1.7778;--tone:#e7e7e5" data-tun-tile data-ring="0" data-i="3" data-ar="1.7778"><img src="/assets/tiles/w-y1-deposit.webp" alt="" decoding="async" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="0"><div class="tun__tile tun__tile--art" style="--ar:1;--tone:#e4e4e2" data-tun-tile data-ring="0" data-i="4" data-ar="1"><img src="/assets/tiles/s-gold.webp" alt="" decoding="async" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="0"><div class="tun__tile tun__tile--art" style="--ar:1.7778;--tone:#eaeae8" data-tun-tile data-ring="0" data-i="5" data-ar="1.7778"><img src="/assets/tiles/w-kyc.webp" alt="" decoding="async" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="0"><div class="tun__tile tun__tile--art" style="--ar:1;--tone:#dfdfdd" data-tun-tile data-ring="0" data-i="6" data-ar="1"><img src="/assets/tiles/s-nps.webp" alt="" decoding="async" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="0"><div class="tun__tile tun__tile--art" style="--ar:1.7778;--tone:#e7e7e5" data-tun-tile data-ring="0" data-i="7" data-ar="1.7778"><img src="/assets/tiles/w-raushco-flows.webp" alt="" decoding="async" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="0"><div class="tun__tile tun__tile--art" style="--ar:1;--tone:#e4e4e2" data-tun-tile data-ring="0" data-i="8" data-ar="1"><img src="/assets/tiles/s-raushco-cards.webp" alt="" decoding="async" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="0"><div class="tun__tile tun__tile--art" style="--ar:1.7778;--tone:#eaeae8" data-tun-tile data-ring="0" data-i="9" data-ar="1.7778"><img src="/assets/tiles/w-jini.webp" alt="" decoding="async" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="0"><div class="tun__tile tun__tile--art" style="--ar:1;--tone:#dfdfdd" data-tun-tile data-ring="0" data-i="10" data-ar="1"><img src="/assets/tiles/s-y1-fd.webp" alt="" decoding="async" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="0"><div class="tun__tile tun__tile--art" style="--ar:1.7778;--tone:#e7e7e5" data-tun-tile data-ring="0" data-i="11" data-ar="1.7778"><img src="/assets/tiles/w-raushco-brand.webp" alt="" decoding="async" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1.7778;--tone:#e0e0de" data-tun-tile data-ring="1" data-i="0" data-ar="1.7778"><img src="/assets/tiles/w-y1-onboarding.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1;--tone:#dadad8" data-tun-tile data-ring="1" data-i="1" data-ar="1"><img src="/assets/tiles/s-raushco-home.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1.7778;--tone:#dddddb" data-tun-tile data-ring="1" data-i="2" data-ar="1.7778"><img src="/assets/tiles/w-y1-before-after.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1;--tone:#d6d6d4" data-tun-tile data-ring="1" data-i="3" data-ar="1"><img src="/assets/work/raushco/icon-512.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1.7778;--tone:#e0e0de" data-tun-tile data-ring="1" data-i="4" data-ar="1.7778"><img src="/assets/work/raushco/feature-graphic.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1;--tone:#dadad8" data-tun-tile data-ring="1" data-i="5" data-ar="1"><img src="/assets/tiles/s-y1-fd.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1.7778;--tone:#dddddb" data-tun-tile data-ring="1" data-i="6" data-ar="1.7778"><img src="/assets/tiles/w-raushco-app.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1;--tone:#d6d6d4" data-tun-tile data-ring="1" data-i="7" data-ar="1"><img src="/assets/tiles/s-nps.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1.7778;--tone:#e0e0de" data-tun-tile data-ring="1" data-i="8" data-ar="1.7778"><img src="/assets/tiles/w-kyc.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1;--tone:#dadad8" data-tun-tile data-ring="1" data-i="9" data-ar="1"><img src="/assets/tiles/s-raushco-cards.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1.7778;--tone:#dddddb" data-tun-tile data-ring="1" data-i="10" data-ar="1.7778"><img src="/assets/tiles/w-y1-deposit.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1;--tone:#d6d6d4" data-tun-tile data-ring="1" data-i="11" data-ar="1"><img src="/assets/tiles/s-raushco-icon.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1.7778;--tone:#e0e0de" data-tun-tile data-ring="1" data-i="12" data-ar="1.7778"><img src="/assets/tiles/w-jini.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
+        <div class="tun__slot" data-ring="1"><div class="tun__tile tun__tile--art" style="--ar:1;--tone:#dadad8" data-tun-tile data-ring="1" data-i="13" data-ar="1"><img src="/assets/tiles/s-y1-card.webp" alt="" decoding="async" fetchpriority="low" draggable="false"></div></div>
       </div>
-      <p class="m-closer">I build to close that gap — between what a product is and what people think it is.</p>
-      <div class="art"><div class="inner"><svg class="iso" data-iso="mission" viewBox="0 0 488 551" aria-hidden="true"></svg></div><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i></div>
+    </div>
+    <div class="tun__edges" data-tun-edges aria-hidden="true">
+      <div class="hpb hpb--top" style="--pb-size:clamp(70px, 13svh, 140px)" aria-hidden="true"><span class="hpb__layer" style="--b:.75px;-webkit-mask-image:linear-gradient(to top,transparent 0%,#000 25%,#000 50%,transparent 75%);mask-image:linear-gradient(to top,transparent 0%,#000 25%,#000 50%,transparent 75%)"></span><span class="hpb__layer" style="--b:1.5px;-webkit-mask-image:linear-gradient(to top,transparent 25%,#000 50%,#000 75%,transparent 100%);mask-image:linear-gradient(to top,transparent 25%,#000 50%,#000 75%,transparent 100%)"></span><span class="hpb__layer" style="--b:3px;-webkit-mask-image:linear-gradient(to top,transparent 50%,#000 75%);mask-image:linear-gradient(to top,transparent 50%,#000 75%)"></span></div>
+      <div class="hpb hpb--left" style="--pb-size:clamp(90px, 11vw, 200px)" aria-hidden="true"><span class="hpb__layer" style="--b:.75px;-webkit-mask-image:linear-gradient(to left,transparent 0%,#000 25%,#000 50%,transparent 75%);mask-image:linear-gradient(to left,transparent 0%,#000 25%,#000 50%,transparent 75%)"></span><span class="hpb__layer" style="--b:1.5px;-webkit-mask-image:linear-gradient(to left,transparent 25%,#000 50%,#000 75%,transparent 100%);mask-image:linear-gradient(to left,transparent 25%,#000 50%,#000 75%,transparent 100%)"></span><span class="hpb__layer" style="--b:3px;-webkit-mask-image:linear-gradient(to left,transparent 50%,#000 75%);mask-image:linear-gradient(to left,transparent 50%,#000 75%)"></span></div>
+      <div class="hpb hpb--right" style="--pb-size:clamp(90px, 11vw, 200px)" aria-hidden="true"><span class="hpb__layer" style="--b:.75px;-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 25%,#000 50%,transparent 75%);mask-image:linear-gradient(to right,transparent 0%,#000 25%,#000 50%,transparent 75%)"></span><span class="hpb__layer" style="--b:1.5px;-webkit-mask-image:linear-gradient(to right,transparent 25%,#000 50%,#000 75%,transparent 100%);mask-image:linear-gradient(to right,transparent 25%,#000 50%,#000 75%,transparent 100%)"></span><span class="hpb__layer" style="--b:3px;-webkit-mask-image:linear-gradient(to right,transparent 50%,#000 75%);mask-image:linear-gradient(to right,transparent 50%,#000 75%)"></span></div>
+    </div>
+
+    <div class="tun__bar">
+      <p class="tun__brand" data-tun-ink>Saket Raushan</p>
+      <p class="tun__role" data-tun-ink><span>AI-Native</span><span>Founder · Product</span><a class="tun__tpl" href="/template/">Portfolio template ↗</a></p>
+    </div>
+
+    <div class="tun__center">
+      <div class="hero__intro" data-tun-copy>
+        <h1 id="hero-title" class="hero__title" data-hero-reveal>
+          <span class="sr-only">I build products that earn trust, people get, ship weekly and grow by word</span><span class="hero__title-line" aria-hidden="true">I build products that</span><span class="hero__pill" aria-hidden="true"><span class="hero__pill-icon"><span class="mark"><svg aria-hidden="true"><use href="#m"/></svg></span></span><span class="hero__pill-text"><span class="hero__word" data-cursor="bank">earn trust</span><span class="hero__word is-hidden" data-cursor="saver">people get</span><span class="hero__word is-hidden" data-cursor="eng">ship weekly</span><span class="hero__word is-hidden" data-cursor="saver">grow by word</span></span></span>
+        </h1>
+        <p class="hero__lede" data-hero-reveal>Anyone can ship a screen now, so the whole job is judgment: what people will trust with their money, and what to cut.</p>
+        <div class="hero__cta" data-hero-reveal><a href="#contact" class="btn btn--dark"><span class="btn__label">Get in Touch</span><span class="btn__icon"><svg aria-hidden="true"><use href="#btn-plus"/></svg></span></a></div>
+        <button type="button" class="hero__cursor hero__cursor--users" data-cursor="saver" data-hero-fade aria-label="Saver: show “people get”"><span class="hero__cursor-arrow" aria-hidden="true"><svg class="hero__cursor-arrow-off" viewBox="0 0 18 36"><path d="M1.6 1.4 13.9 9.6l-5.5 1.3-2.7 5.3z" fill="currentColor" stroke="#fff" stroke-width="1.1" stroke-linejoin="round"/></svg><svg class="hero__cursor-arrow-on" viewBox="0 0 18 36"><path d="M1.6 1.4 13.9 9.6l-5.5 1.3-2.7 5.3z" fill="#fa5c35" stroke="#fff" stroke-width="1.1" stroke-linejoin="round"/></svg></span><span class="hero__cursor-label">Saver</span></button>
+        <button type="button" class="hero__cursor hero__cursor--dev" data-cursor="eng" data-hero-fade aria-label="Engineer: show “ship weekly”"><span class="hero__cursor-arrow" aria-hidden="true"><svg class="hero__cursor-arrow-off" viewBox="0 0 18 36"><path d="M1.6 1.4 13.9 9.6l-5.5 1.3-2.7 5.3z" fill="currentColor" stroke="#fff" stroke-width="1.1" stroke-linejoin="round"/></svg><svg class="hero__cursor-arrow-on" viewBox="0 0 18 36"><path d="M1.6 1.4 13.9 9.6l-5.5 1.3-2.7 5.3z" fill="#fa5c35" stroke="#fff" stroke-width="1.1" stroke-linejoin="round"/></svg></span><span class="hero__cursor-label">Engineer</span></button>
+        <button type="button" class="hero__cursor hero__cursor--stakeholders is-active" data-cursor="bank" data-hero-fade aria-label="Bank partner: show “earn trust”"><span class="hero__cursor-arrow" aria-hidden="true"><svg class="hero__cursor-arrow-off" viewBox="0 0 18 36"><path d="M1.6 1.4 13.9 9.6l-5.5 1.3-2.7 5.3z" fill="currentColor" stroke="#fff" stroke-width="1.1" stroke-linejoin="round"/></svg><svg class="hero__cursor-arrow-on" viewBox="0 0 18 36"><path d="M1.6 1.4 13.9 9.6l-5.5 1.3-2.7 5.3z" fill="#fa5c35" stroke="#fff" stroke-width="1.1" stroke-linejoin="round"/></svg></span><span class="hero__cursor-label">Bank partner</span></button>
+      </div>
+
+      <div class="tun__xp" data-tun-xp inert>
+        <p class="tun__xp-line" data-tun-line>Building <span class="tun__keep"><span class="tun__pill tun__hint" tabindex="0" aria-describedby="tun-rc"><span class="tun__pill-icon"><span class="mark"><svg aria-hidden="true"><use href="#m"/></svg></span></span><span class="tun__pill-text">Raushco</span><span class="tun__pop" id="tun-rc" aria-hidden="true"><span class="tun__pop-list"><span class="tun__pop-row"><span class="tun__pop-name">Founder &amp; head of product</span></span><span class="tun__pop-row"><span class="tun__pop-name">Deposits, cards &amp; NPS</span></span><span class="tun__pop-row"><span class="tun__pop-name">iOS + Android</span></span><span class="tun__pop-row"><span class="tun__pop-name">Design to backend</span></span></span></span></span>,</span><br class="tun__br"> <span class="tun__xp-sub">and still hands-on in every screen.</span></p>
+        <p class="tun__xp-line" data-tun-line>Before that, at <span class="tun__keep"><span class="tun__pill"><span class="tun__hint" tabindex="0" aria-describedby="tun-ngr"><span class="tun__pill-icon"><span class="tun__glyph-s" aria-hidden="true"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0b2a5b"/><circle cx="8" cy="6" r="14" fill="#2d5aa8" opacity=".45"/><text x="16" y="22.2" text-anchor="middle" font-size="17" font-weight="600" fill="#fff" font-family="Inter Tight,Arial,sans-serif">N</text></svg></span></span><span class="tun__pill-text">Nagarro SE</span><span class="tun__pop" id="tun-ngr" aria-hidden="true"><span class="tun__pop-list"><span class="tun__pop-row"><span class="tun__pop-name">Nagarro SE</span></span></span></span></span><button type="button" class="tun__pill-more" aria-describedby="tun-roles"><span aria-hidden="true">+2</span><span class="sr-only">and two more</span><span class="tun__pop" id="tun-roles" aria-hidden="true"><span class="tun__pop-list"><span class="tun__pop-row"><span class="tun__pop-name">Nagarro SE</span></span><span class="tun__pop-row"><span class="tun__pop-name">Samsung R&amp;D</span></span><span class="tun__pop-row"><span class="tun__pop-name">Early-stage startups</span></span></span></span></button></span>:</span><br class="tun__br"> <span class="tun__xp-sub"><span class="tun__keep">10+ years</span> in product, long enough to know what matters.</span></p>
+        <p class="tun__xp-line" data-tun-line><span class="tun__pill"><span class="tun__pill-icon"><span class="mark"><svg aria-hidden="true"><use href="#m"/></svg></span></span><span class="tun__pill-text">AI-Native</span></span> in the build.<br class="tun__br"> <span class="tun__xp-sub">Human in the judgment.</span></p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ================= 02 PROJECTS ================= -->
-<section class="projects" id="projects">
-  <div class="wrap">
-    <div class="slabel"><span class="tk"></span><span class="mono">02</span><span class="tag mono">Projects</span><span class="tk"></span></div>
-    <h2 class="sec-title">Selected work</h2>
-    <div class="plist" data-projects>
-      <article class="project rv">
+<!-- ===== mission ===== -->
+<section id="mission" class="mission mission--filled" aria-labelledby="mission-title">
+<div class="mission__stage">
+<div class="mission__canvas">
+<div class="mission__panel" data-panel>
+<span class="gl gl--h gl--r2" aria-hidden="true"></span>
+<span class="gl gl--h gl--dash gl--r3" aria-hidden="true"></span>
+<span class="gl gl--h gl--r5" aria-hidden="true"></span>
+<span class="gl gl--v gl--rail gl--c2" aria-hidden="true"></span>
+<span class="gl gl--v gl--c3" aria-hidden="true"></span>
+<span class="gl gl--v gl--rail gl--c4" aria-hidden="true"></span>
+<span class="mk mk--tl" aria-hidden="true"></span>
+<span class="mk mk--tr" aria-hidden="true"></span>
+<span class="mk mk--bl" aria-hidden="true"></span>
+<span class="mk mk--br" aria-hidden="true"></span>
+<header class="mission__label" data-reveal>
+<div class="section-label section-label--dark" data-scramble-host><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__chip"><span class="mono trim" data-scramble>01</span></span><span class="section-label__chip"><span class="mono trim" data-scramble>Mission</span></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span></div>
+<h2 id="mission-title" class="sr-only">Mission</h2>
+</header>
+<div class="mission__body">
+<div class="mission__copy" data-reveal>
+<ul class="statements" role="list">
+<li class="statement is-active statement--roomy" data-mission-line="1"><button type="button" class="statement__btn" aria-pressed="true"><span class="statement__lead"><span class="tag tag--dark-outline statement__tag"><span class="mono trim">Trust</span></span>People don&#39;t move money on a hunch. They move it when the doubt is gone.</span><span class="statement__sub">Rate, bank and payout belong on the screen before anyone asks.</span></button></li>
+<li class="statement" data-mission-line="2"><button type="button" class="statement__btn" aria-pressed="false"><span class="statement__lead"><span class="tag tag--dark-outline statement__tag"><span class="mono trim">Clarity</span></span>One confusing word can empty a funnel.</span><span class="statement__sub">Y1 lost 193 of 200 sign-ups to the word &ldquo;card&rdquo;.</span></button></li>
+<li class="statement statement--roomy" data-mission-line="3"><button type="button" class="statement__btn" aria-pressed="false"><span class="statement__lead"><span class="tag tag--dark-outline statement__tag"><span class="mono trim">Ship</span></span>Nothing is real until it&#39;s in people&#39;s hands.</span><span class="statement__sub">Small releases, every week, on iOS and Android.</span></button></li>
+</ul>
+<p class="mission__thesis">I build to close that gap &mdash; between what a product is and what people think it is.</p>
+</div>
+<div class="art" data-reveal aria-hidden="true">
+<div class="art__stage">
+<span class="art__inner"></span>
+<svg class="art__corner art__corner--tl" viewBox="0 0 40 40" fill="none" overflow="visible" aria-hidden="true"><path d="M.75 40V32.75C.75 15.08 15.08 .75 32.75 .75H40" stroke="#fff" stroke-width="1.5"/></svg>
+<svg class="art__corner art__corner--tr" viewBox="0 0 40 40" fill="none" overflow="visible" aria-hidden="true"><path d="M.75 40V32.75C.75 15.08 15.08 .75 32.75 .75H40" stroke="#fff" stroke-width="1.5"/></svg>
+<svg class="art__corner art__corner--bl" viewBox="0 0 40 40" fill="none" overflow="visible" aria-hidden="true"><path d="M.75 40V32.75C.75 15.08 15.08 .75 32.75 .75H40" stroke="#fff" stroke-width="1.5"/></svg>
+<svg class="art__corner art__corner--br" viewBox="0 0 40 40" fill="none" overflow="visible" aria-hidden="true"><path d="M.75 40V32.75C.75 15.08 15.08 .75 32.75 .75H40" stroke="#fff" stroke-width="1.5"/></svg>
+<div class="art__layer" data-level="3">
+<svg class="art__el art__twin" viewBox="0 0 321 187.57" preserveAspectRatio="none" overflow="visible" fill="none" style="left:0.93em;top:3.2em;width:3.21em;height:1.88em"><path d="M0.5 76.85L0.59 76L0.79 75.15L1.09 74.32L1.5 73.51L2.01 72.71L2.63 71.94L3.34 71.19L4.14 70.47L5.04 69.78L6.03 69.13L7.1 68.52L8.24 67.94L146.25 3.59L147.47 3.06L148.76 2.57L150.12 2.13L151.53 1.74L152.99 1.41L154.5 1.12L156.05 0.88L157.63 0.7L159.24 0.58L160.86 0.51L162.5 0.5L164.14 0.54L165.77 0.64L167.4 0.8L169.02 1.01L170.6 1.27L172.16 1.59L173.68 1.96L175.16 2.37L176.59 2.84L177.96 3.35L179.28 3.91L180.52 4.5L181.69 5.14L313.56 81.27L314.66 81.95L315.67 82.65L316.59 83.39L317.43 84.15L318.17 84.94L318.81 85.74L319.35 86.57L319.79 87.41L320.13 88.25L320.36 89.11L320.48 89.96L320.5 90.82L320.5 110.72L320.41 111.57L320.21 112.41L319.91 113.24L319.5 114.06L318.99 114.85L318.37 115.63L317.66 116.38L316.86 117.1L315.96 117.78L314.97 118.43L313.9 119.05L312.76 119.62L174.75 183.98L173.53 184.51L172.24 184.99L170.88 185.43L169.47 185.82L168.01 186.16L166.5 186.45L164.95 186.68L163.37 186.86L161.76 186.99L160.14 187.05L158.5 187.07L156.86 187.02L155.23 186.92L153.6 186.77L151.98 186.56L150.4 186.3L148.84 185.98L147.32 185.61L145.84 185.19L144.41 184.73L143.04 184.22L141.72 183.66L140.48 183.06L139.31 182.43L7.44 106.29L6.34 105.62L5.33 104.92L4.41 104.18L3.57 103.42L2.83 102.63L2.19 101.82L1.65 101L1.21 100.16L0.87 99.31L0.64 98.46L0.52 97.6L0.5 96.75Z" fill="#101010" stroke="#2A2A2A"/></svg>
+<svg class="art__el art__lit art__walls" viewBox="0 0 321 187.57" preserveAspectRatio="none" overflow="visible" fill="none" style="left:0.93em;top:3.2em;width:3.21em;height:1.88em"><path d="M0.5 76.85L0.59 76L0.79 75.15L1.09 74.32L1.5 73.51L2.01 72.71L2.63 71.94L3.34 71.19L4.14 70.47L5.04 69.78L6.03 69.13L7.1 68.52L8.24 67.94L146.25 3.59L147.47 3.06L148.76 2.57L150.12 2.13L151.53 1.74L152.99 1.41L154.5 1.12L156.05 0.88L157.63 0.7L159.24 0.58L160.86 0.51L162.5 0.5L164.14 0.54L165.77 0.64L167.4 0.8L169.02 1.01L170.6 1.27L172.16 1.59L173.68 1.96L175.16 2.37L176.59 2.84L177.96 3.35L179.28 3.91L180.52 4.5L181.69 5.14L313.56 81.27L314.66 81.95L315.67 82.65L316.59 83.39L317.43 84.15L318.17 84.94L318.81 85.74L319.35 86.57L319.79 87.41L320.13 88.25L320.36 89.11L320.48 89.96L320.5 90.82L320.5 110.72L320.41 111.57L320.21 112.41L319.91 113.24L319.5 114.06L318.99 114.85L318.37 115.63L317.66 116.38L316.86 117.1L315.96 117.78L314.97 118.43L313.9 119.05L312.76 119.62L174.75 183.98L173.53 184.51L172.24 184.99L170.88 185.43L169.47 185.82L168.01 186.16L166.5 186.45L164.95 186.68L163.37 186.86L161.76 186.99L160.14 187.05L158.5 187.07L156.86 187.02L155.23 186.92L153.6 186.77L151.98 186.56L150.4 186.3L148.84 185.98L147.32 185.61L145.84 185.19L144.41 184.73L143.04 184.22L141.72 183.66L140.48 183.06L139.31 182.43L7.44 106.29L6.34 105.62L5.33 104.92L4.41 104.18L3.57 103.42L2.83 102.63L2.19 101.82L1.65 101L1.21 100.16L0.87 99.31L0.64 98.46L0.52 97.6L0.5 96.75Z" stroke="#757575"/></svg>
+<svg class="art__el art__twin" viewBox="0 0 322.02 168.68" preserveAspectRatio="none" overflow="visible" fill="none" style="left:0.92em;top:3.19em;width:3.22em;height:1.69em"><path d="M7.94 86.9C-1.63 81.38 -1.27 73.12 8.74 68.45L146.76 4.09C156.77 -0.58 172.64 0.12 182.2 5.64L314.08 81.78C323.65 87.3 323.29 95.56 313.27 100.23L175.26 164.59C165.25 169.26 149.38 168.56 139.82 163.04Z" fill="#101010" stroke="#2A2A2A"/></svg>
+<svg class="art__el art__lit" viewBox="0 0 322.02 168.68" preserveAspectRatio="none" overflow="visible" fill="none" style="left:0.92em;top:3.19em;width:3.22em;height:1.69em"><path class="draw-fwd" d="M7.94 86.9C-1.63 81.38 -1.27 73.12 8.74 68.45L146.76 4.09C156.77 -0.58 172.64 0.12 182.2 5.64L314.08 81.78C323.65 87.3 323.29 95.56 313.27 100.23L175.26 164.59C165.25 169.26 149.38 168.56 139.82 163.04Z" pathLength="1" stroke="#fff"/><path class="draw-rev" d="M7.94 86.9C-1.63 81.38 -1.27 73.12 8.74 68.45L146.76 4.09C156.77 -0.58 172.64 0.12 182.2 5.64L314.08 81.78C323.65 87.3 323.29 95.56 313.27 100.23L175.26 164.59C165.25 169.26 149.38 168.56 139.82 163.04Z" pathLength="1" stroke="#fff"/></svg>
+<span class="art__dot art__dot--n600" data-draw="dot" style="left:1.16em;top:3.97em"></span>
+<span class="art__dot art__dot--n600" data-draw="dot" style="left:3.92em;top:4.09em"></span>
+<span class="art__dot art__dot--n600" data-draw="dot" style="left:2.52em;top:4.71em"></span>
+<span class="art__dot art__dot--n500" data-draw="dot" style="left:2.56em;top:3.35em"></span>
+</div>
+<div class="art__layer" data-level="2">
+<svg class="art__el art__twin" viewBox="0 0 321 187.57" preserveAspectRatio="none" overflow="visible" fill="none" style="left:0.93em;top:2.05em;width:3.21em;height:1.88em"><path d="M0.5 76.85L0.59 76L0.79 75.15L1.09 74.32L1.5 73.51L2.01 72.71L2.63 71.94L3.34 71.19L4.14 70.47L5.04 69.78L6.03 69.13L7.1 68.52L8.24 67.94L146.25 3.59L147.47 3.06L148.76 2.57L150.12 2.13L151.53 1.74L152.99 1.41L154.5 1.12L156.05 0.88L157.63 0.7L159.24 0.58L160.86 0.51L162.5 0.5L164.14 0.54L165.77 0.64L167.4 0.8L169.02 1.01L170.6 1.27L172.16 1.59L173.68 1.96L175.16 2.37L176.59 2.84L177.96 3.35L179.28 3.91L180.52 4.5L181.69 5.14L313.56 81.27L314.66 81.95L315.67 82.65L316.59 83.39L317.43 84.15L318.17 84.94L318.81 85.74L319.35 86.57L319.79 87.41L320.13 88.25L320.36 89.11L320.48 89.96L320.5 90.82L320.5 110.72L320.41 111.57L320.21 112.41L319.91 113.24L319.5 114.06L318.99 114.85L318.37 115.63L317.66 116.38L316.86 117.1L315.96 117.78L314.97 118.43L313.9 119.05L312.76 119.62L174.75 183.98L173.53 184.51L172.24 184.99L170.88 185.43L169.47 185.82L168.01 186.16L166.5 186.45L164.95 186.68L163.37 186.86L161.76 186.99L160.14 187.05L158.5 187.07L156.86 187.02L155.23 186.92L153.6 186.77L151.98 186.56L150.4 186.3L148.84 185.98L147.32 185.61L145.84 185.19L144.41 184.73L143.04 184.22L141.72 183.66L140.48 183.06L139.31 182.43L7.44 106.29L6.34 105.62L5.33 104.92L4.41 104.18L3.57 103.42L2.83 102.63L2.19 101.82L1.65 101L1.21 100.16L0.87 99.31L0.64 98.46L0.52 97.6L0.5 96.75Z" fill="#101010" stroke="#2A2A2A"/></svg>
+<svg class="art__el art__lit art__walls" viewBox="0 0 321 187.57" preserveAspectRatio="none" overflow="visible" fill="none" style="left:0.93em;top:2.05em;width:3.21em;height:1.88em"><path d="M0.5 76.85L0.59 76L0.79 75.15L1.09 74.32L1.5 73.51L2.01 72.71L2.63 71.94L3.34 71.19L4.14 70.47L5.04 69.78L6.03 69.13L7.1 68.52L8.24 67.94L146.25 3.59L147.47 3.06L148.76 2.57L150.12 2.13L151.53 1.74L152.99 1.41L154.5 1.12L156.05 0.88L157.63 0.7L159.24 0.58L160.86 0.51L162.5 0.5L164.14 0.54L165.77 0.64L167.4 0.8L169.02 1.01L170.6 1.27L172.16 1.59L173.68 1.96L175.16 2.37L176.59 2.84L177.96 3.35L179.28 3.91L180.52 4.5L181.69 5.14L313.56 81.27L314.66 81.95L315.67 82.65L316.59 83.39L317.43 84.15L318.17 84.94L318.81 85.74L319.35 86.57L319.79 87.41L320.13 88.25L320.36 89.11L320.48 89.96L320.5 90.82L320.5 110.72L320.41 111.57L320.21 112.41L319.91 113.24L319.5 114.06L318.99 114.85L318.37 115.63L317.66 116.38L316.86 117.1L315.96 117.78L314.97 118.43L313.9 119.05L312.76 119.62L174.75 183.98L173.53 184.51L172.24 184.99L170.88 185.43L169.47 185.82L168.01 186.16L166.5 186.45L164.95 186.68L163.37 186.86L161.76 186.99L160.14 187.05L158.5 187.07L156.86 187.02L155.23 186.92L153.6 186.77L151.98 186.56L150.4 186.3L148.84 185.98L147.32 185.61L145.84 185.19L144.41 184.73L143.04 184.22L141.72 183.66L140.48 183.06L139.31 182.43L7.44 106.29L6.34 105.62L5.33 104.92L4.41 104.18L3.57 103.42L2.83 102.63L2.19 101.82L1.65 101L1.21 100.16L0.87 99.31L0.64 98.46L0.52 97.6L0.5 96.75Z" stroke="#757575"/></svg>
+<svg class="art__el art__twin" viewBox="0 0 322.02 168.68" preserveAspectRatio="none" overflow="visible" fill="none" style="left:0.92em;top:2.03em;width:3.22em;height:1.69em"><path d="M7.94 86.9C-1.63 81.38 -1.27 73.12 8.74 68.45L146.76 4.09C156.77 -0.58 172.64 0.12 182.2 5.64L314.08 81.78C323.65 87.3 323.29 95.56 313.27 100.23L175.26 164.59C165.25 169.26 149.38 168.56 139.82 163.04Z" fill="#101010" stroke="#2A2A2A"/></svg>
+<svg class="art__el art__lit" viewBox="0 0 322.02 168.68" preserveAspectRatio="none" overflow="visible" fill="none" style="left:0.92em;top:2.03em;width:3.22em;height:1.69em"><path class="draw-fwd" d="M7.94 86.9C-1.63 81.38 -1.27 73.12 8.74 68.45L146.76 4.09C156.77 -0.58 172.64 0.12 182.2 5.64L314.08 81.78C323.65 87.3 323.29 95.56 313.27 100.23L175.26 164.59C165.25 169.26 149.38 168.56 139.82 163.04Z" pathLength="1" stroke="#fff"/><path class="draw-rev" d="M7.94 86.9C-1.63 81.38 -1.27 73.12 8.74 68.45L146.76 4.09C156.77 -0.58 172.64 0.12 182.2 5.64L314.08 81.78C323.65 87.3 323.29 95.56 313.27 100.23L175.26 164.59C165.25 169.26 149.38 168.56 139.82 163.04Z" pathLength="1" stroke="#fff"/></svg>
+<span class="art__dot art__dot--n600" data-draw="dot" style="left:1.16em;top:2.81em"></span>
+<span class="art__dot art__dot--n600" data-draw="dot" style="left:3.92em;top:2.93em"></span>
+<span class="art__dot art__dot--n600" data-draw="dot" style="left:2.52em;top:3.55em"></span>
+<span class="art__dot art__dot--n500" data-draw="dot" style="left:2.56em;top:2.19em"></span>
+</div>
+<div class="art__layer" data-level="1">
+<svg class="art__el art__twin" viewBox="0 0 321.12 233.51" preserveAspectRatio="none" overflow="visible" fill="none" style="left:0.93em;top:0.62em;width:3.21em;height:2.34em"><path d="M0.5 76.88L0.59 76.03L0.79 75.18L1.09 74.35L1.5 73.54L2.01 72.74L2.63 71.97L3.34 71.22L4.14 70.5L5.04 69.81L6.03 69.16L7.1 68.54L8.25 67.97L146.3 3.59L147.53 3.06L148.82 2.57L150.17 2.14L151.59 1.74L153.05 1.41L154.56 1.12L156.11 0.88L157.69 0.71L159.3 0.58L160.92 0.51L162.56 0.5L164.2 0.54L165.84 0.64L167.47 0.8L169.08 1.01L170.67 1.27L172.23 1.59L173.75 1.96L175.23 2.37L176.66 2.84L178.03 3.35L179.34 3.91L180.59 4.5L181.76 5.14L313.68 81.3L314.77 81.98L315.79 82.68L316.71 83.42L317.55 84.18L318.29 84.97L318.93 85.78L319.47 86.6L319.91 87.44L320.25 88.29L320.48 89.14L320.6 90L320.62 90.85L320.62 156.63L320.53 157.48L320.33 158.33L320.03 159.16L319.62 159.97L319.11 160.77L318.49 161.54L317.78 162.29L316.98 163.01L316.08 163.7L315.09 164.35L314.02 164.97L312.87 165.54L174.82 229.92L173.59 230.45L172.3 230.94L170.95 231.37L169.53 231.77L168.07 232.1L166.56 232.39L165.01 232.63L163.43 232.8L161.82 232.93L160.2 233L158.56 233.01L156.92 232.97L155.28 232.87L153.65 232.71L152.04 232.5L150.45 232.24L148.89 231.92L147.37 231.55L145.89 231.14L144.46 230.67L143.09 230.16L141.78 229.6L140.53 229.01L139.36 228.37L7.44 152.21L6.35 151.53L5.33 150.83L4.41 150.09L3.57 149.33L2.83 148.54L2.19 147.73L1.65 146.91L1.21 146.07L0.87 145.22L0.64 144.37L0.52 143.51L0.5 142.66Z" fill="#101010" stroke="#757575"/></svg>
+<svg class="art__el art__lit" viewBox="0 0 321.12 233.51" preserveAspectRatio="none" overflow="visible" fill="none" style="left:0.93em;top:0.62em;width:3.21em;height:2.34em"><path class="draw-one" d="M0.5 76.88L0.5 142.66L0.52 143.51L0.64 144.37L0.87 145.22L1.21 146.07L1.65 146.91L2.19 147.73L2.83 148.54L3.57 149.33L4.41 150.09L5.33 150.83L6.35 151.53L7.44 152.21L139.36 228.37L140.53 229.01L141.78 229.6L143.09 230.16L144.46 230.67L145.89 231.14L147.37 231.55L148.89 231.92L150.45 232.24L152.04 232.5L153.65 232.71L155.28 232.87L156.92 232.97L158.56 233.01L160.2 233L161.82 232.93L163.43 232.8L165.01 232.63L166.56 232.39L168.07 232.1L169.53 231.77L170.95 231.37L172.3 230.94L173.59 230.45L174.82 229.92L312.87 165.54L314.02 164.97L315.09 164.35L316.08 163.7L316.98 163.01L317.78 162.29L318.49 161.54L319.11 160.77L319.62 159.97L320.03 159.16L320.33 158.33L320.53 157.48L320.62 156.63L320.62 90.85" pathLength="1" stroke="#fff"/></svg>
+<svg class="art__el art__lid" viewBox="0 0 322.02 168.68" preserveAspectRatio="none" overflow="visible" fill="none" style="left:0.92em;top:0.62em;width:3.22em;height:1.69em" data-draw="face"><defs><linearGradient id="mi-lid" gradientUnits="userSpaceOnUse" x1="0" y1="-96.1395" x2="0" y2="96.1395" gradientTransform="matrix(0.906308 -0.422618 0.866025 0.5 161.01 84.34)"><stop stop-color="#2a2a2a" stop-opacity=".33"/><stop offset="1" stop-color="#909090" stop-opacity=".1"/></linearGradient></defs><path d="M7.94 86.9C-1.63 81.38 -1.27 73.12 8.74 68.45L146.76 4.09C156.77 -0.58 172.64 0.12 182.2 5.64L314.08 81.78C323.65 87.3 323.29 95.56 313.27 100.23L175.26 164.59C165.25 169.26 149.38 168.56 139.82 163.04Z" fill="url(#mi-lid)" stroke="#3D3C3C"/></svg>
+<svg class="art__el art__rule art__twin" viewBox="0 0 1 254" preserveAspectRatio="none" overflow="visible" fill="none" style="left:2.52em;top:2.13em;width:0.01em;height:2.54em"><path d="M.5 0V254" stroke="#757575" stroke-dasharray="3 3"/></svg><svg class="art__el art__rule art__lit art__guide" viewBox="0 0 1 254" preserveAspectRatio="none" overflow="visible" fill="none" style="left:2.52em;top:2.13em;width:0.01em;height:2.54em"><path d="M.5 0V254" stroke="#fff" stroke-dasharray="3 3"/></svg>
+<svg class="art__el art__rule art__twin" viewBox="0 0 1 254" preserveAspectRatio="none" overflow="visible" fill="none" style="left:3.92em;top:1.5em;width:0.01em;height:2.54em"><path d="M.5 0V254" stroke="#757575" stroke-dasharray="3 3"/></svg><svg class="art__el art__rule art__lit art__guide" viewBox="0 0 1 254" preserveAspectRatio="none" overflow="visible" fill="none" style="left:3.92em;top:1.5em;width:0.01em;height:2.54em"><path d="M.5 0V254" stroke="#fff" stroke-dasharray="3 3"/></svg>
+<svg class="art__el art__twin" viewBox="0 0 321.12 233.51" preserveAspectRatio="none" overflow="visible" fill="none" style="left:0.93em;top:0.62em;width:3.21em;height:2.34em"><path d="M0.5 91.38L0.52 92.23L0.64 93.09L0.87 93.94L1.21 94.79L1.65 95.63L2.19 96.46L2.83 97.26L3.57 98.05L4.41 98.81L5.33 99.55L6.35 100.25L7.44 100.93L139.36 177.09L140.53 177.73L141.78 178.32L143.09 178.88L144.46 179.39L145.89 179.86L147.37 180.28L148.89 180.64L150.45 180.96L152.04 181.22L153.65 181.43L155.28 181.59L156.92 181.69L158.56 181.73L160.2 181.72L161.82 181.65L163.43 181.53L165.01 181.35L166.56 181.11L168.07 180.83L169.53 180.49L170.95 180.1L172.3 179.66L173.59 179.17L174.82 178.64L312.87 114.26L314.02 113.69L315.09 113.07L316.08 112.42L316.98 111.73L317.78 111.01L318.49 110.27L319.11 109.49L319.62 108.69L320.03 107.88L320.33 107.05L320.53 106.21L320.62 105.35" stroke="#757575"/></svg>
+<svg class="art__el art__rule art__twin" viewBox="0 0 1 254" preserveAspectRatio="none" overflow="visible" fill="none" style="left:1.15em;top:1.4em;width:0.01em;height:2.54em"><path d="M.5 0V254" stroke="#757575" stroke-dasharray="3 3"/></svg><svg class="art__el art__rule art__lit art__guide" viewBox="0 0 1 254" preserveAspectRatio="none" overflow="visible" fill="none" style="left:1.15em;top:1.4em;width:0.01em;height:2.54em"><path d="M.5 0V254" stroke="#fff" stroke-dasharray="3 3"/></svg>
+<span class="art__dot art__dot--n0" data-draw="dot" style="left:1.16em;top:1.39em"></span>
+<span class="art__dot art__dot--n0" data-draw="dot" style="left:3.92em;top:1.51em"></span>
+<span class="art__dot art__dot--n0" data-draw="dot" style="left:2.52em;top:2.13em"></span>
+<span class="art__dot art__dot--n0" data-draw="dot" style="left:2.56em;top:0.77em"></span>
+<svg class="art__el art__fig art__ring" viewBox="0 0 322.02 168.68" preserveAspectRatio="none" overflow="visible" fill="none" style="left:0.92em;top:0.62em;width:3.22em;height:1.69em"><path d="M17.17 84.53C10.47 80.66 10.72 74.88 17.73 71.61L151.87 9.07C158.87 5.8 169.98 6.28 176.68 10.15L304.85 84.15C311.55 88.01 311.29 93.8 304.29 97.07L170.15 159.61C163.14 162.88 152.04 162.4 145.34 158.53Z" stroke="#fff"/><g transform="matrix(0.906308 -0.422618 0.866025 0.5 161.01 84.34)" ><circle r="74.4" stroke="#3D3C3C" vector-effect="non-scaling-stroke"/><rect x="-72" y="-72" width="144" height="144" rx="38.4" stroke="#333232" vector-effect="non-scaling-stroke"/><path d="M-84 -84L84 84M84 -84L-84 84" stroke="#333232" vector-effect="non-scaling-stroke"/></g><g class="art__glyph" transform="matrix(0.866025 0.5 -0.906308 0.422618 161.01 84.34)" fill="#101010" stroke="#FF5900"><rect data-bar="0" x="-22.62" y="-60.9" width="70.8" height="19.8" rx="6.6" vector-effect="non-scaling-stroke"/><rect data-bar="1" x="-48.12" y="-35.4" width="19.8" height="19.8" rx="6.6" vector-effect="non-scaling-stroke"/><rect data-bar="2" x="-22.62" y="-9.9" width="45.3" height="19.8" rx="6.6" vector-effect="non-scaling-stroke"/><rect data-bar="3" x="28.38" y="15.6" width="19.8" height="19.8" rx="6.6" vector-effect="non-scaling-stroke"/><rect data-bar="4" x="-48.12" y="41.1" width="70.8" height="19.8" rx="6.6" vector-effect="non-scaling-stroke"/></g></svg>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mission__hold" aria-hidden="true"></div>
+</section>
+
+<!-- ===== projects ===== -->
+<section id="projects" class="projects" data-section="projects" aria-labelledby="projects-title">
+  <div class="container projects__inner">
+    <header class="projects__head" data-reveal>
+      <div class="section-label section-label--light" data-scramble-host>
+        <span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span>
+        <span class="section-label__chip"><span class="mono trim" data-scramble>02</span></span><span class="section-label__chip"><span class="mono trim" data-scramble>Projects</span></span>
+        <span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span>
+      </div>
+      <h2 id="projects-title" class="projects__title">Selected work</h2>
+    </header>
+
+    <div class="projects__list">
+      <!-- 1 · Y1 -->
+      <article class="project project--y1" aria-labelledby="project-y1-title" data-reveal data-scramble-host>
         <div class="card info">
-          <div class="tags"><span class="tag f mono">Bootstrapped</span><span class="tag mono">B2C</span><span class="tag mono">Fintech</span></div>
-          <p class="client mono">Y1 Card → Y1 Money</p>
-          <h3>From a card nobody wanted to India's bank deposit app</h3>
-          <p class="desc">300 downloads, 200 sign-ups, 7 deposits. We listened to the people who left, dropped the card and rebuilt Y1 around the one thing they came for.</p>
-          <p class="years mono">2025 – 2026</p>
-          <a class="btn light" href="/work/y1.html">Read case study <span class="ic"><svg><use href="#plus"/></svg></span></a>
+          <div class="info__body">
+            <ul class="info__tags" aria-label="Project type">
+              <li><span class="tag tag--filled"><span class="mono trim">Bootstrapped</span></span></li>
+              <li><span class="tag tag--outline"><span class="mono trim">B2C</span></span></li>
+              <li><span class="tag tag--outline"><span class="mono trim">Fintech</span></span></li>
+            </ul>
+            <p class="sr-only">Y1 Card → Y1 Money</p>
+            <p class="info__client mono trim" aria-hidden="true" data-scramble>Y1 Card → Y1 Money</p>
+            <h3 id="project-y1-title" class="info__title" style="--title-w:300px">From a card nobody wanted to India's bank deposit app</h3>
+            <p class="info__desc">300 downloads, 200 sign-ups, 7 deposits. We listened to the people who left, dropped the card and rebuilt Y1 around the one thing they came for.</p>
+            <p class="sr-only">2025 – 2026</p>
+            <p class="info__years mono trim" aria-hidden="true" data-scramble>2025 – 2026</p>
+          </div>
+          <div class="info__cta">
+            <a class="btn btn--light" href="/work/y1.html"><span class="btn__label trim">Read case study</span><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 36 36" width="36" height="36" fill="none"><rect x=".5" y=".5" width="35" height="35" rx="5.5" fill="#f4f4f4" fill-opacity=".5" stroke="#e9e9e9"/><g class="btn__glyph"><path d="M18 12.5v11M12.5 18h11" stroke="#b9b9b9" stroke-width="1.6" stroke-linecap="round"/></g></svg></span></a>
+          </div>
         </div>
-        <div class="card metric"><p class="num">₹2.5M+</p><p class="cap">In assets within eight months</p></div>
-        <div class="media"><img class="cover" src="/assets/tiles/w-y1-before-after.webp" alt="Y1 before and after" loading="lazy"><p class="lbl mono">2025 – 2026</p></div>
+        <div class="card metric">
+          <p class="metric__value"><span class="sr-only">₹2.5M+</span><span aria-hidden="true">₹<span class="metric__num">2.5</span>M+</span></p>
+          <p class="metric__caption">In assets within eight months</p>
+        </div>
+        <div class="media media--y1">
+          <img class="media__img media__img--cover" src="/assets/tiles/w-y1-before-after.webp" width="1340" height="752" alt="Y1 before and after: the card-first app and the deposit-first rebuild" loading="lazy" decoding="async">
+          <p class="media__label mono trim" aria-hidden="true">2025 – 2026</p>
+          <a class="media__link" href="/work/y1.html" tabindex="-1" aria-hidden="true"></a>
+        </div>
       </article>
 
-      <article class="project rv">
+      <!-- 2 · Raushco -->
+      <article class="project project--raushco" aria-labelledby="project-raushco-title" data-reveal data-scramble-host>
         <div class="card info">
-          <div class="tags"><span class="tag f mono">Founder</span><span class="tag mono">iOS + Android</span><span class="tag mono">Fintech</span></div>
-          <p class="client mono">Raushco</p>
-          <h3>One app for deposits, FD-backed cards and retirement</h3>
-          <p class="desc">Y1 grew up into Raushco: a new brand, native iOS and Android apps matched pixel for pixel, FD-backed RuPay credit cards, NPS, passkeys and app lock.</p>
-          <p class="years mono">2026 – current</p>
-          <span class="btn off">Coming Soon <span class="ic"><svg><use href="#plus"/></svg></span></span>
+          <div class="info__body">
+            <ul class="info__tags" aria-label="Project type">
+              <li><span class="tag tag--filled"><span class="mono trim">Founder</span></span></li>
+              <li><span class="tag tag--outline"><span class="mono trim">iOS + Android</span></span></li>
+              <li><span class="tag tag--outline"><span class="mono trim">Fintech</span></span></li>
+            </ul>
+            <p class="sr-only">Raushco</p>
+            <p class="info__client mono trim" aria-hidden="true" data-scramble>Raushco</p>
+            <h3 id="project-raushco-title" class="info__title" style="--title-w:310px">One app for deposits, FD-backed cards and retirement</h3>
+            <p class="info__desc">Y1 grew up into Raushco: a new brand, native iOS and Android apps matched pixel for pixel, FD-backed RuPay credit cards, NPS, passkeys and app lock.</p>
+            <p class="sr-only">2026 – current</p>
+            <p class="info__years mono trim" aria-hidden="true" data-scramble>2026 – current</p>
+          </div>
+          <div class="info__cta">
+            <button type="button" class="btn btn--off" disabled aria-disabled="true"><span class="btn__label trim">Coming Soon</span><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 36 36" width="36" height="36" fill="none"><rect x=".5" y=".5" width="35" height="35" rx="5.5" fill="#f4f4f4" fill-opacity=".5" stroke="#e9e9e9"/><g class="btn__glyph"><path d="M18 12.5v11M12.5 18h11" stroke="#cecece" stroke-width="1.6" stroke-linecap="round"/></g></svg></span></button>
+          </div>
         </div>
-        <div class="card metric"><p class="num">8+</p><p class="cap">Banking partners in one app</p></div>
-        <div class="media"><img class="cover" src="/assets/tiles/w-raushco-app.webp" alt="Raushco app screens" loading="lazy"><p class="lbl mono dk">2026 – current</p></div>
+        <div class="card metric">
+          <p class="metric__value"><span class="sr-only">8+</span><span aria-hidden="true"><span class="metric__num" data-count-up>8</span>+</span></p>
+          <p class="metric__caption">Banking partners in one app</p>
+        </div>
+        <div class="media media--raushco">
+          <img class="media__img media__img--cover" src="/assets/tiles/w-raushco-app.webp" width="1340" height="752" alt="Raushco app screens" loading="lazy" decoding="async">
+          <p class="media__label mono trim" aria-hidden="true">2026 – current</p>
+        </div>
       </article>
 
-      <article class="project rv">
+      <!-- 3 · Maruti Suzuki Subscribe -->
+      <article class="project project--subscribe" aria-labelledby="project-subscribe-title" data-reveal data-scramble-host>
         <div class="card info">
-          <div class="tags"><span class="tag f mono">Nagarro</span><span class="tag mono">Automobile</span><span class="tag mono">Subscription</span></div>
-          <p class="client mono">Maruti Suzuki Subscribe</p>
-          <h3>Flexible car subscription & peer rental platform</h3>
-          <p class="desc">A shared-mobility experience where people subscribe to a car on a fixed monthly plan and rent it out on selected days to offset the cost.</p>
-          <p class="years mono">Nagarro</p>
-          <a class="btn light" href="/work/car-subscription.html">Read case study <span class="ic"><svg><use href="#plus"/></svg></span></a>
+          <div class="info__body">
+            <ul class="info__tags" aria-label="Project type">
+              <li><span class="tag tag--filled"><span class="mono trim">Nagarro</span></span></li>
+              <li><span class="tag tag--outline"><span class="mono trim">Automobile</span></span></li>
+              <li><span class="tag tag--outline"><span class="mono trim">Subscription</span></span></li>
+            </ul>
+            <p class="sr-only">Maruti Suzuki Subscribe</p>
+            <p class="info__client mono trim" aria-hidden="true" data-scramble>Maruti Suzuki Subscribe</p>
+            <h3 id="project-subscribe-title" class="info__title" style="--title-w:290px">Flexible car subscription &amp; peer rental platform</h3>
+            <p class="info__desc">A shared-mobility experience where people subscribe to a car on a fixed monthly plan and rent it out on selected days to offset the cost.</p>
+            <p class="sr-only">Nagarro</p>
+            <p class="info__years mono trim" aria-hidden="true" data-scramble>Nagarro</p>
+          </div>
+          <div class="info__cta">
+            <a class="btn btn--light" href="/work/car-subscription.html"><span class="btn__label trim">Read case study</span><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 36 36" width="36" height="36" fill="none"><rect x=".5" y=".5" width="35" height="35" rx="5.5" fill="#f4f4f4" fill-opacity=".5" stroke="#e9e9e9"/><g class="btn__glyph"><path d="M18 12.5v11M12.5 18h11" stroke="#b9b9b9" stroke-width="1.6" stroke-linecap="round"/></g></svg></span></a>
+          </div>
         </div>
-        <div class="card metric"><p class="num">10K+</p><p class="cap">Users across 25+ cities</p></div>
-        <div class="media"><img class="cover" src="/assets/work/car-subscription/home-card.webp" alt="Flexible car subscription & peer rental platform" loading="lazy"><p class="lbl mono">Nagarro</p></div>
-      </article>
-
-      <article class="project rv">
-        <div class="card info">
-          <div class="tags"><span class="tag f mono">Nagarro</span><span class="tag mono">Retail</span><span class="tag mono">Mobile web</span></div>
-          <p class="client mono">Contactless retail</p>
-          <h3>Contactless in-store shopping, no app needed</h3>
-          <p class="desc">A lightweight, QR-first mobile web journey that lets shoppers browse, compare and buy in physical stores without touching products or installing an app.</p>
-          <p class="years mono">Nagarro</p>
-          <a class="btn light" href="/work/contactless-retail.html">Read case study <span class="ic"><svg><use href="#plus"/></svg></span></a>
+        <div class="card metric">
+          <p class="metric__value"><span class="sr-only">10K+</span><span aria-hidden="true"><span class="metric__num" data-count-up>10</span>K+</span></p>
+          <p class="metric__caption">Users across 25+ cities</p>
         </div>
-        <div class="card metric"><p class="num">0</p><p class="cap">Apps to install — scan a QR and shop</p></div>
-        <div class="media"><img class="cover" src="/assets/work/contactless-retail/home-card.webp" alt="Contactless in-store shopping, no app needed" loading="lazy"><p class="lbl mono">Nagarro</p></div>
-      </article>
-
-      <article class="project rv">
-        <div class="card info">
-          <div class="tags"><span class="tag f mono">Nagarro</span><span class="tag mono">B2B</span><span class="tag mono">Platform</span></div>
-          <p class="client mono">Customer purchase & account</p>
-          <h3>One platform from discovery to after-sales service</h3>
-          <p class="desc">Marketing, product discovery, purchasing and post-sales service brought together for buyers, businesses, dealers and admins.</p>
-          <p class="years mono">Nagarro</p>
-          <a class="btn light" href="/work/customer-purchase-account.html">Read case study <span class="ic"><svg><use href="#plus"/></svg></span></a>
+        <div class="media media--subscribe">
+          <img class="media__img media__img--cover" src="/assets/work/car-subscription/home-card.webp" width="1600" height="1120" alt="Flexible car subscription and peer rental platform" loading="lazy" decoding="async">
+          <p class="media__label mono trim" aria-hidden="true">Nagarro</p>
+          <a class="media__link" href="/work/car-subscription.html" tabindex="-1" aria-hidden="true"></a>
         </div>
-        <div class="card metric"><p class="num">4</p><p class="cap">User types in one experience</p></div>
-        <div class="media"><img class="cover" src="/assets/work/customer-purchase-account/cover.webp" alt="One platform from discovery to after-sales service" loading="lazy"><p class="lbl mono">Nagarro</p></div>
       </article>
     </div>
+    <div class="projects__more" data-reveal>
+      <a class="btn btn--light" href="/work/"><span class="btn__label trim">All projects</span><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 36 36" width="36" height="36" fill="none"><rect x=".5" y=".5" width="35" height="35" rx="5.5" fill="#f4f4f4" fill-opacity=".5" stroke="#e9e9e9"/><g class="btn__glyph"><path d="M18 12.5v11M12.5 18h11" stroke="#b9b9b9" stroke-width="1.6" stroke-linecap="round"/></g></svg></span></a>
+    </div>
+  </div>
 
-    <div class="friends rv">
-      <p>And many more new friends</p>
-      <ul class="dock">
-        <li style="background:#111"><img src="/assets/work/raushco/icon-512.webp" alt="Raushco"></li>
-        <li style="background:#0e0e0e"><span class="glyph" style="font-family:Georgia,serif">Y1</span></li>
-        <li style="background:#2340d8"><span class="glyph">J</span></li>
-        <li class="mark" style="border-radius:25%"><svg><use href="#m"/></svg></li>
-        <li style="background:#16a34a"><span class="glyph">A</span></li>
-        <li class="more"><a href="#contact" aria-label="Your project">+</a></li>
+  <div class="friends" data-reveal>
+    <p class="friends__title">And many more new friends</p>
+    <span class="friends__rule" aria-hidden="true"></span>
+    <div class="friends__bar">
+      <ul class="friends__dock" role="list">
+        <li class="tile tile--raushco" aria-hidden="true" data-preview="raushco"><img class="tile__art" src="/assets/work/raushco/icon-512.webp" width="72" height="72" alt="" loading="lazy" decoding="async"></li>
+        <li class="tile tile--y1" aria-hidden="true" data-preview="y1"><span class="tile__art tile__glyph">Y1</span></li>
+        <li class="tile tile--site" aria-hidden="true" data-preview="site"><span class="tile__art mark"><svg viewBox="0 0 32 32"><use href="#m"/></svg></span></li>
+        <li class="tile tile--more" data-preview="more"><a class="tile__link" href="/work/" aria-label="See all projects"><span class="tile__art tile__plus" aria-hidden="true"></span><span class="tile__hl" aria-hidden="true"></span></a></li>
+      </ul>
+      <div class="friends__modal" aria-hidden="true" data-friends-modal>
+        <figure class="fmodal__item" data-preview-id="raushco">
+          <div class="fmodal__screen"><img src="/assets/tiles/s-raushco-home.webp" width="920" height="920" alt="" loading="lazy" decoding="async"></div>
+          <figcaption class="fmodal__caption"><span class="fmodal__name">Raushco</span><span class="fmodal__note mono">Deposits, cards &amp; retirement</span></figcaption>
+        </figure>
+        <figure class="fmodal__item" data-preview-id="y1">
+          <div class="fmodal__screen"><img src="/assets/tiles/s-y1-card.webp" width="920" height="920" alt="" loading="lazy" decoding="async"></div>
+          <figcaption class="fmodal__caption"><span class="fmodal__name">Y1</span><span class="fmodal__note mono">Card-first fintech, 2025</span></figcaption>
+        </figure>
+        <figure class="fmodal__item" data-preview-id="site">
+          <div class="fmodal__screen"><img src="/assets/tiles/s-raushco-icon.webp" width="920" height="920" alt="" loading="lazy" decoding="async"></div>
+          <figcaption class="fmodal__caption"><span class="fmodal__name">Raushco brand</span><span class="fmodal__note mono">Rebrand &amp; identity</span></figcaption>
+        </figure>
+        <figure class="fmodal__item fmodal__item--banner" data-preview-id="more">
+          <figcaption class="fmodal__caption"><span class="fmodal__name">All projects</span><span class="fmodal__note mono">Click the + to see more</span></figcaption>
+        </figure>
+      </div>
+    </div>
+    <span class="friends__rule" aria-hidden="true"></span>
+  </div>
+</section>
+
+<!-- ===== services ===== -->
+<section id="services" class="services" data-section="services" aria-labelledby="services-title">
+  <span class="services__rule" aria-hidden="true"></span>
+  <span class="rails" aria-hidden="true"></span>
+  <div class="frame services__frame">
+    <div class="services__inner">
+      <header class="services__head" data-reveal>
+        <div class="section-label section-label--light" data-scramble-host>
+          <span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span>
+          <span class="section-label__chip"><span class="mono trim" data-scramble>04</span></span><span class="section-label__chip"><span class="mono trim" data-scramble>Services</span></span>
+          <span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span>
+        </div>
+        <h2 id="services-title" class="services__title">One founder, the whole product</h2>
+      </header>
+      <ul class="services__grid" role="list">
+        <li class="svc" data-reveal>
+          <div class="svc__media">
+            <!-- own composition: Raushco home screen on a frosted glass panel over soft brand glows -->
+            <div class="pd" role="img" aria-label="Raushco home screen: account balance, live returns chart and money in and out for the month.">
+              <div class="pd__stage">
+                <span class="pd__bg" aria-hidden="true"></span>
+                <div class="pd__glass"><div class="pd__screen"><img class="pd__shot" src="/assets/work/raushco/1-home.webp" width="720" height="1440" alt="" loading="lazy" decoding="async"><img class="pd__shot pd__shot--2" src="/assets/work/raushco/3-deposit.webp" width="720" height="1440" alt="" loading="lazy" decoding="async"></div></div>
+                <span class="pd__glow pd__glow--left" aria-hidden="true"></span>
+                <span class="pd__glow-white" aria-hidden="true"></span>
+                <span class="pd__glow pd__glow--right" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+          <div class="svc__body">
+            <div class="svc__heading"><h3 class="svc__name">Product Design</h3><p class="svc__tagline">The core of what I do</p></div>
+            <p class="svc__desc">Flows, systems and the hard screens where money moves:<br class="svc__br"> onboarding, KYC, booking and withdrawals.</p>
+          </div>
+          <ul class="svc__list" role="list" aria-label="Product Design services">
+            <li class="svc__item"><span class="svc__item-label">Fintech UX</span></li>
+            <li class="svc__item"><span class="svc__item-label">Mobile &amp; Responsive</span></li>
+            <li class="svc__item"><span class="svc__item-label">UI &amp; UX Design</span></li>
+            <li class="svc__item"><span class="svc__item-label">MVP &amp; Prototype Design</span></li>
+            <li class="svc__item"><span class="svc__item-label">Research &amp; Usability</span></li>
+          </ul>
+        </li>
+        <li class="svc" data-reveal>
+          <div class="svc__media"><img class="svc__img" src="/assets/tiles/s-raushco-cards.webp" width="920" height="920" alt="Raushco Cards screen with an FD-backed RuPay credit card on an orange background." loading="lazy" decoding="async"></div>
+          <div class="svc__body">
+            <div class="svc__heading"><h3 class="svc__name">Building</h3><p class="svc__tagline">I design in code, so it ships</p></div>
+            <p class="svc__desc">Native iOS and Android, web and the backend behind them — built hands-on with AI, so what I design is what people get.</p>
+          </div>
+          <ul class="svc__list" role="list" aria-label="Building services">
+            <li class="svc__item"><span class="svc__item-label">SwiftUI</span></li>
+            <li class="svc__item"><span class="svc__item-label">Jetpack Compose</span></li>
+            <li class="svc__item"><span class="svc__item-label">AI-Native Development</span></li>
+            <li class="svc__item"><span class="svc__item-label">APIs &amp; Bank Partners</span></li>
+            <li class="svc__item"><span class="svc__item-label">Security</span></li>
+          </ul>
+        </li>
+        <li class="svc" data-reveal>
+          <div class="svc__media"><img class="svc__img" src="/assets/tiles/s-raushco-icon.webp" width="920" height="920" alt="The Raushco mark: a profile of a woman crowned with leaves inside a circle." loading="lazy" decoding="async"></div>
+          <div class="svc__body">
+            <div class="svc__heading"><h3 class="svc__name">Brand &amp; Growth</h3><p class="svc__tagline">How it feels before the first tap</p></div>
+            <p class="svc__desc">Naming, rebrands, marketing sites, App Store pages, and push and email people actually open.</p>
+          </div>
+          <ul class="svc__list" role="list" aria-label="Brand and growth services">
+            <li class="svc__item"><span class="svc__item-label">Rebrand</span></li>
+            <li class="svc__item"><span class="svc__item-label">Marketing Site</span></li>
+            <li class="svc__item"><span class="svc__item-label">App Store</span></li>
+            <li class="svc__item"><span class="svc__item-label">Lifecycle &amp; Push</span></li>
+            <li class="svc__item"><span class="svc__item-label">Pitch Deck</span></li>
+          </ul>
+        </li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- ================= 03 HOW I WORK ================= -->
-<section class="hiw" id="how-i-work">
-  <div class="hiw-panel">
-    <div class="gridl" data-grid="hiw"></div>
-    <div class="slabel"><span class="tk"></span><span class="mono">03</span><span class="tag d mono">How I work</span><span class="tk"></span></div>
-    <h2 class="hiw-title">The part that actually moves the numbers</h2>
-    <div class="hiw-grid">
-      <div class="hcard top c1"><h3>Learn the money first</h3><p class="b">Rates, payouts, DICGC cover, KYC rules. I learn the domain before I draw it, so the first screen already speaks its language.</p><p class="acc">A deposit app lives or dies on the details people check twice.</p></div>
-      <div class="hcard bot c2"><p class="acc">Give me a problem, not a ticket. I'll carry it all the way to shipped.</p><h3>Own it end to end</h3><p class="b">Design, build, partners, App Store and support — from fuzzy to shipped, every call in between.</p></div>
-      <div class="hiw-art"><svg class="iso" data-iso="hiw" viewBox="0 0 480 569" aria-hidden="true"></svg><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i><i class="arc"></i></div>
-      <div class="hcard top c3 on"><h3>AI-Native</h3><p class="b">I prototype and build in code with Claude — SwiftUI, Compose, web and backend — so designs reach users instead of dying in handoff.</p><p class="acc">AI does the fast part. The taste, the cuts and the final call stay mine.</p></div>
-      <div class="hcard bot c4"><p class="acc">The users who deleted the app taught us more than the ones who stayed.</p><h3>Listen to the people who left</h3><p class="b">Funnels show where people drop. Only conversations show why. I go and ask, and I bring the team along.</p></div>
+<!-- ===== about ===== -->
+<section id="about" class="about" data-section="about" aria-labelledby="about-title">
+  <span class="rails" aria-hidden="true"></span>
+  <div class="frame about__frame">
+    <div class="about__inner">
+      <div class="about__bar">
+        <span class="about__dash about__dash--top" aria-hidden="true"></span>
+        <div class="section-label section-label--light" data-scramble-host>
+          <span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span>
+          <span class="section-label__chip"><span class="mono trim" data-scramble>05</span></span><span class="section-label__chip"><span class="mono trim" data-scramble>Me</span></span>
+          <span class="section-label__tick" aria-hidden="true"></span>
+        </div>
+        <span class="about__dash about__dash--bottom" aria-hidden="true"></span>
+      </div>
+      <div class="about__grid">
+        <div class="about__intro" data-reveal>
+          <h2 id="about-title" class="about__title">I'm Saket, a founder focused on what people trust, <span class="about__accent">not just what looks good in a deck.*</span></h2>
+          <p class="about__lead">I've been the only product person in the room and one of many on big teams at Nagarro SE and Samsung R&amp;D. Today I run product at Raushco, where design, code and the business sit at one desk — and I don't hand the last ten percent to someone else.</p>
+        </div>
+        <figure class="about__portrait" data-reveal>
+          <div class="about__viewfinder">
+            <svg class="about__corner about__corner--tl" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path d="M1 39.75V30A29 29 0 0 1 30 1h9.75" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            <svg class="about__corner about__corner--tr" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path d="M1 39.75V30A29 29 0 0 1 30 1h9.75" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            <svg class="about__corner about__corner--bl" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path d="M1 39.75V30A29 29 0 0 1 30 1h9.75" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            <svg class="about__corner about__corner--br" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path d="M1 39.75V30A29 29 0 0 1 30 1h9.75" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+            <div class="about__photo">
+              <!-- PHOTO: replace the placeholder below with
+                   <img class="about__photo-img" src="/assets/me.webp" width="393" height="589" alt="Saket Raushan" loading="lazy" decoding="async"> -->
+              <div class="about__placeholder"><span class="mono">Your photo here</span></div>
+            </div>
+          </div>
+        </figure>
+        <ul class="about__stats" role="list" data-reveal>
+          <li class="about__stat">
+            <p class="about__stat-value"><span class="sr-only">10+</span><span class="about__stat-num" aria-hidden="true" data-count-up>10</span><span class="about__stat-plus trim" aria-hidden="true">+</span></p>
+            <p class="about__stat-label">Years in product</p>
+          </li>
+          <li class="about__stat">
+            <p class="about__stat-value"><span class="sr-only">8+</span><span class="about__stat-num" aria-hidden="true" data-count-up>8</span><span class="about__stat-plus trim" aria-hidden="true">+</span></p>
+            <p class="about__stat-label">Bank partners live</p>
+          </li>
+        </ul>
+        <div class="about__cta" data-reveal>
+          <a class="btn btn--light" href="#contact"><span class="btn__label trim">Let’s meet each other</span><span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 36 36" width="36" height="36" fill="none"><rect x=".5" y=".5" width="35" height="35" rx="5.5" fill="#f4f4f4" fill-opacity=".5" stroke="#e9e9e9"/><g class="btn__glyph"><path d="M18 12.5v11M12.5 18h11" stroke="#b9b9b9" stroke-width="1.6" stroke-linecap="round"/></g></svg></span></a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ================= 04 SERVICES ================= -->
-<section class="services" id="services">
-  <div class="in">
-    <div class="slabel"><span class="tk"></span><span class="mono">04</span><span class="tag mono">Services</span><span class="tk"></span></div>
-    <h2 class="sec-title">One founder, the whole product</h2>
-    <ul class="sgrid">
-      <li class="srow rv">
-        <div class="smedia"><img src="/assets/tiles/s-y1-fd.webp" alt="" loading="lazy"></div>
-        <div class="card sbody"><h3 class="n">Product Design</h3><p class="t">The core of what I do</p><p class="d">Flows, systems and the hard screens where money moves: onboarding, KYC, booking and withdrawals.</p></div>
-        <ul class="slist"><li>Fintech UX</li><li>Mobile &amp; Responsive</li><li>UI &amp; UX Design</li><li>MVP &amp; Prototype Design</li><li>Research &amp; Usability</li></ul>
-      </li>
-      <li class="srow rv">
-        <div class="smedia"><img src="/assets/tiles/s-raushco-cards.webp" alt="" loading="lazy"></div>
-        <div class="card sbody"><h3 class="n">Building</h3><p class="t">I design in code, so it ships</p><p class="d">Native iOS and Android, web and the backend behind them — built hands-on with AI, so what I design is what people get.</p></div>
-        <ul class="slist"><li>SwiftUI</li><li>Jetpack Compose</li><li>AI-Native Development</li><li>APIs &amp; Bank Partners</li><li>Security</li></ul>
-      </li>
-      <li class="srow rv">
-        <div class="smedia"><img src="/assets/tiles/s-raushco-icon.webp" alt="" loading="lazy"></div>
-        <div class="card sbody"><h3 class="n">Brand &amp; Growth</h3><p class="t">How it feels before the first tap</p><p class="d">Naming, rebrands, marketing sites, App Store pages, and push and email people actually open.</p></div>
-        <ul class="slist"><li>Rebrand</li><li>Marketing Site</li><li>App Store</li><li>Lifecycle &amp; Push</li><li>Pitch Deck</li></ul>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<!-- ================= 05 ME ================= -->
-<section class="about" id="about">
-  <div class="in">
-    <div class="slabel"><span class="tk"></span><span class="mono">05</span><span class="tag mono">Me</span><span class="tk"></span></div>
-    <h2>I'm Saket, a founder focused on what people trust, <em>not just what looks good in a deck.*</em></h2>
-    <p class="lead">I've been the only product person in the room and one of many on big teams at Samsung and Nagarro. Today I run product at Raushco, where design, code and the business sit at one desk — and I don't hand the last ten percent to someone else.</p>
-    <ul class="astats">
-      <li class="astat"><div class="v"><b data-to="10">10</b><i>+</i></div><p>Years in product</p></li>
-      <li class="astat"><div class="v"><b data-to="8">8</b><i>+</i></div><p>Bank partners live</p></li>
-    </ul>
-    <a class="btn light" href="#contact">Let’s meet each other <span class="ic"><svg><use href="#plus"/></svg></span></a>
-    <div class="viewfinder">
-      <!-- TODO(saket): your photo: <img src="/assets/me.webp" alt="Saket Raushan"> -->
-      <div class="ph"><span class="mono">Your photo here</span></div>
-      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+<!-- ===== trusted ===== -->
+<section id="trusted" class="trusted" aria-labelledby="trusted-title" data-section="trusted">
+  <span class="rails" aria-hidden="true"></span>
+  <span class="trusted__rule trusted__rule--top" aria-hidden="true"></span>
+  <div class="trusted__inner">
+    <h2 id="trusted-title" class="trusted__title" data-reveal data-scramble-host><span class="mono">Built at</span><span class="trusted__pair"><span class="tag tag--outline"><span class="mono trim">Big tech</span></span><span class="mono">,</span></span><span class="tag tag--outline"><span class="mono trim">Startups</span></span><span class="mono">and</span><span class="tag tag--outline"><span class="mono trim">My own</span></span></h2>
+    <!-- text wordmarks only (no third-party logo files) -->
+    <div class="trusted__marquee" data-reveal>
+      <ul class="trusted__track" role="list">
+        <li class="trusted__logo"><span class="trusted__word trusted__word--raushco" role="img" aria-label="Raushco">Raushco</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--y1" role="img" aria-label="Y1">Y1</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--nagarro" role="img" aria-label="Nagarro SE">nagarro SE</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--samsung" role="img" aria-label="Samsung R&amp;D">Samsung R&amp;D</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--subscribe" role="img" aria-label="Maruti Suzuki Subscribe">Maruti Suzuki<br>Subscribe</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--landmark" role="img" aria-label="Landmark Group">Landmark Group</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--raushco" role="img" aria-label="Raushco">Raushco</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--y1" role="img" aria-label="Y1">Y1</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--nagarro" role="img" aria-label="Nagarro SE">nagarro SE</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--samsung" role="img" aria-label="Samsung R&amp;D">Samsung R&amp;D</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--subscribe" role="img" aria-label="Maruti Suzuki Subscribe">Maruti Suzuki<br>Subscribe</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--landmark" role="img" aria-label="Landmark Group">Landmark Group</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--raushco" role="img" aria-label="Raushco">Raushco</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--y1" role="img" aria-label="Y1">Y1</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--nagarro" role="img" aria-label="Nagarro SE">nagarro SE</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--samsung" role="img" aria-label="Samsung R&amp;D">Samsung R&amp;D</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--subscribe" role="img" aria-label="Maruti Suzuki Subscribe">Maruti Suzuki<br>Subscribe</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--landmark" role="img" aria-label="Landmark Group">Landmark Group</span></li>
+      </ul>
+      <ul class="trusted__track" aria-hidden="true">
+        <li class="trusted__logo"><span class="trusted__word trusted__word--raushco">Raushco</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--y1">Y1</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--nagarro">nagarro SE</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--samsung">Samsung R&amp;D</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--subscribe">Maruti Suzuki<br>Subscribe</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--landmark">Landmark Group</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--raushco">Raushco</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--y1">Y1</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--nagarro">nagarro SE</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--samsung">Samsung R&amp;D</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--subscribe">Maruti Suzuki<br>Subscribe</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--landmark">Landmark Group</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--raushco">Raushco</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--y1">Y1</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--nagarro">nagarro SE</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--samsung">Samsung R&amp;D</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--subscribe">Maruti Suzuki<br>Subscribe</span></li>
+        <li class="trusted__logo"><span class="trusted__word trusted__word--landmark">Landmark Group</span></li>
+      </ul>
     </div>
   </div>
 </section>
 
-<section class="trusted">
-  <div class="row"><span class="mono">Built at</span><span class="tag mono">Big tech</span><span class="mono">,</span><span class="tag mono">Startups</span><span class="mono">and</span><span class="tag mono">My own</span></div>
-  <div class="logos"><ul class="trk">
-    <li>Samsung R&amp;D</li><li>Nagarro</li><li>Raushco</li><li style="font-family:Georgia,serif">Y1</li><li>Samsung R&amp;D</li><li>Nagarro</li><li>Raushco</li><li style="font-family:Georgia,serif">Y1</li><li>Samsung R&amp;D</li><li>Nagarro</li>
-    <li>Samsung R&amp;D</li><li>Nagarro</li><li>Raushco</li><li style="font-family:Georgia,serif">Y1</li><li>Samsung R&amp;D</li><li>Nagarro</li><li>Raushco</li><li style="font-family:Georgia,serif">Y1</li><li>Samsung R&amp;D</li><li>Nagarro</li>
-  </ul></div>
-</section>
-
-<!-- ================= 06 CONTACT + FOOTER ================= -->
-<section class="contact" id="contact">
-  <div class="in">
-    <div class="slabel"><span class="mono">06</span><span class="tag d mono">Contact</span></div>
-    <h2 class="c-lines"><span>Great products begin</span><span>with a conversation.</span><span>Start one today</span></h2>
-    <!-- TODO(saket): real availability -->
-    <ul class="c-status">
-      <li><span class="mono k">Advisory?</span><span class="mono v"><i class="dot" style="background:#34c759"></i>Open to chats</span></li>
-      <li><span class="mono k">Full time hire?</span><span class="mono v"><i class="dot" style="background:var(--or)"></i>Building Raushco</span></li>
-    </ul>
-    <div class="c-cards">
-      <!-- TODO(saket): add a calendar link if you have one -->
-      <a class="c-card big" href="mailto:saketraushan2208@gmail.com?subject=Hey!%20%7C%20From%20your%20website"><span class="mark av"><svg><use href="#m"/></svg></span><span><span class="tt">Let’s talk about your idea</span><br><span class="st">Email · reply within a day</span></span><span class="go"><svg width="13" height="13"><use href="#plus"/></svg></span></a>
-      <a class="c-card small" href="mailto:saketraushan2208@gmail.com"><span class="tt">Send an Email</span><span class="mono">saketraushan2208@gmail.com</span></a>
+<!-- ===== contact ===== -->
+<section id="contact" class="contact" data-section="contact" aria-labelledby="contact-title">
+  <span class="contact__rule contact__rule--top" aria-hidden="true"></span>
+  <span class="contact__rule contact__rule--bottom" aria-hidden="true"></span>
+  <div class="container contact__container">
+    <div class="contact__grid">
+      <div class="contact__intro">
+        <div class="contact__heading" data-reveal>
+          <div class="contact__eyebrow">
+            <div class="section-label section-label--dark" data-scramble-host>
+              <span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span><span class="section-label__tick" aria-hidden="true"></span>
+              <span class="section-label__chip"><span class="mono trim" data-scramble>06</span></span><span class="section-label__chip"><span class="mono trim" data-scramble>Contact</span></span>
+            </div>
+          </div>
+          <h2 id="contact-title" class="contact__title"><span class="contact__line">Great products begin</span><span class="contact__line">with a conversation.</span><span class="contact__line">Start one today</span></h2>
+        </div>
+        <ul class="contact__status" aria-label="Availability" data-reveal>
+          <li class="contact__pill" data-scramble-host>
+            <span class="sr-only">Advisory? Open to chats</span>
+            <span class="mono trim contact__pill-label" aria-hidden="true" data-scramble>Advisory?</span>
+            <span class="contact__pill-value" aria-hidden="true"><span class="contact__dot contact__dot--green"><svg viewBox="0 0 6 6" width="6" height="6"><circle cx="3" cy="3" r="3" fill="#20ea31"/><circle cx="2.4" cy="2.2" r="1.1" fill="#b8ffbe" opacity=".55"/></svg></span><span class="mono trim contact__pill-text" data-scramble>Open to chats</span></span>
+          </li>
+          <li class="contact__pill" data-scramble-host>
+            <span class="sr-only">Full time hire? Building Raushco</span>
+            <span class="mono trim contact__pill-label" aria-hidden="true" data-scramble>Full time hire?</span>
+            <span class="contact__pill-value" aria-hidden="true"><span class="contact__dot contact__dot--orange"><svg viewBox="0 0 6 6" width="6" height="6"><circle cx="3" cy="3" r="3" fill="#ff5900"/><circle cx="2.4" cy="2.2" r="1.1" fill="#ffc29f" opacity=".55"/></svg></span><span class="mono trim contact__pill-text" data-scramble>Building Raushco</span></span>
+          </li>
+        </ul>
+      </div>
+      <div class="contact__actions" data-reveal>
+        <a class="contact__card contact__card--cal" href="mailto:saketraushan2208@gmail.com?subject=Hey!%20%7C%20From%20your%20website">
+          <span class="contact__cal-main">
+            <span class="contact__avatar"><span class="mark"><svg><use href="#m"/></svg></span></span>
+            <span class="contact__cal-text">
+              <span class="contact__card-title trim">Let’s talk about your idea</span>
+              <span class="contact__cal-meta"><span>Email</span><span>·</span><span>reply within a day</span></span>
+            </span>
+          </span>
+          <span class="contact__cal-icon" aria-hidden="true"><svg viewBox="0 0 36 36" width="36" height="36"><defs><linearGradient id="contact-go" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b6b6b"/><stop offset="1" stop-color="#4a4a4a"/></linearGradient></defs><rect width="36" height="36" rx="6" fill="url(#contact-go)"/><rect x=".5" y=".5" width="35" height="35" rx="5.5" fill="none" stroke="#fff" stroke-opacity=".14"/><g fill="#fff"><rect x="11" y="16.5" width="9" height="3" rx="1"/><rect x="17.5" y="11" width="3" height="3" rx="1"/><rect x="20.5" y="13.75" width="3" height="3" rx="1"/><rect x="22.5" y="16.5" width="3" height="3" rx="1"/><rect x="20.5" y="19.25" width="3" height="3" rx="1"/><rect x="17.5" y="22" width="3" height="3" rx="1"/></g></svg></span>
+        </a>
+        <a class="contact__card contact__card--mail" href="mailto:saketraushan2208@gmail.com?subject=Hey!%20%7C%20From%20your%20website">
+          <span class="contact__card-title trim">Send an Email</span>
+          <span class="contact__mail-address mono trim">saketraushan2208@gmail.com</span>
+        </a>
+      </div>
     </div>
   </div>
 </section>
-<footer class="footer">
-  <div class="gridl" data-grid="footer"></div>
-  <span class="blob p" style="left:-257px;top:594px"></span><span class="blob o" style="left:-173px;top:267px;animation-delay:-3s"></span><span class="blob o" style="left:374px;top:425px;animation-delay:-6s"></span><span class="blob p" style="left:920px;top:487px;animation-delay:-2s"></span><span class="blob o" style="left:926px;top:173px;animation-delay:-8s"></span><span class="blob p" style="left:535px;top:425px;animation-delay:-5s"></span>
-  <div class="schem" style="left:0;top:0;width:100%;height:320px">
-    <span class="orbit" style="left:164px;top:106px;width:188px;height:188px"></span>
-    <span class="tilex" style="left:219px;top:160px;border-color:var(--or)"><svg width="30" height="30" viewBox="0 0 14 14" style="color:var(--or)"><use href="#plus"/></svg></span>
-    <span class="mono" style="position:absolute;left:96px;top:113px;writing-mode:vertical-rl">Ship weekly</span>
-    <span class="chip" style="left:358px;top:113px"><span class="mono">≈</span><span class="mono">AI-native</span></span>
-    <span class="mono" style="position:absolute;left:400px;top:148px">0.5 rem</span>
-    <span class="box" style="left:358px;top:167px;width:150px;height:121px"></span>
-    <span class="tog" style="left:1165px;top:123px"></span>
-    <span class="tilex" style="left:1053px;top:160px"></span>
-    <span class="tilex" style="left:1143px;top:160px;border-color:var(--or)"><svg width="26" height="26" viewBox="0 0 14 14" style="color:var(--or)"><path d="M3 11L11 3M5 3h6v6" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></span>
-    <span class="tilex" style="left:1233px;top:158px"></span>
-    <span class="chip" style="left:1085px;top:259px;background:var(--d1)"><span class="mono">Deposits · Cards · NPS</span></span>
+</main>
+<!-- ===== footer ===== -->
+<footer id="footer" class="footer" data-section="footer">
+  <div class="footer__grid" aria-hidden="true">
+    <span class="footer__rule footer__rule--top"></span><span class="footer__rule footer__rule--bottom"></span>
+    <div class="footer__grid-frame">
+      <span class="footer__vline is-outer-l"></span><span class="footer__vline is-cell-l"></span><span class="footer__vline is-cell-r"></span><span class="footer__vline is-outer-r"></span>
+      <span class="footer__mark is-outer-l is-top"></span><span class="footer__mark is-cell-l is-top"></span><span class="footer__mark is-cell-r is-top"></span><span class="footer__mark is-outer-r is-top"></span>
+      <span class="footer__mark is-outer-l is-bottom"></span><span class="footer__mark is-cell-l is-bottom"></span><span class="footer__mark is-cell-r is-bottom"></span><span class="footer__mark is-outer-r is-bottom"></span>
+    </div>
   </div>
-  <a class="f-logo" href="#hey" aria-label="Back to top"><span class="mark"><svg><use href="#m"/></svg></span></a>
-  <div class="f-meta mono"><span>© <span data-year>2026</span> — Saket Raushan &nbsp; All Rights Reserved.</span><span class="r"><span>India <time data-clock></time></span><a href="/template/">Portfolio template</a></span></div>
-  <p class="f-name">Saket Raushan</p>
+
+  <!-- blueprint band: revealed around the pointer -->
+  <div class="schematic" aria-hidden="true">
+    <div class="schematic__band">
+      <span class="schematic__line is-v" style="--x:97px;--y:35px;width:1px;height:186px"></span>
+      <span class="schematic__line is-v" style="--x:117.5px;--y:35px;width:1px;height:186px"></span>
+      <span class="schematic__line is-v" style="--x:164.5px;--y:35px;width:1px;height:187px"></span>
+      <span class="schematic__line is-v is-dashed" style="--x:210.5px;--y:35px;width:1px;height:187px;--p:11.6875px" data-flow="-1"><span class="schematic__dash"></span></span>
+      <span class="schematic__line is-v is-dashed" style="--x:306.5px;--y:35px;width:1px;height:187px;--p:11.6875px" data-flow="1"><span class="schematic__dash"></span></span>
+      <span class="schematic__line is-v" style="--x:351.5px;--y:35px;width:1px;height:187px"></span>
+      <span class="schematic__line is-h is-dashed" style="--x:165px;--y:80px;width:187px;height:1px;--p:11.6875px" data-flow="1"><span class="schematic__dash"></span></span>
+      <span class="schematic__line is-h is-dashed" style="--x:165px;--y:176px;width:187px;height:1px;--p:11.6875px" data-flow="-1"><span class="schematic__dash"></span></span>
+      <span class="schematic__line is-v" style="--x:513.5px;--y:-1px;width:1px;height:258px"></span>
+      <span class="schematic__line is-v" style="--x:625.5px;--y:-324px;width:1px;height:905px"></span>
+      <span class="schematic__line is-v" style="--x:812.5px;--y:-324px;width:1px;height:905px"></span>
+      <span class="schematic__line is-v" style="--x:925.5px;--y:-1px;width:1px;height:258px"></span>
+      <span class="schematic__line is-v is-tilted" style="--x:973.5px;--y:35px;width:1px;height:188px"></span>
+      <span class="schematic__line is-v is-dashed is-tilted" style="--x:1038.7px;--y:35px;width:1px;height:188px;--p:11.75px" data-flow="-1"><span class="schematic__dash"></span></span>
+      <span class="schematic__line is-v is-dashed is-tilted" style="--x:1326.3px;--y:35px;width:1px;height:188px;--p:11.75px" data-flow="1"><span class="schematic__dash"></span></span>
+      <span class="schematic__line is-h" style="--x:-2000px;--y:34.5px;width:5440px;height:1px"></span>
+      <span class="schematic__line is-h" style="--x:-2000px;--y:221.5px;width:5440px;height:1px"></span>
+
+      <div class="schematic__ruler is-mirrored" style="--x:121px;--y:45.5px">
+        <div class="schematic__tape-window"><svg class="schematic__tape" width="36" height="374" viewBox="0 0 36 374" fill="none" stroke="#3D3C3C" data-period="187"><path d="M4 .5h28M4 19.5h28M8 30.5h20M4 41.5h28M4 63.5h28M8 75.5h20M4 86.5h28M4 108.5h28M8 119.5h20M4 130.5h28M4 152.5h28M8 164.5h20M4 175.5h28M4 187.5h28M4 206.5h28M8 217.5h20M4 228.5h28M4 250.5h28M8 262.5h20M4 273.5h28M4 295.5h28M8 306.5h20M4 317.5h28M4 339.5h28M8 351.5h20M4 362.5h28"/></svg></div>
+        <svg class="schematic__needle" width="36" height="167" viewBox="0 0 36 167" fill="none" stroke="#fff"><path d="M4 58.5h28M4 72.5h28" opacity=".3"/><path d="M2 62.5h32M2 68.5h32" opacity=".5"/><path d="M0 65.5h36" stroke-width="1.5"/></svg>
+      </div>
+      <div class="schematic__ruler" style="--x:932px;--y:45.5px">
+        <div class="schematic__tape-window"><svg class="schematic__tape" width="36" height="374" viewBox="0 0 36 374" fill="none" stroke="#3D3C3C" data-period="187"><path d="M4 .5h28M4 19.5h28M8 30.5h20M4 41.5h28M4 63.5h28M8 75.5h20M4 86.5h28M4 108.5h28M8 119.5h20M4 130.5h28M4 152.5h28M8 164.5h20M4 175.5h28M4 187.5h28M4 206.5h28M8 217.5h20M4 228.5h28M4 250.5h28M8 262.5h20M4 273.5h28M4 295.5h28M8 306.5h20M4 317.5h28M4 339.5h28M8 351.5h20M4 362.5h28"/></svg></div>
+        <svg class="schematic__needle" width="36" height="167" viewBox="0 0 36 167" fill="none" stroke="#fff"><path d="M4 58.5h28M4 72.5h28" opacity=".3"/><path d="M2 62.5h32M2 68.5h32" opacity=".5"/><path d="M0 65.5h36" stroke-width="1.5"/></svg>
+      </div>
+
+      <svg class="schematic__gauge" style="--x:164.5px;--y:34.5px" width="188" height="188" viewBox="0 0 188 188" fill="none"><circle cx="94" cy="94" r="93.5" stroke="#3D3C3C"/><circle class="schematic__ping is-wave" cx="94" cy="94" r="93.5" vector-effect="non-scaling-stroke"/><circle class="schematic__ping is-rim" cx="94" cy="94" r="93.5"/></svg>
+      <div class="schematic__orbit" style="--x:164.5px;--y:34.5px"><span class="schematic__orbit-trail"></span><span class="schematic__orbit-dot"></span></div>
+
+      <div class="schematic__icon is-code" style="--x:218.5px;--y:88px">
+        <span class="schematic__frame"></span>
+        <svg viewBox="0 0 80.9 80.9" fill="none" stroke="currentColor" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"><path class="schematic__glyph" d="M34 26.5 22.5 40.45 34 54.4"/><path class="schematic__glyph" d="M46.9 26.5 58.4 40.45 46.9 54.4"/></svg>
+      </div>
+
+      <div class="schematic__ring" style="--x:514.6px;--y:-78px">
+        <svg class="schematic__ring-scale" viewBox="0 0 412 412" fill="none" stroke="#3D3C3C"><circle cx="206" cy="206" r="190" stroke-width="30" stroke-dasharray="1 28.85"/><circle cx="206" cy="206" r="190" stroke-width="14" stroke-dasharray="1 9.94" transform="rotate(1.5 206 206)"/></svg>
+        <div class="schematic__ring-sweep"><svg class="schematic__ring-lit" viewBox="0 0 412 412" fill="none" stroke="#FB7E3B"><circle cx="206" cy="206" r="190" stroke-width="30" stroke-dasharray="1 28.85"/><circle cx="206" cy="206" r="190" stroke-width="14" stroke-dasharray="1 9.94" transform="rotate(1.5 206 206)"/></svg></div>
+        <svg class="schematic__ring-index" viewBox="0 0 412 412" fill="none" stroke="#fff" stroke-width="1.5"><path d="M7 206h56M349 206h56"/></svg>
+      </div>
+
+      <div class="schematic__icon is-arrow" style="--x:1142.5px;--y:87.5px">
+        <span class="schematic__frame"></span>
+        <svg viewBox="0 0 80.9 80.9" fill="currentColor"><rect class="schematic__glyph is-bar" x="14.5" y="35.7" width="30" height="9.5" rx="2.2"/><g class="schematic__glyph is-head"><rect x="45.5" y="22.5" width="9.5" height="9.5" rx="2.2"/><rect x="45.5" y="35.7" width="20.5" height="9.5" rx="2.2"/><rect x="45.5" y="48.9" width="9.5" height="9.5" rx="2.2"/></g></svg>
+      </div>
+
+      <span class="schematic__mark" style="--x:205px;--y:74px"></span><span class="schematic__mark" style="--x:301px;--y:75px"></span><span class="schematic__mark" style="--x:205px;--y:170px"></span><span class="schematic__mark" style="--x:301px;--y:170px"></span>
+      <span class="mono trim schematic__label">Ship weekly</span>
+      <div class="schematic__chip is-eq" style="--x:358px;--y:41px;width:150px"><span class="schematic__dots" data-dots></span><span class="mono trim">AI-native</span></div>
+      <div class="schematic__measure" style="--x:403px;--y:66px"><span class="schematic__tick is-top"></span><span class="schematic__measure-value"><span class="mono trim">8 px</span></span><span class="schematic__tick is-bottom"></span></div>
+      <span class="schematic__box" style="--x:358px;--y:95px"></span>
+      <span class="schematic__toggle" style="--x:1165px;--y:51px"><span class="schematic__toggle-fill"></span><span class="schematic__knob"></span></span>
+      <span class="schematic__tile" style="--x:1053px;--y:88px"></span><span class="schematic__tile" style="--x:1233px;--y:86px"></span>
+      <span class="schematic__square" style="--x:989px;--y:173.5px"><span class="schematic__square-fill"></span></span><span class="schematic__square" style="--x:1012.5px;--y:173.5px"><span class="schematic__square-fill" style="opacity:0"></span></span><span class="schematic__square" style="--x:989px;--y:196.5px"><span class="schematic__square-fill" style="opacity:0"></span></span><span class="schematic__square" style="--x:1012.5px;--y:196.5px"><span class="schematic__square-fill"></span></span>
+      <div class="schematic__chip is-solid is-load" style="--x:1073px;--y:187px;width:220px"><span class="mono trim schematic__typed">Deposits · Cards · NPS</span><span class="schematic__dots" data-dots></span><span class="schematic__caret"></span></div>
+    </div>
+  </div>
+
+  <div class="footer__glow" aria-hidden="true"><div class="footer__glow-canvas"><span class="footer__blob is-peach" style="--x:-257;--y:595"></span><span class="footer__blob is-orange" style="--x:-173;--y:268"></span><span class="footer__blob is-orange" style="--x:374;--y:426"></span><span class="footer__blob is-peach" style="--x:920;--y:488"></span><span class="footer__blob is-orange" style="--x:926;--y:174"></span><span class="footer__blob is-peach" style="--x:535;--y:426"></span></div></div>
+
+  <div class="footer__inner frame">
+    <div class="footer__logo">
+      <div class="logo" aria-hidden="true">
+        <div class="logo__tile">
+          <span class="logo__bloom"></span>
+          <div class="logo__face">
+            <span class="logo__glow"></span>
+            <span class="logo__ring logo__ring--square"></span><span class="logo__ring logo__ring--circle"></span>
+            <span class="logo__line logo__line--v" style="--p:55.405px"></span><span class="logo__line logo__line--v" style="--p:92px"></span><span class="logo__line logo__line--v" style="--p:128.595px"></span>
+            <span class="logo__line logo__line--h" style="--p:55.405px"></span><span class="logo__line logo__line--h" style="--p:92px"></span><span class="logo__line logo__line--h" style="--p:128.595px"></span>
+            <span class="logo__diag logo__diag--a"></span><span class="logo__diag logo__diag--b"></span>
+            <svg class="logo__glyph" viewBox="0 0 32 32"><g fill="#fbe9dd"><rect x="12.23" y="5.85" width="11.8" height="3.3" rx="1.1"/><rect x="7.98" y="10.1" width="3.3" height="3.3" rx="1.1"/><rect x="12.23" y="14.35" width="7.55" height="3.3" rx="1.1"/><rect x="20.73" y="18.6" width="3.3" height="3.3" rx="1.1"/><rect x="7.98" y="22.85" width="11.8" height="3.3" rx="1.1"/></g></svg>
+            <svg class="logo__shine" viewBox="0 0 32 32"><defs><radialGradient id="footer-logo-shine" cx="16" cy="13" r="11" gradientUnits="userSpaceOnUse"><stop offset=".3" stop-color="#fff" stop-opacity=".75"/><stop offset=".62" stop-color="#fff" stop-opacity=".32"/><stop offset="1" stop-color="#fff" stop-opacity=".06"/></radialGradient></defs><g fill="url(#footer-logo-shine)"><rect x="12.23" y="5.85" width="11.8" height="3.3" rx="1.1"/><rect x="7.98" y="10.1" width="3.3" height="3.3" rx="1.1"/><rect x="12.23" y="14.35" width="7.55" height="3.3" rx="1.1"/><rect x="20.73" y="18.6" width="3.3" height="3.3" rx="1.1"/><rect x="7.98" y="22.85" width="11.8" height="3.3" rx="1.1"/></g></svg>
+            <span class="logo__dots-host" data-logo-dots></span>
+            <svg class="logo__lit" viewBox="0 0 184 184" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="1.568"><rect x="13.33" y="13.33" width="157.34" height="157.34" rx="41.03"/><circle cx="92" cy="92" r="78.67"/><path d="M55.405 0v184M0 55.405h184M92 0v184M0 92h184M128.595 0v184M0 128.595h184M0 0l184 184M184 0L0 184"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__meta">
+        <p class="footer__copy mono trim">© <span data-year>2026</span> — Saket Raushan <span class="footer__keep">All Rights Reserved.</span></p>
+        <div class="footer__info">
+          <p class="footer__place mono"><span class="trim">India</span><time class="trim" data-ist-time datetime="12:00">12:00</time></p>
+          <span class="footer__sep" aria-hidden="true"></span>
+          <a class="footer__link mono trim" href="/template/">Portfolio template</a>
+        </div>
+      </div>
+      <p class="footer__name trim" data-reveal>Saket Raushan</p>
+    </div>
+  </div>
+  <div class="pblur pblur--bottom" style="--pb-size:clamp(110px, 15vw, 220px);--pb-tint:var(--ink);--pb-tint-o:0.55;--pb-fallback:var(--ink);--pb-z:5" aria-hidden="true"><span class="pblur__layer" style="--b:.63px;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 14.29%,#000 28.57%,transparent 42.86%);mask-image:linear-gradient(to bottom,transparent 0%,#000 14.29%,#000 28.57%,transparent 42.86%)"></span><span class="pblur__layer" style="--b:1.25px;-webkit-mask-image:linear-gradient(to bottom,transparent 14.29%,#000 28.57%,#000 42.86%,transparent 57.14%);mask-image:linear-gradient(to bottom,transparent 14.29%,#000 28.57%,#000 42.86%,transparent 57.14%)"></span><span class="pblur__layer" style="--b:2.5px;-webkit-mask-image:linear-gradient(to bottom,transparent 28.57%,#000 42.86%,#000 57.14%,transparent 71.43%);mask-image:linear-gradient(to bottom,transparent 28.57%,#000 42.86%,#000 57.14%,transparent 71.43%)"></span><span class="pblur__layer" style="--b:5px;-webkit-mask-image:linear-gradient(to bottom,transparent 42.86%,#000 57.14%,#000 71.43%,transparent 85.71%);mask-image:linear-gradient(to bottom,transparent 42.86%,#000 57.14%,#000 71.43%,transparent 85.71%)"></span><span class="pblur__layer" style="--b:10px;-webkit-mask-image:linear-gradient(to bottom,transparent 57.14%,#000 71.43%,#000 85.71%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 57.14%,#000 71.43%,#000 85.71%,transparent 100%)"></span><span class="pblur__layer" style="--b:20px;-webkit-mask-image:linear-gradient(to bottom,transparent 71.43%,#000 85.71%);mask-image:linear-gradient(to bottom,transparent 71.43%,#000 85.71%)"></span><span class="pblur__wash"></span></div>
 </footer>
 
-<nav class="nav" aria-label="Sections">
-  <div class="nav-bar">
-    <span class="nav-ind"></span>
-    <a class="l" data-sec="hey" href="#hey"><span class="mark"><svg><use href="#m"/></svg></span>Hey</a>
-    <a class="l" data-sec="mission" href="#mission"><span class="mark"><svg><use href="#m"/></svg></span>Mission</a>
-    <a class="l" data-sec="projects" href="#projects"><span class="mark"><svg><use href="#m"/></svg></span>Projects</a>
-    <a class="l opt" data-sec="how-i-work" href="#how-i-work"><span class="mark"><svg><use href="#m"/></svg></span>How I work</a>
-    <a class="l opt" data-sec="services" href="#services"><span class="mark"><svg><use href="#m"/></svg></span>Skills</a>
-    <a class="l" data-sec="about" href="#about"><span class="mark"><svg><use href="#m"/></svg></span>Me</a>
-    <a class="cta" href="#contact">Get in Touch</a>
+<!-- ===== nav ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="ni-fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a45"/><stop offset=".5" stop-color="#ff5c06"/><stop offset="1" stop-color="#ec4c00"/></linearGradient>
+    <linearGradient id="ni-rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity=".08"/></linearGradient>
+  </defs>
+  <symbol id="ni-tile" viewBox="0 0 28 28"><rect width="28" height="28" rx="8" fill="url(#ni-fill)"/><rect x=".5" y=".5" width="27" height="27" rx="7.5" fill="none" stroke="url(#ni-rim)"/></symbol>
+  <symbol id="ni-hero" viewBox="0 0 28 28"><use href="#ni-tile"/><svg x="1" y="1" width="26" height="26" viewBox="0 0 32 32"><g fill="#fff"><rect x="12.23" y="5.85" width="11.8" height="3.3" rx="1.1"/><rect x="7.98" y="10.1" width="3.3" height="3.3" rx="1.1"/><rect x="12.23" y="14.35" width="7.55" height="3.3" rx="1.1"/><rect x="20.73" y="18.6" width="3.3" height="3.3" rx="1.1"/><rect x="7.98" y="22.85" width="11.8" height="3.3" rx="1.1"/></g></svg></symbol>
+  <symbol id="ni-mission" viewBox="0 0 28 28"><use href="#ni-tile"/><g fill="none" stroke="#fff"><circle data-level="1" cx="14" cy="14" r="8.4" stroke-width="2.2"/><circle data-level="2" cx="14" cy="14" r="4.6" stroke-width="2.2"/></g><circle data-level="3" cx="14" cy="14" r="1.7" fill="#fff"/></symbol>
+  <symbol id="ni-projects" viewBox="0 0 28 28"><use href="#ni-tile"/><g fill="#fff"><rect x="7" y="7" width="6" height="6" rx="1.8"/><rect x="15" y="7" width="6" height="6" rx="1.8" opacity=".55"/><rect x="7" y="15" width="6" height="6" rx="1.8" opacity=".55"/><rect x="15" y="15" width="6" height="6" rx="1.8"/></g></symbol>
+  <symbol id="ni-how-i-work" viewBox="0 0 28 28"><use href="#ni-tile"/><g fill="#fff"><rect x="6.5" y="7.5" width="9" height="3.4" rx="1.2"/><rect x="10" y="12.3" width="9" height="3.4" rx="1.2" opacity=".75"/><rect x="13.5" y="17.1" width="8" height="3.4" rx="1.2"/></g></symbol>
+  <symbol id="ni-services" viewBox="0 0 28 28"><use href="#ni-tile"/><path fill="#fff" d="M14 5.5c.5 4.6 3.9 8 8.5 8.5-4.6.5-8 3.9-8.5 8.5-.5-4.6-3.9-8-8.5-8.5 4.6-.5 8-3.9 8.5-8.5Z"/></symbol>
+  <symbol id="ni-about" viewBox="0 0 28 28"><use href="#ni-tile"/><g fill="#fff"><rect x="9.2" y="9" width="3" height="4.2" rx="1.2"/><rect x="15.8" y="9" width="3" height="4.2" rx="1.2"/></g><path d="M9 16.4c1.2 1.9 2.9 2.9 5 2.9s3.8-1 5-2.9" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></symbol>
+</svg>
+<nav id="site-nav" class="nav" aria-label="Primary" data-nav data-open="false">
+  <div class="nav__bar">
+    <span class="nav__pill" aria-hidden="true" data-nav-pill></span>
+    <ul class="nav__list" role="list">
+      <li><a class="nav__link" href="#hero" data-nav-link="hero" aria-current="location"><span class="nav__icon" data-nav-icon="hero" aria-hidden="true"><svg class="nav__glyph"><use href="#ni-hero"/></svg></span><span class="nav__text" style="--label-w:25px">Hey</span></a></li>
+      <li><a class="nav__link" href="#mission" data-nav-link="mission"><span class="nav__icon" data-nav-icon="mission" aria-hidden="true"><svg class="nav__glyph" viewBox="0 0 28 28"><use href="#ni-tile"/><g fill="none" stroke="#fff"><circle data-level="1" cx="14" cy="14" r="8.4" stroke-width="2.2"/><circle data-level="2" cx="14" cy="14" r="4.6" stroke-width="2.2"/></g><circle data-level="3" cx="14" cy="14" r="1.7" fill="#fff"/></svg></span><span class="nav__text" style="--label-w:46px">Mission</span></a></li>
+      <li><a class="nav__link" href="#projects" data-nav-link="projects"><span class="nav__icon" data-nav-icon="projects" aria-hidden="true"><svg class="nav__glyph"><use href="#ni-projects"/></svg></span><span class="nav__text" style="--label-w:49px">Projects</span></a></li>
+      <li><a class="nav__link" href="#how-i-work" data-nav-link="how-i-work"><span class="nav__icon" data-nav-icon="how-i-work" aria-hidden="true"><svg class="nav__glyph"><use href="#ni-how-i-work"/></svg></span><span class="nav__text" style="--label-w:66px">How I work</span></a></li>
+      <li><a class="nav__link" href="#services" data-nav-link="services"><span class="nav__icon" data-nav-icon="services" aria-hidden="true"><svg class="nav__glyph"><use href="#ni-services"/></svg></span><span class="nav__text" style="--label-w:31px">Skills</span></a></li>
+      <li><a class="nav__link" href="#about" data-nav-link="about"><span class="nav__icon" data-nav-icon="about" aria-hidden="true"><svg class="nav__glyph"><use href="#ni-about"/></svg></span><span class="nav__text" style="--label-w:20px">Me</span></a></li>
+    </ul>
+    <div class="nav__current" aria-hidden="true" data-nav-current-pill>
+      <span class="nav__current-icon">
+        <span class="nav__icon is-current" data-nav-icon="hero"><svg class="nav__glyph"><use href="#ni-hero"/></svg></span>
+        <span class="nav__icon" data-nav-icon="mission"><svg class="nav__glyph" viewBox="0 0 28 28"><use href="#ni-tile"/><g fill="none" stroke="#fff"><circle data-level="1" cx="14" cy="14" r="8.4" stroke-width="2.2"/><circle data-level="2" cx="14" cy="14" r="4.6" stroke-width="2.2"/></g><circle data-level="3" cx="14" cy="14" r="1.7" fill="#fff"/></svg></span>
+        <span class="nav__icon" data-nav-icon="projects"><svg class="nav__glyph"><use href="#ni-projects"/></svg></span>
+        <span class="nav__icon" data-nav-icon="how-i-work"><svg class="nav__glyph"><use href="#ni-how-i-work"/></svg></span>
+        <span class="nav__icon" data-nav-icon="services"><svg class="nav__glyph"><use href="#ni-services"/></svg></span>
+        <span class="nav__icon" data-nav-icon="about"><svg class="nav__glyph"><use href="#ni-about"/></svg></span>
+      </span>
+      <span class="nav__text nav__label" data-nav-current-label>Hey</span>
+    </div>
+    <div class="nav__actions">
+      <a class="nav__cta" href="#contact" data-nav-link="contact"><span class="nav__text trim" style="--label-w:80px">Get in Touch</span></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="site-nav-menu" aria-label="Menu" data-nav-toggle><span class="nav__burger" aria-hidden="true"><span></span><span></span></span></button>
+    </div>
   </div>
-  <div class="nav-meta mono"><span data-secnum>01</span><span class="ticks"></span><span data-pct>0%</span></div>
+  <div class="nav__progress">
+    <span class="nav__meta mono trim" aria-hidden="true" data-nav-index>01</span>
+    <span class="nav__ticks" role="slider" tabindex="0" aria-label="Page position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0% — Hey" data-nav-progress data-count="115"><span class="nav__handle" aria-hidden="true"></span><span class="nav__preview" aria-hidden="true" data-nav-preview></span></span>
+    <span class="nav__meta nav__meta--end mono trim" aria-hidden="true" data-nav-percent>00%</span>
+    <button class="nav__sound" type="button" data-sound-toggle data-state="on" aria-pressed="true" aria-label="Interaction sounds"><span class="sr-only" data-sound-label>Sound on</span><svg class="nav__sound-glyph" width="11" height="9" viewBox="0 0 11 9" fill="currentColor" aria-hidden="true"><path d="M.5 3.2h1.9L5.2.4v8.2L2.4 5.8H.5z"/><g class="nav__sound-waves" fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6.8 3a2.2 2.2 0 0 1 0 3"/><path d="M8.2 1.2a4.6 4.6 0 0 1 0 6.6"/></g><path class="nav__sound-mute" d="M7.1 3.1l2.8 2.8m0-2.8L7.1 5.9" fill="none" stroke="currentColor" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="nav__menu" id="site-nav-menu" data-nav-menu inert>
+    <ul class="nav__menu-list" role="list">
+      <li><a class="nav__menu-link" href="#hero" data-nav-link="hero" aria-current="location"><span class="nav__text">Hey</span><span class="nav__menu-dot" aria-hidden="true"></span></a></li>
+      <li><a class="nav__menu-link" href="#mission" data-nav-link="mission"><span class="nav__text">Mission</span><span class="nav__menu-dot" aria-hidden="true"></span></a></li>
+      <li><a class="nav__menu-link" href="#projects" data-nav-link="projects"><span class="nav__text">Projects</span><span class="nav__menu-dot" aria-hidden="true"></span></a></li>
+      <li><a class="nav__menu-link" href="#how-i-work" data-nav-link="how-i-work"><span class="nav__text">How I work</span><span class="nav__menu-dot" aria-hidden="true"></span></a></li>
+      <li><a class="nav__menu-link" href="#services" data-nav-link="services"><span class="nav__text">Skills</span><span class="nav__menu-dot" aria-hidden="true"></span></a></li>
+      <li><a class="nav__menu-link" href="#about" data-nav-link="about"><span class="nav__text">Me</span><span class="nav__menu-dot" aria-hidden="true"></span></a></li>
+    </ul>
+  </div>
 </nav>
+<div class="pblur pblur--bottom pblur--fixed nav-blur" style="--pb-size:clamp(104px, 15vh, 150px);--pb-tint-o:0;--pb-fallback:transparent;--pb-z:999" aria-hidden="true"><span class="pblur__layer" style="--b:2px;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 20%,#000 40%,transparent 60%);mask-image:linear-gradient(to bottom,transparent 0%,#000 20%,#000 40%,transparent 60%)"></span><span class="pblur__layer" style="--b:4px;-webkit-mask-image:linear-gradient(to bottom,transparent 20%,#000 40%,#000 60%,transparent 80%);mask-image:linear-gradient(to bottom,transparent 20%,#000 40%,#000 60%,transparent 80%)"></span><span class="pblur__layer" style="--b:8px;-webkit-mask-image:linear-gradient(to bottom,transparent 40%,#000 60%,#000 80%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 40%,#000 60%,#000 80%,transparent 100%)"></span><span class="pblur__layer" style="--b:16px;-webkit-mask-image:linear-gradient(to bottom,transparent 60%,#000 80%);mask-image:linear-gradient(to bottom,transparent 60%,#000 80%)"></span><span class="pblur__wash"></span></div>
 
-<script src="/js/home.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="/js/main.js"></script>
+<script src="/js/s/hero.js" defer></script>
+<script src="/js/s/mission.js" defer></script>
+<script src="/js/s/projects.js" defer></script>
+<script src="/js/s/services.js" defer></script>
+<script src="/js/s/about.js" defer></script>
+<script src="/js/s/trusted.js" defer></script>
+<script src="/js/s/contact.js" defer></script>
+<script src="/js/s/footer.js" defer></script>
+<script src="/js/s/nav.js" defer></script>
 </body>
 </html>

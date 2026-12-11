@@ -1,0 +1,33 @@
+/* Trusted / built at — wordmark marquee */
+.trusted { background: var(--paper); padding-block: 56px 72px; position: relative; }
+.trusted .trusted__inner { max-width: var(--page-max); flex-direction: column; gap: 24px; margin-inline: auto; display: flex; }
+.trusted .trusted__rule { border-top: 1px dashed var(--rail-color); height: 0; position: absolute; left: 0; right: 0; }
+.trusted .trusted__rule--top { top: 0; }
+.trusted .trusted__title { padding-inline: var(--gutter); color: var(--n600); flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; font-weight: 400; display: flex; }
+.trusted .trusted__pair { align-items: center; gap: 3px; display: inline-flex; }
+.trusted .trusted__marquee { --gap: 6px; gap: var(--gap); margin-inline: calc(var(--rail-x) + 1px); display: flex; position: relative; overflow: clip; -webkit-mask-image: linear-gradient(90deg, #0000, #000 10% 90%, #0000); mask-image: linear-gradient(90deg, #0000, #000 10% 90%, #0000); }
+.trusted .trusted__track { gap: var(--gap); flex: none; animation: trusted-scroll 60s linear infinite; display: flex; }
+.trusted .trusted__marquee:hover .trusted__track, .trusted .trusted__marquee.is-off .trusted__track { animation-play-state: paused; }
+@keyframes trusted-scroll { to { translate: calc(-100% - var(--gap)) 0; } }
+.trusted .trusted__logo { border-radius: var(--r-surface-sm); background: var(--n0); place-items: center; width: 168px; height: 84px; display: grid; }
+
+/* wordmarks: set in type, sized to sit in the same 120x56 box a logo would */
+.trusted .trusted__word { display: grid; place-items: center; width: 120px; height: 56px; text-align: center; color: #2a2a2a; opacity: .45; transition: opacity .35s var(--ease-out); white-space: nowrap; line-height: 1; }
+@media (hover: hover) { .trusted .trusted__logo:hover .trusted__word { opacity: 1; } }
+.trusted .trusted__word--samsung { font-family: var(--font-sans); font-weight: 600; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; }
+.trusted .trusted__word--nagarro { font-family: var(--font-sans); font-weight: 600; font-size: 19px; letter-spacing: -.04em; }
+.trusted .trusted__word--raushco { font-family: Georgia, "Times New Roman", serif; font-size: 22px; letter-spacing: -.01em; }
+.trusted .trusted__word--y1 { font-family: Georgia, "Times New Roman", serif; font-size: 28px; letter-spacing: -.05em; }
+.trusted .trusted__word--subscribe { font-family: var(--font-sans); font-weight: 500; font-size: 12.5px; letter-spacing: -.01em; line-height: 1.1; white-space: normal; }
+.trusted .trusted__word--landmark { font-family: var(--font-mono); font-weight: 400; font-size: 12px; letter-spacing: .02em; text-transform: uppercase; }
+
+@media (width <= 640px) {
+  .trusted { padding-block: 40px 48px; }
+  .trusted .trusted__logo { width: 132px; height: 68px; }
+  .trusted .trusted__word { width: 100px; height: 47px; scale: .86; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .trusted .trusted__marquee { flex-wrap: wrap; justify-content: center; -webkit-mask-image: none; mask-image: none; }
+  .trusted .trusted__track { flex-wrap: wrap; justify-content: center; animation: none; }
+  .trusted .trusted__track[aria-hidden="true"] { display: none; }
+}
