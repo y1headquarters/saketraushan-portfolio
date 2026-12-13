@@ -269,7 +269,7 @@
         "heading": "At a glance",
         "title": "At a glance",
         "body": [
-          "Y1 Money set out to be the simplest way in India to book a safe bank deposit. The products existed; trust and clarity didn’t. We ran workshops with the team, interviewed early users, designed the app around a single job, booking a deposit, and grew it into Raushco: everyday banking, cards, deposits, gold, silver and retirement in one calm app."
+          "Y1 Money set out to be the simplest way in India to book a safe bank deposit. It worked, and it showed us a bigger story: people’s money is connected, but their financial life isn’t. So we grew Y1 Money into Raushco, one home for everyday banking, cards, deposits, gold, silver and retirement, for individuals and businesses. I led design and development hands-on, with a small team of interns and AI agents doing well-briefed work in parallel."
         ],
         "cards": [
           {
@@ -282,7 +282,7 @@
           },
           {
             "label": "My role",
-            "text": "Founder & CEO: vision, product, brand, partnerships and hands-on native builds."
+            "text": "Founder & CEO, leading design and development hands-on with interns and AI agents."
           },
           {
             "label": "Result",
@@ -314,7 +314,8 @@
         "title": "Safe assets can build real wealth",
         "body": [
           "I started Y1 with one belief: a generation shouldn’t have to gamble hard-earned money on high-risk bets to grow it. Smaller banks now pay more on fixed deposits, deposits are insured up to ₹5 lakh by DICGC, and gold, silver and NPS grow steadily over the long term.",
-          "The products existed. What people needed was a simple, trusted way to use them — and that became the job of Y1, and later Raushco."
+          "Yet banking, credit, savings and long-term investments sit in separate product journeys. People juggle several apps and disconnected experiences to manage their money and build security. Founders juggle even more: separate tools to bank, pay bills, handle expenses and understand cash flow.",
+          "The opportunity: bring the essential financial products into one connected, simple experience, starting with banking, deposits, NPS and secured credit, and expanding with what customers ask for next."
         ],
         "cards": [
           {
@@ -334,27 +335,153 @@
             "text": "Raushco: deposits, FD-backed cards, gold, silver and NPS in one place, through partner banks."
           }
         ],
-        "images": []
+        "images": [],
+        "quote": {
+          "text": "Your money is connected. Your financial life isn’t.",
+          "author": "Raushco",
+          "role": "the problem we set out to solve"
+        }
       },
       {
         "id": "role",
         "heading": "My role",
-        "title": "Founder, end to end",
+        "title": "Founder, hands-on",
         "body": [
-          "As founder and CEO I owned the vision, product, design and brand, built the native apps hands-on with AI, and brought on banking and fintech partners.",
-          "A small team: me, a product manager, a developer and a product design consultant, Surbhi Singh, who led the research and the Y1 Money design with us. We started by agreeing who decides what in a RACI workshop, so every later decision had a clear owner."
+          "I led design and development myself: research, UX and UI, the design system, and the native iOS and Android apps. A small team of design and engineering interns worked alongside me, and AI coding agents took on well-briefed tasks in parallel, each one reviewed before it shipped. Banking and fintech partners owned their regulated pieces.",
+          "Who did what:"
         ],
-        "list": [
-          "Product strategy, roadmap and fundraising story",
-          "UX/UI and interaction design, design system",
-          "Brand identity, naming and collateral",
-          "Partnerships with banks and fintech platforms",
-          "Hands-on iOS and Android builds"
-        ],
-        "images": [
+        "images": [],
+        "viz": [
           {
-            "src": "/assets/work/y1-research/raci-workshop.jpg",
-            "caption": "RACI workshop: who is responsible, accountable, consulted and informed. Facilitated by Surbhi Singh."
+            "type": "raci",
+            "caption": "Who was responsible, accountable, consulted and informed for each area of work.",
+            "cols": [
+              {
+                "name": "Me",
+                "sub": "Founder & CEO"
+              },
+              {
+                "name": "Interns",
+                "sub": "design + engineering"
+              },
+              {
+                "name": "AI agents",
+                "sub": "coding + research"
+              },
+              {
+                "name": "Partners",
+                "sub": "banks + fintechs"
+              }
+            ],
+            "rows": [
+              {
+                "area": "Vision, roadmap and priorities",
+                "cells": [
+                  "AR",
+                  "I",
+                  "C",
+                  "C"
+                ]
+              },
+              {
+                "area": "User research and synthesis",
+                "cells": [
+                  "AR",
+                  "R",
+                  "C",
+                  ""
+                ]
+              },
+              {
+                "area": "UX, UI and the design system",
+                "cells": [
+                  "AR",
+                  "R",
+                  "C",
+                  ""
+                ]
+              },
+              {
+                "area": "iOS and Android apps",
+                "cells": [
+                  "A",
+                  "R",
+                  "R",
+                  "I"
+                ]
+              },
+              {
+                "area": "Backend and partner integrations",
+                "cells": [
+                  "AR",
+                  "C",
+                  "R",
+                  "C"
+                ]
+              },
+              {
+                "area": "QA and releases",
+                "cells": [
+                  "A",
+                  "R",
+                  "R",
+                  "I"
+                ]
+              },
+              {
+                "area": "Compliance and banking operations",
+                "cells": [
+                  "A",
+                  "I",
+                  "",
+                  "R"
+                ]
+              }
+            ],
+            "rituals": [
+              {
+                "name": "Daily stand-up",
+                "who": "Me and the interns: yesterday, today, blockers."
+              },
+              {
+                "name": "Agent review",
+                "who": "Every agent’s change read and tested by me before it merges."
+              },
+              {
+                "name": "Design critique",
+                "who": "Weekly, screens side by side on iOS and Android."
+              },
+              {
+                "name": "Design QA before release",
+                "who": "Pixel-level check against the design, on real devices."
+              }
+            ]
+          },
+          {
+            "type": "flow",
+            "caption": "How AI agents took on a task.",
+            "steps": [
+              {
+                "name": "Brief",
+                "text": "I write the goal, the screens or files, and what is already ruled out."
+              },
+              {
+                "name": "Parallel runs",
+                "text": "Each agent works in its own copy of the code, so tasks never collide."
+              },
+              {
+                "name": "Build and test",
+                "text": "The agent builds, runs the app and checks its own work."
+              },
+              {
+                "name": "Review",
+                "text": "I read every change, try it on a device, and send back fixes."
+              },
+              {
+                "name": "Ship",
+                "text": "Merged, released, and the lesson saved for the next brief."
+              }
+            ]
           }
         ]
       },
@@ -436,7 +563,7 @@
         "heading": "Workshops",
         "title": "Premortem and sailboat",
         "body": [
-          "Premortem. The prompt: it’s December 2026 and Y1 has failed spectacularly, why? Each of us wrote every reason on its own note, then we grouped them. My own notes were all about market need and the business model; the team’s were about trust, onboarding, focus and measurement. Seeing them side by side was the point."
+          "Premortem. The prompt: imagine it’s December 2026 and things have gone badly wrong. Why? Each of us wrote every reason on its own note, then we grouped them. It is a cheap way to see risks while there is still time to act on them. My own notes were about market need and the business model; the team’s were about trust, onboarding, focus and measurement. Seeing them side by side was the point."
         ],
         "images": [
           {
@@ -832,7 +959,7 @@
         "title": "Where we stand",
         "body": [
           "As Y1 Money, our direct competitors were deposit apps: Stable Money, and Bharat FD, which has since shut down. As Raushco, the comparison moved to neo banks: Jupiter, and Fi Money, which has closed.",
-          "Deposit apps win on rates but stop at the deposit. Neo banks win on everyday spending, but saving is a side feature. Raushco sits where neither did: full banking, led by saving and long-term wealth."
+          "Most players solve one or two pieces: deposits, a savings account, gold, bill pay or accounting. Several single-product models have shut down. None combine banking, deposits, NPS, wealth and payments for both individuals and businesses, and that is the gap Raushco is built for."
         ],
         "viz": [
           {
@@ -897,6 +1024,30 @@
                 "closed": true
               }
             ]
+          }
+        ],
+        "stats": [
+          {
+            "value": "₹260T",
+            "caption": "in bank deposits, ~25% of household financial assets"
+          },
+          {
+            "value": "₹120T",
+            "caption": "in savings accounts, ~12% of bank deposits"
+          },
+          {
+            "value": "₹65T",
+            "caption": "in gold and silver, ~6% of household financial assets"
+          },
+          {
+            "value": "₹15T",
+            "caption": "in NPS, ~1.5% of household financial assets"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/work/raushco-deck/deck-5.jpg",
+            "caption": "Where our competitors are, from the Raushco deck. Market sizes: RBI, AMFI, PFRDA and industry reports, 2024–25 estimates, rounded."
           }
         ]
       },
@@ -1005,6 +1156,14 @@
           {
             "src": "/assets/work/raushco/2-transactions.webp",
             "caption": "Transactions"
+          },
+          {
+            "src": "/assets/work/raushco-deck/deck-4.jpg",
+            "caption": "Core products: banking at the centre, with NPS, secured cards, bill pay, invoicing, accounting automations and startup-friendly capital around it."
+          },
+          {
+            "src": "/assets/work/raushco-deck/deck-6.jpg",
+            "caption": "Secured cards: FD-backed debit and credit cards with partner banks."
           }
         ],
         "viz": [
@@ -1020,14 +1179,15 @@
                 "items": [
                   "Savings account",
                   "Debit card",
-                  "Cheque book"
+                  "Cheque book",
+                  "Bill pay"
                 ]
               },
               {
                 "name": "Credit",
                 "job": "Build credit safely",
                 "items": [
-                  "FD-backed RuPay credit card"
+                  "FD-backed RuPay credit cards"
                 ]
               },
               {
@@ -1058,14 +1218,8 @@
                 "name": "For employers",
                 "job": "Bank your team",
                 "items": [
-                  {
-                    "name": "Salary accounts",
-                    "soon": true
-                  },
-                  {
-                    "name": "Corporate NPS",
-                    "soon": true
-                  }
+                  "Salary accounts",
+                  "Corporate NPS"
                 ]
               }
             ]
@@ -1114,9 +1268,9 @@
       {
         "id": "rollout",
         "heading": "Rollout",
-        "title": "Same commitment, new name",
+        "title": "From Y1 to Raushco",
         "body": [
-          "Every customer received a letter: no action required, investments continue with the same partners, and the same team behind the product. The app shipped as an update to the existing listing, so nobody had to download anything new."
+          "Y1 Money did its job. The rename wasn’t a rescue; the story had outgrown the name. A deposit app can be called anything; a home for someone’s salary, card, savings and pension needs a name that sounds like an institution."
         ],
         "images": [
           {
@@ -1127,6 +1281,13 @@
             "src": "/assets/work/raushco-brand/poster.webp",
             "caption": "Launch poster"
           }
+        ],
+        "list": [
+          "Y1 was hard to own: two characters, hard to search for, and easy to confuse with other products.",
+          "It said ‘app’, not ‘bank’. It fit one deposit product, not banking for individuals and businesses.",
+          "Raushco had the opposite problem: a new, unfamiliar word, asking people to trust it with their money.",
+          "So the switch had to change nothing else: same partners, same investments, same team, and an update to the same app rather than a new download.",
+          "Every customer got a letter first, explaining what changed, what didn’t, and that no action was needed."
         ]
       },
       {

@@ -187,6 +187,26 @@ def milestones(b):
     return _fig("milestones", svg, b.get("caption"))
 
 
+def raci(b):
+    """RACI matrix: rows = areas of work, columns = people/roles, cells = R/A/C/I (several letters allowed)."""
+    names = {"R": "Responsible", "A": "Accountable", "C": "Consulted", "I": "Informed"}
+    head = "<tr><th></th>" + "".join(f'<th scope="col">{e(c["name"])}<small>{e(c.get("sub", ""))}</small></th>' for c in b["cols"]) + "</tr>"
+    def cell(v):
+        return "".join(f'<span class="rc rc-{x}" title="{names[x]}">{x}</span>' for x in (v or "")) or '<span class="rc-none">—</span>'
+    body = "".join(f'<tr><th scope="row">{e(r["area"])}</th>' + "".join(f"<td>{cell(v)}</td>" for v in r["cells"]) + "</tr>" for r in b["rows"])
+    legend = "".join(f'<span><span class="rc rc-{k}">{k}</span>{v}</span>' for k, v in names.items())
+    rituals = ""
+    if b.get("rituals"):
+        rituals = '<ul class="rc-rituals">' + "".join(f'<li><b>{e(x["name"])}</b>{e(x["who"])}</li>' for x in b["rituals"]) + "</ul>"
+    return _fig("raci", f'<div class="rc-legend">{legend}</div><div class="viz-scroll"><table>{head}{body}</table></div>{rituals}', b.get("caption"))
+
+
+def flow(b):
+    """A left-to-right process of numbered steps (e.g. how AI agents took a task from brief to release)."""
+    steps = "".join(f'<li><span>{i + 1}</span><b>{e(st["name"])}</b><p>{e(st["text"])}</p></li>' for i, st in enumerate(b["steps"]))
+    return _fig("flow", f"<ol>{steps}</ol>", b.get("caption"))
+
+
 def render(blocks):
     return "".join(globals()[b["type"]](b) for b in (blocks or []))
 
