@@ -8,22 +8,22 @@
   /* sidebar collapse (desktop) / drawer (mobile) */
   const toggle = $('.side-toggle');
   let collapsed = false;
-  let saved = null; try { saved = localStorage.getItem('case-side'); } catch (e) {}
-  collapsed = saved !== 'open'; // rail by default at every desktop width, like the reference
+  collapsed = true; // rail by default at every desktop width; hovering it expands (see peek below)
   const ICON_SIDE = toggle.innerHTML;
   const ICON_MENU = '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h14M3 10h14M3 14h14"/></svg>';
   const apply = () => {
     const want = mobile() ? ICON_MENU : ICON_SIDE; if (toggle.innerHTML !== want) toggle.innerHTML = want;
     document.body.classList.toggle('side-collapsed', collapsed && !mobile());
-    toggle.setAttribute('aria-label', mobile() ? (document.body.classList.contains('side-open') ? 'Close menu' : 'Open menu') : (collapsed ? 'Expand sidebar' : 'Collapse sidebar'));
-    toggle.setAttribute('aria-expanded', String(mobile() ? document.body.classList.contains('side-open') : !collapsed));
+    // desktop: a plain link back to saketraushan.com; mobile: the drawer's menu button
+    toggle.setAttribute('aria-label', mobile() ? (document.body.classList.contains('side-open') ? 'Close menu' : 'Open menu') : 'Back to saketraushan.com');
+    if (mobile()) toggle.setAttribute('aria-expanded', String(document.body.classList.contains('side-open'))); else toggle.removeAttribute('aria-expanded');
   };
-  toggle.addEventListener('click', () => {
-    if (mobile()) document.body.classList.toggle('side-open');
-    else { collapsed = !collapsed; try { localStorage.setItem('case-side', collapsed ? 'collapsed' : 'open'); } catch (e) {} }
+  toggle.addEventListener('click', (ev) => {
+    if (!mobile()) return; // follow the link home
+    ev.preventDefault();
+    document.body.classList.toggle('side-open');
     apply();
   });
-  const rs = $('.rail-search'); if (rs) rs.addEventListener('click', () => { collapsed = false; try { localStorage.setItem('case-side', 'open'); } catch (e) {} apply(); });
   $$('.side-full a').forEach((a) => a.addEventListener('click', () => { if (mobile()) { document.body.classList.remove('side-open'); apply(); } }));
   addEventListener('resize', apply);
   apply();
@@ -58,6 +58,64 @@
   addEventListener('scroll', () => { spy(); cta(); }, { passive: true });
   cta();
   spy();
+
+  /* search across every case study (index: /work/search.json, built by tools/build_case_studies.py) */
+  const sx = $('.search'), sIn = $('.search input'), sRes = $('.search-results');
+  let idx = null, hits = [], sel = 0;
+  const load = () => idx || (idx = fetch('/work/search.json').then((r) => r.json()).catch(() => []));
+  const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const reEsc = (t) => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const mark = (t, terms) => terms.length ? esc(t).replace(new RegExp('(' + terms.map((w) => reEsc(esc(w))).join('|') + ')', 'gi'), '<mark>$1</mark>') : esc(t);
+  const snippet = (t, terms) => {
+    if (!terms.length) return t.slice(0, 160);
+    const i = t.toLowerCase().indexOf(terms[0]);
+    if (i < 0) return t.slice(0, 160);
+    const a = Math.max(0, t.lastIndexOf(' ', Math.max(0, i - 50)));
+    return (a > 0 ? '… ' : '') + t.slice(a, a + 180).trim();
+  };
+  const paint = () => $$('a', sRes).forEach((a, i) => { a.classList.toggle('is-sel', i === sel); a.setAttribute('aria-selected', String(i === sel)); });
+  const render = async () => {
+    const data = await load();
+    const q = sIn.value.trim().toLowerCase();
+    const terms = q.split(/\s+/).filter(Boolean);
+    hits = data.map((d) => {
+      const T = d.title.toLowerCase(), X = (d.project + ' ' + d.text).toLowerCase();
+      if (!terms.every((w) => T.includes(w) || X.includes(w))) return null;
+      return { d, score: terms.reduce((n, w) => n + (T.includes(w) ? 3 : 0) + (X.split(w).length - 1), 0) };
+    }).filter(Boolean);
+    if (terms.length) hits.sort((a, b) => b.score - a.score);
+    hits = hits.slice(0, terms.length ? 30 : 60).map((h) => h.d);
+    sel = 0;
+    sRes.innerHTML = hits.length
+      ? hits.map((d, i) => `<a href="${esc(d.href)}" role="option" id="sr-${i}"><small>${esc(d.project)}</small><b>${mark(d.title, terms)}</b><span>${mark(snippet(d.text, terms), terms)}</span></a>`).join('')
+      : `<p class="search-empty">No results for “${esc(sIn.value.trim())}”</p>`;
+    paint();
+  };
+  const openS = () => {
+    if (!sx.hidden) return;
+    sx.hidden = false; document.body.classList.add('search-on');
+    sIn.value = ''; sIn.focus(); render();
+  };
+  const closeS = () => { sx.hidden = true; document.body.classList.remove('search-on'); };
+  $$('.rail-search').forEach((b) => b.addEventListener('click', openS));
+  sIn.addEventListener('input', render);
+  sx.addEventListener('click', (ev) => { if (ev.target === sx) closeS(); });
+  sRes.addEventListener('click', (ev) => { if (ev.target.closest('a')) closeS(); });
+  sRes.addEventListener('mousemove', (ev) => { const a = ev.target.closest('a'); if (!a) return; const i = $$('a', sRes).indexOf(a); if (i !== sel) { sel = i; paint(); } });
+  addEventListener('keydown', (ev) => {
+    const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '') || document.activeElement?.isContentEditable;
+    if ((ev.key === 'k' && (ev.metaKey || ev.ctrlKey)) || (ev.key === '/' && !typing && sx.hidden)) { ev.preventDefault(); openS(); return; }
+    if (sx.hidden) return;
+    if (ev.key === 'Escape') { ev.preventDefault(); closeS(); }
+    else if (ev.key === 'ArrowDown' || ev.key === 'ArrowUp') {
+      ev.preventDefault();
+      if (!hits.length) return;
+      sel = (sel + (ev.key === 'ArrowDown' ? 1 : -1) + hits.length) % hits.length; paint();
+      $$('a', sRes)[sel].scrollIntoView({ block: 'nearest' });
+    } else if (ev.key === 'Enter') {
+      const a = $$('a', sRes)[sel]; if (a) { ev.preventDefault(); closeS(); location.href = a.href; }
+    }
+  });
 
   /* copy link */
   const toast = $('.toast');

@@ -101,10 +101,10 @@ def sidebar(cur, by):
     <a class="brand-mark" href="/" aria-label="Home">{MARK}</a>
     <div class="rail-mid"><div class="rail-lines" aria-hidden="true">{''.join('<i></i>' for _ in cur['sections'][:5])}</div>
     <a class="rail-all" href="/work/" aria-label="All projects">{grid}</a></div>
-    <button class="rail-search" type="button" aria-label="Show chapters"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg></button>
-    <span class="rail-div" aria-hidden="true"></span>
   </div>
-  <button class="side-toggle" type="button" aria-label="Collapse sidebar" aria-expanded="true"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3v12M15 9H6m3-4L5 9l4 4"/></svg></button>
+  <button class="rail-search" type="button" aria-label="Search case studies" aria-keyshortcuts="/ Meta+K"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg></button>
+  <span class="rail-div" aria-hidden="true"></span>
+  <a class="side-toggle" href="/" aria-label="Back to saketraushan.com"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3v12M15 9H6m3-4L5 9l4 4"/></svg></a>
 </aside>"""
 
 
@@ -159,6 +159,12 @@ def page(p, by, nxt):
   <footer class="foot"><span>© <span data-year>2026</span> Saket Raushan</span><a href="/">Home</a><a href="/work/">All projects</a><a href="/template/">Portfolio template</a></footer>
 </main>
 <div class="lightbox" aria-hidden="true"><img alt=""></div>
+<div class="search" hidden role="dialog" aria-modal="true" aria-label="Search case studies">
+  <div class="search-box">
+    <label class="search-head"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg><input type="search" placeholder="Search case studies" autocomplete="off" spellcheck="false" aria-controls="search-results"><kbd>Esc</kbd></label>
+    <div class="search-results" id="search-results" role="listbox"></div>
+  </div>
+</div>
 <div class="toast" role="status" aria-live="polite">Link copied</div>
 <script src="/js/case.js"></script>
 <script src="/js/slipbook.js"></script>
@@ -178,6 +184,18 @@ def main():
         out = os.path.join(ROOT, "work", slug + ".html")
         open(out, "w").write(page(by[slug], by, nxt))
         print("wrote", out)
+    # search index for the sidebar search: one entry per section of every published case study
+    index = []
+    for slug in [s for s in ORDER if s in by]:
+        p = by[slug]
+        label = SHORT.get(slug, p["name"])
+        index.append({"href": f"/work/{slug}.html", "project": label, "title": p["name"], "text": p.get("summary", "")})
+        for s in p["sections"]:
+            text = " ".join(s.get("body", []) + (s.get("list") or []) + [f'{c.get("label", "")}: {c.get("text", "")}' for c in (s.get("cards") or [])])
+            index.append({"href": f"/work/{slug}.html#{s['id']}", "project": label, "title": s.get("title") or s["heading"], "text": text})
+    out = os.path.join(ROOT, "work", "search.json")
+    open(out, "w").write(json.dumps(index, ensure_ascii=False))
+    print("wrote", out)
 
 
 if __name__ == "__main__":
