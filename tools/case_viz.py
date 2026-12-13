@@ -262,6 +262,31 @@ def chips(b):
     return _fig("chips", groups, b.get("caption"))
 
 
+def board(b):
+    """A workshop board of sticky notes grouped by theme; the author is shown by role only."""
+    prompt = b.get("prompt")
+    head = ""
+    if prompt:
+        head = (f'<div class="bd-prompt"><small>{e(prompt.get("kicker", ""))}</small><b>{e(prompt["title"])}</b>'
+                + (f'<p>{e(prompt["text"])}</p>' if prompt.get("text") else "")
+                + ("<ol>" + "".join(f"<li>{e(x)}</li>" for x in prompt.get("steps", [])) + "</ol>" if prompt.get("steps") else "") + "</div>")
+    roles = b.get("roles", {})
+    groups = "".join(
+        f'<div class="bd-group"><b>{e(g["theme"])} <em>{len(g["notes"])}</em></b><ul>'
+        + "".join(f'<li style="--n:{e(roles.get(n["by"], "#eee"))}"><small>{e(n["by"])}</small>{e(n["text"])}</li>' for n in g["notes"])
+        + "</ul></div>" for g in b["groups"])
+    legend = "".join(f'<span><i style="background:{e(c)}"></i>{e(r)}</span>' for r, c in roles.items())
+    return _fig("board", head + f'<div class="bd-legend">{legend}</div><div class="bd-groups">{groups}</div>', b.get("caption"))
+
+
+def snapshots(b):
+    """Interview snapshots: one card per participant."""
+    cards = "".join(
+        f'<li><span class="sn-av">{e(p["name"][0])}</span><b>{e(p["name"])}, {e(p["age"])}</b><small>{e(p["who"])}</small>'
+        f'<dl><dt>Wanted</dt><dd>{e(p["wanted"])}</dd><dt>Needed</dt><dd>{e(p["needed"])}</dd></dl></li>' for p in b["people"])
+    return _fig("snapshots", f"<ul>{cards}</ul>", b.get("caption"))
+
+
 def render(blocks):
     return "".join(globals()[b["type"]](b) for b in (blocks or []))
 

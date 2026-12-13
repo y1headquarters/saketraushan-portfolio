@@ -292,7 +292,7 @@
         ],
         "stats": [
           {
-            "value": "8",
+            "value": "20+",
             "caption": "user interviews behind the redesign"
           },
           {
@@ -477,7 +477,7 @@
                 "mode": "Understand",
                 "methods": [
                   "RACI, premortem and sailboat workshops",
-                  "8 user interviews",
+                  "20+ user interviews",
                   "Social listening",
                   "Competitor review"
                 ]
@@ -500,7 +500,7 @@
                   "Deposit-first flows",
                   "Onboarding claims",
                   "Rate and bank comparison",
-                  "4 usability tests"
+                  "20+ usability tests"
                 ]
               },
               {
@@ -532,7 +532,7 @@
         "list": [
           "Premortem workshop: imagine Y1 has already failed, and list every reason why, while the risks are still cheap to fix.",
           "Sailboat workshop: agree where we are heading, what pushes us forward and what holds us back.",
-          "User interviews: 8 early users, plus usability tests on the core booking journey.",
+          "User interviews: 20+ early users, plus 20+ usability tests on the core booking journey.",
           "Social listening: the questions people asked in comments and messages, in their own words.",
           "Competitor review: deposit apps and neo banks, to see where Y1 could stand apart."
         ],
@@ -543,13 +543,9 @@
         "heading": "Workshops",
         "title": "Premortem and sailboat",
         "body": [
-          "Premortem. The prompt: imagine it’s December 2025 and things have gone badly wrong. Why? Each of us wrote every reason on its own note, then we grouped them. It is a cheap way to see risks while there is still time to act on them. My own notes were about market need and the business model; the team’s were about trust, onboarding, focus and measurement. Seeing them side by side was the point."
+          "Premortem. We imagined it was December 2025 and things had gone badly wrong, then each of us wrote down every reason why. It is a cheap way to see risks while there is still time to act. My own notes were about market need and the business model; the team’s were about trust, onboarding, focus and measurement. Seeing them side by side was the point."
         ],
         "images": [
-          {
-            "src": "/assets/work/y1-research/premortem-board.jpg",
-            "caption": "The premortem board. Facilitated by Surbhi Singh."
-          },
           {
             "src": "/assets/work/y1-financial-identity/workshop-customer-journey-map.webp",
             "caption": "Customer journey mapping: visualising an end-to-end experience for the Y1 platform and with partners."
@@ -573,48 +569,160 @@
         ],
         "viz": [
           {
-            "type": "themes",
-            "caption": "Premortem: 23 notes from the CEO, PM, developer and designer, grouped into eight themes.",
-            "themes": [
+            "type": "board",
+            "caption": "Our premortem board: 23 notes, grouped into eight themes. Authors shown by role.",
+            "roles": {
+              "Founder": "#fbd8b4",
+              "Product": "#bdeee8",
+              "Engineering": "#bcdcfb",
+              "Design": "#dccdfb"
+            },
+            "prompt": {
+              "kicker": "Premortem",
+              "title": "It’s December 2025. Things have gone badly wrong. Why?",
+              "text": "Think wide. Products rarely fail for one reason: market, customers, money, competition, timing, distribution, tech, trust, team and execution.",
+              "steps": [
+                "Everyone writes every reason, one per note, alone.",
+                "Take turns: stick them up and explain briefly.",
+                "Group similar reasons into themes.",
+                "Map each theme: risky and certain, or risky and uncertain.",
+                "Mitigate the certain ones; investigate the rest.",
+                "Reframe the big ones as “How might we…”.",
+                "Assign actions: who, what, when."
+              ]
+            },
+            "groups": [
               {
-                "name": "No real market need or business model",
-                "count": 5,
-                "note": "Nice to have, not must have; revenue per customer below cost."
+                "theme": "No real market need or business model",
+                "notes": [
+                  {
+                    "by": "Founder",
+                    "text": "Solved a problem nobody would pay for. Nice to have, not must have."
+                  },
+                  {
+                    "by": "Founder",
+                    "text": "Revenue per customer never covered the cost to acquire one."
+                  },
+                  {
+                    "by": "Founder",
+                    "text": "Wrong timing: the market wasn’t ready, or regulation changed under us."
+                  },
+                  {
+                    "by": "Founder",
+                    "text": "A bigger player shipped the same thing free, bundled into their platform."
+                  },
+                  {
+                    "by": "Founder",
+                    "text": "Ran out of runway before we found product-market fit."
+                  }
+                ]
               },
               {
-                "name": "Technical reliability and scale",
-                "count": 4,
-                "note": "Buggy releases, a launch that can’t take the traffic."
+                "theme": "Technical reliability and scale",
+                "notes": [
+                  {
+                    "by": "Engineering",
+                    "text": "Slow, buggy releases eroded trust. Users churned after the first crash."
+                  },
+                  {
+                    "by": "Engineering",
+                    "text": "Couldn’t scale when traffic spiked at launch."
+                  },
+                  {
+                    "by": "Engineering",
+                    "text": "Over-engineered v1: nine months to ship what we could have tested in six weeks."
+                  },
+                  {
+                    "by": "Engineering",
+                    "text": "Depended on a third-party API that changed its pricing or shut down."
+                  }
+                ]
               },
               {
-                "name": "Poor product focus",
-                "count": 3,
-                "note": "Built for everyone, so for no one."
+                "theme": "Poor product focus",
+                "notes": [
+                  {
+                    "by": "Founder",
+                    "text": "Lost focus chasing big-client custom requests instead of the core product."
+                  },
+                  {
+                    "by": "Product",
+                    "text": "Built for everyone, so for no one. No sharp target user."
+                  },
+                  {
+                    "by": "Product",
+                    "text": "Listened to opinions, not customers and evidence."
+                  }
+                ]
               },
               {
-                "name": "Weak onboarding and retention",
-                "count": 3,
-                "note": "Onboarding too long to reach the ‘aha’."
+                "theme": "Weak onboarding and retention",
+                "notes": [
+                  {
+                    "by": "Product",
+                    "text": "Users signed up but never came back. No habit, no retention."
+                  },
+                  {
+                    "by": "Product",
+                    "text": "Onboarding too long: people dropped before the ‘aha’ moment."
+                  },
+                  {
+                    "by": "Design",
+                    "text": "Onboarding full of jargon; users never reached the ‘aha’."
+                  }
+                ]
               },
               {
-                "name": "No distribution plan",
-                "count": 2,
-                "note": "A good product nobody heard of."
+                "theme": "No distribution plan",
+                "notes": [
+                  {
+                    "by": "Product",
+                    "text": "A great product nobody heard of."
+                  },
+                  {
+                    "by": "Design",
+                    "text": "Looked like every competitor. No distinct brand or reason to remember us."
+                  }
+                ]
               },
               {
-                "name": "Measuring the wrong things",
-                "count": 2,
-                "note": "Downloads and sign-ups, not deposits and retention."
+                "theme": "Measuring the wrong things",
+                "notes": [
+                  {
+                    "by": "Product",
+                    "text": "Tracked sign-ups and downloads, not activation and retention."
+                  },
+                  {
+                    "by": "Engineering",
+                    "text": "No analytics or experiments, so we couldn’t learn fast enough."
+                  }
+                ]
               },
               {
-                "name": "Trust, security and credibility",
-                "count": 2,
-                "note": "One privacy slip or vague error and trust is gone."
+                "theme": "Trust, security and credibility",
+                "notes": [
+                  {
+                    "by": "Engineering",
+                    "text": "A data breach or privacy slip killed credibility overnight."
+                  },
+                  {
+                    "by": "Design",
+                    "text": "It didn’t feel trustworthy: vague errors, unclear privacy, a generic look."
+                  }
+                ]
               },
               {
-                "name": "Design process breakdowns",
-                "count": 2,
-                "note": "No design system; the core journey never tested."
+                "theme": "Design process breakdowns",
+                "notes": [
+                  {
+                    "by": "Design",
+                    "text": "No design system. The UI drifted every sprint and quality dropped."
+                  },
+                  {
+                    "by": "Design",
+                    "text": "Designed for opinions in critiques; never usability-tested the core journey."
+                  }
+                ]
               }
             ]
           },
@@ -647,7 +755,7 @@
         "heading": "Listening to users",
         "title": "What our first users told us",
         "body": [
-          "We interviewed 8 early users, from a 22-year-old engineering student to a 63-year-old retired teacher, and watched them use the app on four tasks: log in and complete KYC, say what the app is for, book a deposit, and understand what they would get. Four themes came through clearly:"
+          "We interviewed 20+ early users, from a 22-year-old engineering student to a 63-year-old retired teacher, and ran 20+ usability tests on four tasks: log in and complete KYC, say what the app is for, book a deposit, and understand what they would get. Four themes came through clearly:"
         ],
         "cards": [
           {
@@ -667,19 +775,14 @@
             "text": "Identity checks felt natural when they came right before booking, not before exploring."
           }
         ],
-        "images": [
-          {
-            "src": "/assets/work/y1-research/user-interviews-board.jpg",
-            "caption": "Interview snapshots for 8 early users: who they are, a quote, quick facts, opportunities, insights and task results. Research led by Surbhi Singh."
-          }
-        ],
+        "images": [],
         "stats": [
           {
-            "value": "8",
-            "caption": "user interviews, 22 to 63 years old"
+            "value": "20+",
+            "caption": "user interviews, ages 22 to 63"
           },
           {
-            "value": "4",
+            "value": "20+",
             "caption": "usability tests on the core journey"
           },
           {
@@ -691,14 +794,78 @@
           "text": "My neighbour said this app gives better FD rates.",
           "author": "Kavita, 63",
           "role": "retired school teacher"
-        }
+        },
+        "viz": [
+          {
+            "type": "snapshots",
+            "caption": "A sample of interview snapshots.",
+            "people": [
+              {
+                "name": "Ananya",
+                "age": 27,
+                "who": "Software engineer · Gurgaon",
+                "wanted": "Rewards on everyday spending",
+                "needed": "To know what the app is on the first screen"
+              },
+              {
+                "name": "Rajesh",
+                "age": 54,
+                "who": "Textile shop owner · Gurgaon",
+                "wanted": "A higher FD rate, on his son’s advice",
+                "needed": "The bank’s name, insurance and one place to book"
+              },
+              {
+                "name": "Kavita",
+                "age": 63,
+                "who": "Retired teacher · Patna",
+                "wanted": "Better FD rates a neighbour mentioned",
+                "needed": "Simple steps she can read slowly"
+              },
+              {
+                "name": "Arjun",
+                "age": 32,
+                "who": "Fintech product manager · Gurgaon",
+                "wanted": "The best rate for his tenure",
+                "needed": "Real rate, yield and maturity up front"
+              },
+              {
+                "name": "Pooja",
+                "age": 29,
+                "who": "Government school teacher · Lucknow",
+                "wanted": "Credit without a credit history",
+                "needed": "Honest terms, no surprises"
+              },
+              {
+                "name": "Imran",
+                "age": 38,
+                "who": "Cab fleet owner · Hyderabad",
+                "wanted": "A month of credit for fuel and repairs",
+                "needed": "Quick, mobile-first, in plain words"
+              },
+              {
+                "name": "Neha",
+                "age": 35,
+                "who": "Chartered accountant · Delhi",
+                "wanted": "A safe deposit at a good rate",
+                "needed": "Fewer screens to book"
+              },
+              {
+                "name": "Siddharth",
+                "age": 22,
+                "who": "Engineering student · Pune",
+                "wanted": "A lifetime-free card",
+                "needed": "A way to start saving small"
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "personas",
         "heading": "Personas",
         "title": "Three people, one app",
         "body": [
-          "We grouped the eight people by what they wanted from their money and what they needed to trust us. Three patterns held, and every design decision after this was checked against all three."
+          "We grouped the people we interviewed by what they wanted from their money and what they needed to trust us. Three patterns held, and every design decision after this was checked against all three."
         ],
         "viz": [
           {
@@ -709,7 +876,7 @@
                 "name": "The young earner",
                 "sub": "22–38 · salaried or self-employed · mobile-first",
                 "color": "#ff5900",
-                "basis": "From Ananya, Pooja, Imran and Siddharth. Their wish for credit without a credit history became Raushco’s FD-backed card.",
+                "basis": "From interviews with salaried and self-employed people aged 22 to 38. Their wish for credit without a credit history became Raushco’s FD-backed card.",
                 "branches": {
                   "Goals": [
                     "A card without a credit history",
@@ -735,7 +902,7 @@
                 "sub": "50+ · lakhs to invest · family recommends",
                 "color": "#5266EB",
                 "quote": "My son said FDs pay more here.",
-                "basis": "From Rajesh, 54, shop owner, and Kavita, 63, retired teacher.",
+                "basis": "From interviews with savers over 50, often recommended by family.",
                 "branches": {
                   "Goals": [
                     "A higher FD rate",
@@ -760,7 +927,7 @@
                 "name": "The optimiser",
                 "sub": "30s · finance-savvy · compares rates",
                 "color": "#363644",
-                "basis": "From Arjun, 32, fintech PM, and Neha, 35, chartered accountant.",
+                "basis": "From interviews with finance-savvy professionals who compare rates.",
                 "branches": {
                   "Goals": [
                     "The best rate for the tenure",
@@ -2515,12 +2682,7 @@
           "Quick interviews identified key pain points, expectations, and mobile usage patterns, to determine how a QR-based web experience could improve in-store engagement.",
           "In the Indian retail context, most in-store digital solutions rely on heavy apps or basic QR use cases, leaving a gap for a fast, lightweight, and truly contactless web-based experience."
         ],
-        "images": [
-          {
-            "src": "/assets/work/contactless-retail/competitive-analysis.webp",
-            "caption": "Competitive market analysis"
-          }
-        ]
+        "images": []
       },
       {
         "id": "insights",
