@@ -95,7 +95,7 @@ def sidebar(cur, by):
     <h2 class="collection">Selected Case Studies</h2>
     <nav class="nav">{''.join(groups)}</nav>
     <a class="nav-all" href="/work/">{grid}All projects</a>
-    <div class="side-foot"><a href="/">Home</a><a href="/assets/saket-raushan-resume.pdf" target="_blank" rel="noopener">Resume</a></div>
+    <div class="side-foot"><a href="/">Home</a><a href="/assets/saket-raushan-resume.pdf?v=202612132355" target="_blank" rel="noopener">Resume</a></div>
   </div>
   <div class="side-rail">
     <a class="brand-mark" href="/" aria-label="Home">{MARK}</a>
