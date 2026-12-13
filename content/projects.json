@@ -249,14 +249,14 @@
     "name": "Y1 Money to Raushco",
     "client": "Raushco",
     "years": "2025 – current",
-    "role": "Founder & CEO; product, design, brand and engineering",
+    "role": "Founder & CEO; design, engineering and business",
     "tags": [
       "Fintech",
       "UX research",
-      "Rebrand",
-      "iOS + Android"
+      "iOS + Android",
+      "AI-assisted engineering"
     ],
-    "summary": "From Y1 Money, India’s bank deposit app, to Raushco, a modern neo bank. I founded Y1, listened closely to our first users, and grew one deposit into savings and salary accounts, cards, deposits, gold, silver and NPS.",
+    "summary": "From Y1 Money, India’s bank deposit app, to Raushco, a modern neo bank. As founder, designer and developer, I led the UX and UI, built the native apps and backend with interns and AI agents, and grew one deposit into banking, cards, deposits, gold, silver and NPS.",
     "metric": {
       "value": "₹1 Cr+",
       "caption": "AUM within 1.4 years, with ₹1.35 Cr+ GTV"
@@ -269,20 +269,21 @@
         "heading": "At a glance",
         "title": "At a glance",
         "body": [
-          "Y1 Money set out to be the simplest way in India to book a safe bank deposit. It worked, and it showed us a bigger story: people’s money is connected, but their financial life isn’t. So we grew Y1 Money into Raushco, one home for everyday banking, cards, deposits, gold, silver and retirement, for individuals and businesses. I led design and development hands-on, with a small team of interns and AI agents doing well-briefed work in parallel."
+          "Y1 Money set out to be the simplest way in India to book a safe bank deposit. It worked, and it showed us a bigger story: people’s money is connected, but their financial life isn’t. So Y1 Money grew into Raushco, one home for everyday banking, cards, deposits, gold, silver and retirement.",
+          "This case study follows the work in three parts, the way I did it: design first, then the engineering that made it real, then the business behind each product, down to the information architecture, user flows, KYC and video KYC, constraints and edge cases."
         ],
         "cards": [
           {
-            "label": "Problem",
-            "text": "Earn trust for a new financial brand, and turn interest into a first deposit."
+            "label": "Part 1 · Design",
+            "text": "Workshops, interviews, personas, journey map, principles, heuristics, information architecture, flows and the design system."
           },
           {
-            "label": "What we did",
-            "text": "3 team workshops, 8 user interviews and usability tests, then a deposit-first design."
+            "label": "Part 2 · Development",
+            "text": "Native SwiftUI and Jetpack Compose apps, an API-first backend, passkeys, and AI agents running tasks in parallel."
           },
           {
-            "label": "My role",
-            "text": "Founder & CEO, leading design and development hands-on with interns and AI agents."
+            "label": "Part 3 · Business",
+            "text": "Market and competition, the product range, every product’s end-to-end flow, KYC states and the move from Y1 to Raushco."
           },
           {
             "label": "Result",
@@ -347,7 +348,7 @@
         "heading": "My role",
         "title": "Founder, hands-on",
         "body": [
-          "I led design and development myself: research, UX and UI, the design system, and the native iOS and Android apps. A small team of design and engineering interns worked alongside me, and AI coding agents took on well-briefed tasks in parallel, each one reviewed before it shipped. Banking and fintech partners owned their regulated pieces.",
+          "I was founder, designer and developer. I led the research and the UX and UI, and built the iOS app, the Android app and the backend hands-on, with a small team of design and engineering interns, and AI coding agents taking on well-briefed tasks in parallel. Banking and fintech partners owned their regulated steps.",
           "Who did what:"
         ],
         "images": [],
@@ -456,32 +457,6 @@
                 "who": "Pixel-level check against the design, on real devices."
               }
             ]
-          },
-          {
-            "type": "flow",
-            "caption": "How AI agents took on a task.",
-            "steps": [
-              {
-                "name": "Brief",
-                "text": "I write the goal, the screens or files, and what is already ruled out."
-              },
-              {
-                "name": "Parallel runs",
-                "text": "Each agent works in its own copy of the code, so tasks never collide."
-              },
-              {
-                "name": "Build and test",
-                "text": "The agent builds, runs the app and checks its own work."
-              },
-              {
-                "name": "Review",
-                "text": "I read every change, try it on a device, and send back fixes."
-              },
-              {
-                "name": "Ship",
-                "text": "Merged, released, and the lesson saved for the next brief."
-              }
-            ]
           }
         ]
       },
@@ -540,7 +515,12 @@
               }
             ]
           }
-        ]
+        ],
+        "part": {
+          "n": 1,
+          "name": "Design",
+          "text": "UX research, information architecture, flows and UI: making a new financial brand feel simple and safe."
+        }
       },
       {
         "id": "discovery",
@@ -919,7 +899,7 @@
         "heading": "UX principles",
         "title": "Principles we designed by",
         "body": [
-          "We turned the research into six principles. They decided Y1 Money, and every Raushco product since."
+          "We turned the research into six principles. They decided Y1 Money, and every Raushco product since. They also line up with what the best fintech onboarding does: verify only when it’s needed, explain why before asking, keep one action per screen, and design compliance into the flow instead of bolting it on."
         ],
         "viz": [
           {
@@ -948,6 +928,770 @@
               {
                 "name": "One home, many products",
                 "text": "Every new product is a place in the same app, never a new app to learn."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "heuristics",
+        "heading": "Heuristic review",
+        "title": "Checked against the 10 usability heuristics",
+        "body": [
+          "Before each release I reviewed the app against Nielsen’s ten usability heuristics. This is how the live app answers each one."
+        ],
+        "viz": [
+          {
+            "type": "heuristics",
+            "items": [
+              {
+                "name": "Visibility of system status",
+                "how": "A “Connecting you to your bank” screen while the partner page loads; live status on every card and deposit; “Getting live rates…”."
+              },
+              {
+                "name": "Match with the real world",
+                "how": "Rupees, not percentages alone: the maturity amount is shown before you commit, and the button repeats the rate."
+              },
+              {
+                "name": "User control and freedom",
+                "how": "Resume any unfinished booking from its transaction; skip email verification for now; cancel a passkey prompt without an error."
+              },
+              {
+                "name": "Consistency and standards",
+                "how": "One toast, one button style, one set of colour tokens shared by iOS and Android; system passkeys and Face ID."
+              },
+              {
+                "name": "Error prevention",
+                "how": "Review checks for minimums, missing details and the wrong account before hand-off; PINs that are too easy to guess are refused."
+              },
+              {
+                "name": "Recognition over recall",
+                "how": "The tenure dial shows the best rate for each tenure across banks; recent activity sits on Home."
+              },
+              {
+                "name": "Flexibility and efficiency",
+                "how": "Passkeys and Face ID for experts; no re-lock when you come back from paying in a UPI app."
+              },
+              {
+                "name": "Aesthetic and minimal design",
+                "how": "Five icon-only tabs. Features that aren’t ready are hidden, not shown as greyed-out promises."
+              },
+              {
+                "name": "Recover from errors",
+                "how": "Plain messages: “Too many codes requested. Try again in 15 min.” Camera or mic denied for video KYC? A route straight to Settings."
+              },
+              {
+                "name": "Help and documentation",
+                "how": "An explainer behind the balance, a video KYC checklist before the call, FAQs and contact in Profile."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ia",
+        "heading": "Information architecture",
+        "title": "Information architecture",
+        "body": [
+          "Five tabs, each with one job. Everything a customer does regularly is native; regulated steps open the partner’s own secure page inside the app, framed by our hand-off screen, so the customer never feels sent away."
+        ],
+        "viz": [
+          {
+            "type": "tree",
+            "caption": "The live Raushco app, from launch to every tab.",
+            "legend": {
+              "native": "Native screen",
+              "sheet": "Sheet",
+              "web": "Partner’s secure page in the app"
+            },
+            "nodes": [
+              {
+                "name": "Raushco",
+                "note": "launch",
+                "children": [
+                  {
+                    "name": "Onboarding",
+                    "note": "intro, Personal, Log in",
+                    "children": [
+                      {
+                        "name": "Region check",
+                        "note": "sign-up in India; log in anywhere"
+                      },
+                      {
+                        "name": "Phone + OTP",
+                        "note": "or passkey"
+                      },
+                      {
+                        "name": "Set-up gates",
+                        "note": "date of birth & gender → email → PIN → Face ID → account activation"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Home",
+                    "children": [
+                      {
+                        "name": "Raushco balance",
+                        "note": "growth chart, returns",
+                        "tag": "sheet"
+                      },
+                      {
+                        "name": "Video KYC pending",
+                        "note": "one card per booking",
+                        "tag": "web"
+                      },
+                      {
+                        "name": "Cards",
+                        "note": "status at a glance"
+                      },
+                      {
+                        "name": "Recent transactions"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Transactions",
+                    "children": [
+                      {
+                        "name": "Search, filters and views",
+                        "note": "active, pending, matured, upcoming payouts"
+                      },
+                      {
+                        "name": "Transaction detail",
+                        "note": "resume · complete video KYC · withdraw early · statement"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Deposit",
+                    "children": [
+                      {
+                        "name": "Fixed or recurring, amount, from, to"
+                      },
+                      {
+                        "name": "Review",
+                        "note": "tenure dial, best rate across banks, maturity",
+                        "tag": "sheet"
+                      },
+                      {
+                        "name": "Booking and payment",
+                        "tag": "web"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Accounts",
+                    "children": [
+                      {
+                        "name": "Raushco accounts · Savings · Fixed · Recurring"
+                      },
+                      {
+                        "name": "Invest",
+                        "note": "digital gold & silver, NPS",
+                        "tag": "web"
+                      },
+                      {
+                        "name": "Nominee"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Cards",
+                    "children": [
+                      {
+                        "name": "Raushco cards",
+                        "note": "FD-backed credit cards, swipe to apply"
+                      },
+                      {
+                        "name": "Application, KYC, video KYC",
+                        "tag": "web"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Account menu and profile",
+                    "tag": "sheet",
+                    "children": [
+                      {
+                        "name": "Switch account · Rewards · Help · Log out"
+                      },
+                      {
+                        "name": "Security",
+                        "note": "passkeys, Face ID, change PIN"
+                      },
+                      {
+                        "name": "Appearance, legal, delete account"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "flows",
+        "heading": "User flows",
+        "title": "Key user flows, happy path and edge cases",
+        "body": [
+          "Three flows carry most of the value. Each one shows the happy path, the branches that matter, and the constraints the design had to respect."
+        ],
+        "viz": [
+          {
+            "type": "userflows",
+            "flows": [
+              {
+                "name": "Sign up and get in",
+                "goal": "From download to Home, safely, in a few minutes.",
+                "steps": [
+                  {
+                    "name": "Onboarding",
+                    "kind": "screen",
+                    "text": "What Raushco is, then Personal → Get started."
+                  },
+                  {
+                    "name": "Region check",
+                    "kind": "decision",
+                    "alt": [
+                      "Outside India: “Not available in your region yet” for sign-up; log in stays open."
+                    ]
+                  },
+                  {
+                    "name": "Phone number",
+                    "kind": "action",
+                    "text": "+91, the number linked to your PAN and Aadhaar.",
+                    "alt": [
+                      "Too many requests: “Try again in 15 min.”"
+                    ]
+                  },
+                  {
+                    "name": "6-digit OTP",
+                    "kind": "action",
+                    "alt": [
+                      "Wrong, expired or locked: said plainly, with a 30-second resend."
+                    ]
+                  },
+                  {
+                    "name": "Date of birth and gender",
+                    "kind": "screen",
+                    "text": "Explained: they unlock senior and women’s FD rates."
+                  },
+                  {
+                    "name": "Email code",
+                    "kind": "action",
+                    "text": "Our own code, so iOS never auto-fills the SMS code here."
+                  },
+                  {
+                    "name": "PIN, then Face ID",
+                    "kind": "action",
+                    "alt": [
+                      "Easy patterns refused; 5 wrong PINs, checked on the server, sign you out."
+                    ]
+                  },
+                  {
+                    "name": "Account activation",
+                    "kind": "system",
+                    "text": "The server decides whether a first deposit is needed; any error fails open to Home."
+                  },
+                  {
+                    "name": "Home",
+                    "kind": "end"
+                  }
+                ],
+                "constraints": [
+                  "Indian mobile number linked to PAN and Aadhaar",
+                  "Must be 18 or older",
+                  "Passkey login available after the first sign-in"
+                ]
+              },
+              {
+                "name": "Book a fixed deposit",
+                "goal": "The real rate and payout, before any commitment.",
+                "steps": [
+                  {
+                    "name": "Deposit tab",
+                    "kind": "screen",
+                    "text": "Fixed or recurring, then the amount."
+                  },
+                  {
+                    "name": "From and to",
+                    "kind": "action",
+                    "text": "Pay from a Raushco savings or linked account; into an existing deposit or a new one."
+                  },
+                  {
+                    "name": "Review checks",
+                    "kind": "decision",
+                    "alt": [
+                      "Below the bank’s minimum, no source account, or missing details: fixed in place, not after the hand-off."
+                    ]
+                  },
+                  {
+                    "name": "Tenure dial",
+                    "kind": "screen",
+                    "text": "Best rate per tenure across banks, payout options and maturity amount, live."
+                  },
+                  {
+                    "name": "Connecting you to the bank",
+                    "kind": "system",
+                    "text": "Our hand-off screen while the partner page loads underneath."
+                  },
+                  {
+                    "name": "KYC and payment",
+                    "kind": "action",
+                    "text": "On the partner’s secure page; UPI apps open and return.",
+                    "alt": [
+                      "Payment failed: nothing is counted; retry from the transaction."
+                    ]
+                  },
+                  {
+                    "name": "Video KYC if needed",
+                    "kind": "decision",
+                    "alt": [
+                      "Skipped: a Home card per booking and a reminder that deep-links back in."
+                    ]
+                  },
+                  {
+                    "name": "Deposit active",
+                    "kind": "end",
+                    "text": "Shown in Accounts, Transactions and the balance."
+                  }
+                ],
+                "constraints": [
+                  "Multiples of ₹1,000; minimums from ₹1,000 to ₹15,000 by bank",
+                  "Payout options depend on tenure",
+                  "Premature withdrawal only after the bank’s lock-in"
+                ]
+              },
+              {
+                "name": "Get an FD-backed credit card",
+                "goal": "Credit without a credit history, secured by your own deposit.",
+                "steps": [
+                  {
+                    "name": "Cards tab",
+                    "kind": "screen",
+                    "text": "Choose a card; swipe to apply."
+                  },
+                  {
+                    "name": "Card, format and FD amount",
+                    "kind": "action",
+                    "text": "Credit limit previewed at 90% of the deposit."
+                  },
+                  {
+                    "name": "Mobile, Aadhaar and PAN",
+                    "kind": "action",
+                    "text": "On the bank’s secure page.",
+                    "alt": [
+                      "PAN not found or belongs to a company: re-enter, or blocked."
+                    ]
+                  },
+                  {
+                    "name": "Pay for the deposit",
+                    "kind": "action",
+                    "alt": [
+                      "Declined or abandoned: retry, with a prompt to come back."
+                    ]
+                  },
+                  {
+                    "name": "Video KYC",
+                    "kind": "action",
+                    "text": "Mandatory for every applicant, after payment. A native checklist for camera, mic and location first.",
+                    "alt": [
+                      "Agent rejected: retry within limits. Expired: the deposit is refunded."
+                    ]
+                  },
+                  {
+                    "name": "Card active",
+                    "kind": "end",
+                    "text": "The card’s deposit joins your balance; Cardholder access opens."
+                  }
+                ],
+                "constraints": [
+                  "Entry card ₹2,000–₹5,00,000 (physical from ₹5,000); premium card from ₹25,000",
+                  "One live application per customer per bank",
+                  "Status only ever moves forward"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "decisions",
+        "heading": "Decisions",
+        "title": "Lead with the deposit",
+        "list": [
+          "Deposit-first — a design that says what the app is on the very first screen.",
+          "Amount first, then fixed or recurring, then the bank — with every partner’s rate visible.",
+          "The real rate on the button: “Book FD at 6.75%”, with yield and maturity amount on the booking screen.",
+          "Partner hand-off for gold and NPS at launch, with the in-app flow designed and ready.",
+          "Measure what matters: deposits booked became the north-star number."
+        ],
+        "body": [],
+        "images": []
+      },
+      {
+        "id": "y1money",
+        "heading": "Y1 Money",
+        "title": "India’s bank deposit app",
+        "body": [
+          "Y1 Money put banks and their rates up front, made the amount the first question, and showed exactly what you’d get before you booked. Onboarding makes five clear claims — what it is, what you earn, the card, retirement and why it’s safe."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/y1/v2-onboarding-1-deposit-app.webp",
+            "caption": "Say what it is"
+          },
+          {
+            "src": "/assets/work/y1/v2-onboarding-2-850.webp",
+            "caption": "What you earn"
+          },
+          {
+            "src": "/assets/work/y1/v2-onboarding-5-dicgc.webp",
+            "caption": "Why it’s safe"
+          },
+          {
+            "src": "/assets/work/y1/v2-home-fd.webp",
+            "caption": "Banks and rates up front"
+          },
+          {
+            "src": "/assets/work/y1/v2-deposit-keypad.webp",
+            "caption": "Amount first"
+          },
+          {
+            "src": "/assets/work/y1/v2-deposit-fd-or-rd.webp",
+            "caption": "Fixed or recurring"
+          },
+          {
+            "src": "/assets/work/y1/v2-deposit-choose-bank.webp",
+            "caption": "Choose a bank"
+          },
+          {
+            "src": "/assets/work/y1/v2-fd-detail-999d-1L.webp",
+            "caption": "Book at the real rate"
+          },
+          {
+            "src": "/assets/work/y1/v2-kyc-aadhaar-intro.webp",
+            "caption": "Verify, explained first"
+          }
+        ]
+      },
+      {
+        "id": "ui",
+        "heading": "UI & design system",
+        "title": "A calm, native interface",
+        "body": [
+          "One set of tokens drives both apps, so iOS and Android can never drift apart. The system font, a single brand blue on near-white, generous radius and quiet motion. On iOS 26 the controls use Liquid Glass, with a hand-built fallback on older versions and on Android."
+        ],
+        "viz": [
+          {
+            "type": "chips",
+            "caption": "The design system, shared by the iOS and Android apps.",
+            "groups": [
+              {
+                "name": "Colour tokens",
+                "items": [
+                  "brand #5266EB",
+                  "ink #0C1024",
+                  "muted #6B7280",
+                  "surface #F6F7F9",
+                  "gains #1A7F37",
+                  "money out #D6483D",
+                  "light and dark pairs"
+                ]
+              },
+              {
+                "name": "Type and shape",
+                "items": [
+                  "system font only",
+                  "headline 29",
+                  "body 15–16",
+                  "caption 12.5–13",
+                  "cards r16",
+                  "sheets r20",
+                  "capsule buttons"
+                ]
+              },
+              {
+                "name": "Components",
+                "items": [
+                  "glass back and close",
+                  "filter chips",
+                  "status pills",
+                  "tenure dial",
+                  "slide to apply",
+                  "PIN pad",
+                  "one toast",
+                  "hand-off screen"
+                ]
+              },
+              {
+                "name": "Interaction",
+                "items": [
+                  "haptic on every tap",
+                  "sheet recede",
+                  "Liquid Glass with fallback",
+                  "VoiceOver labels on icon-only tabs",
+                  "light by default, dark optional"
+                ]
+              }
+            ]
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/work/raushco/7-onboarding-welcome.webp",
+            "caption": "Welcome"
+          },
+          {
+            "src": "/assets/work/raushco/1-home.webp",
+            "caption": "Home — balance and growth"
+          },
+          {
+            "src": "/assets/work/raushco/3-deposit.webp",
+            "caption": "Deposits"
+          },
+          {
+            "src": "/assets/work/raushco/5-cards.webp",
+            "caption": "FD-backed cards"
+          },
+          {
+            "src": "/assets/work/raushco/4-accounts.webp",
+            "caption": "Accounts"
+          },
+          {
+            "src": "/assets/work/raushco/2-transactions.webp",
+            "caption": "Transactions"
+          }
+        ]
+      },
+      {
+        "id": "trust",
+        "heading": "Details that build trust",
+        "title": "Small details that build trust",
+        "list": [
+          "A privacy cover hides balances and codes whenever the app leaves the screen, so the app switcher never shows them.",
+          "Hide balances keeps each amount’s shape, so the layout doesn’t jump, with a soft counter sound.",
+          "An honest chart: projections are labelled as projections, and returns show both CAGR and XIRR.",
+          "The app lock sits above every sheet and partner page, but doesn’t re-lock when you come back from paying in a UPI app.",
+          "Deposit insurance is stated only where it applies, for small finance banks, never as a blanket claim.",
+          "Features that aren’t ready are hidden, not shown as greyed-out promises."
+        ]
+      },
+      {
+        "id": "brand",
+        "heading": "Brand",
+        "title": "Banking made meaningful",
+        "body": [
+          "The identity is built on a serif R, a deep ink and a confident blue — calm, established and built to last. The line under the wordmark, India Saving — भारतीय बचत, says who it is for. It runs from the app icon to letterheads, envelopes and deposit slips that turn a savings goal into something you can hold.",
+          "The deposit slip book is the brand you can hold: a cover, what Raushco offers, the FD-backed cards, then a slip for every goal — home ownership, a retirement pension, a child’s education, a wedding, an emergency fund — each written out like a cheque to your future self. Flip through it below."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/raushco-brand/envelope-front.webp",
+            "caption": "Envelope — front: “The new private banking.”"
+          },
+          {
+            "src": "/assets/work/raushco-brand/envelope-back.webp",
+            "caption": "Envelope — back: “Money for need, not for greed.”"
+          }
+        ],
+        "slipbook": [
+          "/assets/work/raushco-brand/slips/01.webp",
+          "/assets/work/raushco-brand/slips/02.webp",
+          "/assets/work/raushco-brand/slips/03.webp",
+          "/assets/work/raushco-brand/slips/04.webp",
+          "/assets/work/raushco-brand/slips/05.webp",
+          "/assets/work/raushco-brand/slips/06.webp",
+          "/assets/work/raushco-brand/slips/07.webp",
+          "/assets/work/raushco-brand/slips/08.webp",
+          "/assets/work/raushco-brand/slips/09.webp",
+          "/assets/work/raushco-brand/slips/10.webp",
+          "/assets/work/raushco-brand/slips/11.webp",
+          "/assets/work/raushco-brand/slips/12.webp",
+          "/assets/work/raushco-brand/slips/13.webp",
+          "/assets/work/raushco-brand/slips/14.webp",
+          "/assets/work/raushco-brand/slips/15.webp",
+          "/assets/work/raushco-brand/slips/16.webp",
+          "/assets/work/raushco-brand/slips/17.webp",
+          "/assets/work/raushco-brand/slips/18.webp"
+        ]
+      },
+      {
+        "id": "architecture",
+        "heading": "Architecture",
+        "title": "Architecture",
+        "part": {
+          "n": 2,
+          "name": "Development",
+          "text": "I built it too: native apps, an API-first backend and the infrastructure, with interns and AI agents."
+        },
+        "body": [
+          "A native app on each platform, one API defined by a single OpenAPI contract, and partners connected through webhooks that we reconcile, never trust blindly."
+        ],
+        "viz": [
+          {
+            "type": "arch",
+            "caption": "From the phone to the partner bank.",
+            "layers": [
+              {
+                "name": "Clients",
+                "items": [
+                  "iOS · SwiftUI, iOS 17+, widgets",
+                  "Android · Kotlin, Jetpack Compose",
+                  "Admin iOS app",
+                  "Web app",
+                  "Marketing site"
+                ]
+              },
+              {
+                "name": "Edge",
+                "items": [
+                  "nginx + TLS",
+                  "rate limits",
+                  "universal and app links",
+                  "partner page proxies"
+                ]
+              },
+              {
+                "name": "Identity",
+                "items": [
+                  "Keycloak (OIDC)",
+                  "phone OTP service",
+                  "passkeys (WebAuthn) + token exchange",
+                  "server-checked app PIN"
+                ]
+              },
+              {
+                "name": "API",
+                "items": [
+                  "Node.js + TypeScript, Express",
+                  "OpenAPI 3 contract, 141 operations",
+                  "validated on every request"
+                ]
+              },
+              {
+                "name": "Data and jobs",
+                "items": [
+                  "MariaDB + Flyway, 79 migrations",
+                  "20 scheduled jobs",
+                  "task queue",
+                  "status pollers"
+                ]
+              },
+              {
+                "name": "Partners",
+                "items": [
+                  "deposit platform",
+                  "issuing banks",
+                  "gold partner",
+                  "NPS partner",
+                  "rewards SDK",
+                  "payment gateways",
+                  "signed webhooks"
+                ]
+              },
+              {
+                "name": "Messaging and hosting",
+                "items": [
+                  "Firebase push (APNs, FCM)",
+                  "AWS SES email",
+                  "AWS Mumbai",
+                  "Ansible + systemd",
+                  "GitHub Actions"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stack",
+        "heading": "Tech stack",
+        "title": "Tech stack and practices",
+        "stats": [
+          {
+            "value": "141",
+            "caption": "API operations in one OpenAPI contract"
+          },
+          {
+            "value": "~27k",
+            "caption": "lines of SwiftUI in the iOS app"
+          },
+          {
+            "value": "~26k",
+            "caption": "lines of Kotlin in the Android app"
+          },
+          {
+            "value": "~34k",
+            "caption": "lines of TypeScript in the backend"
+          }
+        ],
+        "list": [
+          "API-first: one OpenAPI spec is the contract, validated at runtime, with typed clients and public docs generated from it.",
+          "Separate dev and prod environments, each with its own branch, worktree and identity realm.",
+          "Scripted deploys: sync, restart, then verify (restart count, error scan, health checks), with database migrations versioned in Flyway.",
+          "Shared design tokens ported verbatim from iOS to Android, and a line-by-line parity audit per screen.",
+          "Release: TestFlight, then App Store review; signed bundles per flavour for Google Play. Raushco shipped as an update to the existing listing."
+        ]
+      },
+      {
+        "id": "security",
+        "heading": "Security",
+        "title": "Security for money",
+        "list": [
+          "Passkeys on both platforms: the server verifies the passkey, then issues a normal session through token exchange.",
+          "App lock with a 4-digit PIN checked on the server (5 tries) and Face ID, which turns itself off if enrolled faces change.",
+          "OTP protection: per-number attempt locks, SMS caps, India-only codes and rate limits at the edge.",
+          "Signed partner webhooks, and a demo account for app review that works but can’t make risky changes.",
+          "Monitoring that emails on downtime, error spikes and login-failure bursts; no deletes on production data, ever."
+        ]
+      },
+      {
+        "id": "ai",
+        "heading": "Building with AI agents",
+        "title": "Building with AI agents",
+        "body": [
+          "AI coding agents were part of the team. I wrote the brief, agents worked in parallel in separate copies of the code, and nothing merged without my review on a real device. The Android app was rebuilt from the iOS app one screen per agent, each pointed at the iOS source and held to pixel parity; later, three agents closed the remaining gaps in parallel."
+        ],
+        "stats": [
+          {
+            "value": "45%",
+            "caption": "of 2,546 commits co-written with AI agents"
+          },
+          {
+            "value": "82%",
+            "caption": "of commits since November 2026"
+          },
+          {
+            "value": "1 screen",
+            "caption": "per agent when porting iOS to Android"
+          }
+        ],
+        "viz": [
+          {
+            "type": "flow",
+            "caption": "How an agent took on a task.",
+            "steps": [
+              {
+                "name": "Brief",
+                "text": "The goal, the files to read, the quality bar and what is already ruled out."
+              },
+              {
+                "name": "Parallel runs",
+                "text": "Each agent works in its own git worktree, so tasks never collide."
+              },
+              {
+                "name": "Build and test",
+                "text": "The agent builds, runs the app and checks its own work."
+              },
+              {
+                "name": "Review",
+                "text": "I read every change, try it on a device, and send back fixes."
+              },
+              {
+                "name": "Ship",
+                "text": "Merged and released; the lesson saved for the next brief."
               }
             ]
           }
@@ -1049,114 +1793,21 @@
             "src": "/assets/work/raushco-deck/deck-5.jpg",
             "caption": "Where our competitors are, from the Raushco deck. Market sizes: RBI, AMFI, PFRDA and industry reports, 2024–25 estimates, rounded."
           }
-        ]
-      },
-      {
-        "id": "challenges",
-        "heading": "Challenges & trade-offs",
-        "title": "Choices that shaped the product",
-        "list": [
-          "Bootstrapped by design — growth had to come from the product and word of mouth, not ad budgets.",
-          "Partner hand-off now, in-app later — gold and NPS launched through partners while the in-app flows were designed and ready.",
-          "Native over cross-platform for Raushco — two codebases, in exchange for the speed, security and polish a bank-grade app needs.",
-          "A new name without disruption — every customer, account and investment carried over through an update, not a reinstall."
         ],
-        "body": [],
-        "images": []
-      },
-      {
-        "id": "decisions",
-        "heading": "Decisions",
-        "title": "Lead with the deposit",
-        "list": [
-          "Deposit-first — a design that says what the app is on the very first screen.",
-          "Amount first, then fixed or recurring, then the bank — with every partner’s rate visible.",
-          "The real rate on the button: “Book FD at 6.75%”, with yield and maturity amount on the booking screen.",
-          "Partner hand-off for gold and NPS at launch, with the in-app flow designed and ready.",
-          "Measure what matters: deposits booked became the north-star number."
-        ],
-        "body": [],
-        "images": []
-      },
-      {
-        "id": "y1money",
-        "heading": "Y1 Money",
-        "title": "India’s bank deposit app",
-        "body": [
-          "Y1 Money put banks and their rates up front, made the amount the first question, and showed exactly what you’d get before you booked. Onboarding makes five clear claims — what it is, what you earn, the card, retirement and why it’s safe."
-        ],
-        "images": [
-          {
-            "src": "/assets/work/y1/v2-onboarding-1-deposit-app.webp",
-            "caption": "Say what it is"
-          },
-          {
-            "src": "/assets/work/y1/v2-onboarding-2-850.webp",
-            "caption": "What you earn"
-          },
-          {
-            "src": "/assets/work/y1/v2-onboarding-5-dicgc.webp",
-            "caption": "Why it’s safe"
-          },
-          {
-            "src": "/assets/work/y1/v2-home-fd.webp",
-            "caption": "Banks and rates up front"
-          },
-          {
-            "src": "/assets/work/y1/v2-deposit-keypad.webp",
-            "caption": "Amount first"
-          },
-          {
-            "src": "/assets/work/y1/v2-deposit-fd-or-rd.webp",
-            "caption": "Fixed or recurring"
-          },
-          {
-            "src": "/assets/work/y1/v2-deposit-choose-bank.webp",
-            "caption": "Choose a bank"
-          },
-          {
-            "src": "/assets/work/y1/v2-fd-detail-999d-1L.webp",
-            "caption": "Book at the real rate"
-          },
-          {
-            "src": "/assets/work/y1/v2-kyc-aadhaar-intro.webp",
-            "caption": "Verify, explained first"
-          }
-        ]
+        "part": {
+          "n": 3,
+          "name": "Business",
+          "text": "The market, the product range, and how every product works end to end, with partners kept anonymous."
+        }
       },
       {
         "id": "neobank",
-        "heading": "Raushco",
-        "title": "India’s first modern neo bank",
+        "heading": "Product range",
+        "title": "One home, many products",
         "body": [
-          "As customers grew, they asked for more than deposits: somewhere to keep their salary, a card, gold for a wedding, a pension for later. So Y1 Money became Raushco: one home for everyday banking, saving and long-term wealth, through regulated partner banks. Raushco is a fintech company, not a bank.",
-          "The new apps are native, SwiftUI on iOS and Jetpack Compose on Android, and match pixel for pixel. Home leads with your Raushco balance and its growth; every product has its own place, secured with passkeys and an app lock."
+          "As customers grew, they asked for more than deposits: somewhere to keep their salary, a card, gold for a wedding, a pension for later. Raushco brings these together through regulated partner banks. Raushco is a fintech company, not a bank."
         ],
         "images": [
-          {
-            "src": "/assets/work/raushco/7-onboarding-welcome.webp",
-            "caption": "Welcome"
-          },
-          {
-            "src": "/assets/work/raushco/1-home.webp",
-            "caption": "Home — balance and growth"
-          },
-          {
-            "src": "/assets/work/raushco/3-deposit.webp",
-            "caption": "Deposits"
-          },
-          {
-            "src": "/assets/work/raushco/5-cards.webp",
-            "caption": "FD-backed cards"
-          },
-          {
-            "src": "/assets/work/raushco/4-accounts.webp",
-            "caption": "Accounts"
-          },
-          {
-            "src": "/assets/work/raushco/2-transactions.webp",
-            "caption": "Transactions"
-          },
           {
             "src": "/assets/work/raushco-deck/deck-4.jpg",
             "caption": "Core products: banking at the centre, with NPS, secured cards, bill pay, invoicing, accounting automations and startup-friendly capital around it."
@@ -1179,8 +1830,7 @@
                 "items": [
                   "Savings account",
                   "Debit card",
-                  "Cheque book",
-                  "Bill pay"
+                  "Cheque book"
                 ]
               },
               {
@@ -1227,43 +1877,312 @@
         ]
       },
       {
-        "id": "brand",
-        "heading": "Brand",
-        "title": "Banking made meaningful",
+        "id": "product-flows",
+        "heading": "Product flows",
+        "title": "How each product works, end to end",
         "body": [
-          "The identity is built on a serif R, a deep ink and a confident blue — calm, established and built to last. The line under the wordmark, India Saving — भारतीय बचत, says who it is for. It runs from the app icon to letterheads, envelopes and deposit slips that turn a savings goal into something you can hold.",
-          "The deposit slip book is the brand you can hold: a cover, what Raushco offers, the FD-backed cards, then a slip for every goal — home ownership, a retirement pension, a child’s education, a wedding, an emergency fund — each written out like a cheque to your future self. Flip through it below."
+          "Every regulated step, KYC, payment and booking, runs on the partner’s own secure page. Raushco owns discovery, choice, status and everything after, and rebuilds the partner’s state from webhooks, with polling as a safety net where a webhook may never come."
         ],
-        "images": [
+        "viz": [
           {
-            "src": "/assets/work/raushco-brand/envelope-front.webp",
-            "caption": "Envelope — front: “The new private banking.”"
+            "type": "userflows",
+            "flows": [
+              {
+                "name": "Recurring deposit",
+                "goal": "Save a fixed amount every month.",
+                "steps": [
+                  {
+                    "name": "Monthly amount",
+                    "kind": "action",
+                    "text": "From ₹100 a month."
+                  },
+                  {
+                    "name": "Autopay mandate",
+                    "kind": "action",
+                    "text": "Set up on the bank’s page, with the first instalment."
+                  },
+                  {
+                    "name": "Active",
+                    "kind": "system",
+                    "text": "Or “KYC required” until KYC completes."
+                  },
+                  {
+                    "name": "Each month",
+                    "kind": "system",
+                    "text": "Instalment confirmed; count and total update.",
+                    "alt": [
+                      "Autopay fails: the bank may close the RD; exits show what was actually paid out."
+                    ]
+                  },
+                  {
+                    "name": "Maturity or early closure",
+                    "kind": "end"
+                  }
+                ]
+              },
+              {
+                "name": "After booking: a deposit’s life",
+                "goal": "What the customer sees long after paying.",
+                "steps": [
+                  {
+                    "name": "Active",
+                    "kind": "screen",
+                    "text": "Balance, yield and earnings in Accounts."
+                  },
+                  {
+                    "name": "Maturity coming up",
+                    "kind": "system",
+                    "text": "Reminder within 7 days."
+                  },
+                  {
+                    "name": "Matured",
+                    "kind": "decision",
+                    "alt": [
+                      "Renewed: principal and interest, or principal only, as chosen at booking.",
+                      "Paid out to the bank account."
+                    ]
+                  },
+                  {
+                    "name": "Withdraw early",
+                    "kind": "action",
+                    "text": "From the transaction, after the lock-in; payout shown after the bank’s penalty.",
+                    "alt": [
+                      "Tax-saver deposits can’t be withdrawn for 5 years."
+                    ]
+                  },
+                  {
+                    "name": "Closed",
+                    "kind": "end"
+                  }
+                ]
+              },
+              {
+                "name": "Digital gold & silver",
+                "goal": "Buy and sell real metal in small amounts.",
+                "steps": [
+                  {
+                    "name": "Accounts → Invest",
+                    "kind": "screen"
+                  },
+                  {
+                    "name": "State, once",
+                    "kind": "decision",
+                    "text": "Asked only if the partner needs it."
+                  },
+                  {
+                    "name": "Secure single sign-on",
+                    "kind": "system",
+                    "text": "A one-time link that expires in 2 minutes; no token in the URL."
+                  },
+                  {
+                    "name": "Buy, sell and KYC",
+                    "kind": "action",
+                    "text": "On the partner’s white-label page in our colours."
+                  },
+                  {
+                    "name": "Back in Raushco",
+                    "kind": "end",
+                    "text": "Profile and KYC status refreshed."
+                  }
+                ]
+              },
+              {
+                "name": "NPS and rewards",
+                "goal": "Retirement and perks, without leaving the app.",
+                "steps": [
+                  {
+                    "name": "NPS",
+                    "kind": "screen",
+                    "text": "Personal NPS, NPS Vatsalya for children and Corporate NPS, opened on the partner’s page through our hand-off."
+                  },
+                  {
+                    "name": "Rewards",
+                    "kind": "screen",
+                    "text": "Gift cards and offers through the partner SDK with a 15-minute signed token."
+                  },
+                  {
+                    "name": "Back to Raushco",
+                    "kind": "end"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kyc",
+        "heading": "KYC & video KYC",
+        "title": "KYC, video KYC and states",
+        "body": [
+          "KYC is where fintech onboarding loses most people, so we asked for it as late as possible and explained each step before it happened. Under the hood, every product is a small state machine, and the design shows each state in plain words."
+        ],
+        "viz": [
+          {
+            "type": "states",
+            "caption": "KYC, in the order the partner requires it.",
+            "states": [
+              {
+                "name": "PAN",
+                "note": "verified"
+              },
+              {
+                "name": "Personal details",
+                "note": "income, occupation"
+              },
+              {
+                "name": "Bank account",
+                "note": "verified"
+              },
+              {
+                "name": "Aadhaar eKYC",
+                "note": "or DigiLocker"
+              },
+              {
+                "name": "Video KYC",
+                "note": "when required"
+              },
+              {
+                "name": "KYC complete"
+              }
+            ],
+            "exits": [
+              {
+                "from": "PAN",
+                "to": "Blocked",
+                "label": "PAN belongs to a company"
+              },
+              {
+                "from": "Bank account",
+                "to": "Add another",
+                "label": "already linked to someone else"
+              },
+              {
+                "from": "Aadhaar eKYC",
+                "to": "Retry",
+                "label": "OTP failed or expired"
+              }
+            ]
           },
           {
-            "src": "/assets/work/raushco-brand/envelope-back.webp",
-            "caption": "Envelope — back: “Money for need, not for greed.”"
+            "type": "states",
+            "caption": "Video KYC for the FD-backed card.",
+            "states": [
+              {
+                "name": "Started",
+                "note": "session created"
+              },
+              {
+                "name": "Waiting",
+                "note": "for an agent"
+              },
+              {
+                "name": "Agent approved"
+              },
+              {
+                "name": "Auditor approved",
+                "note": "card and deposit active"
+              }
+            ],
+            "exits": [
+              {
+                "from": "Agent",
+                "to": "Rejected",
+                "label": "retry within the attempt limit"
+              },
+              {
+                "from": "Auditor",
+                "to": "Rejected",
+                "label": "escalated to support"
+              },
+              {
+                "from": "Session",
+                "to": "Expired",
+                "label": "deposit refunded; detected by polling even without a webhook"
+              }
+            ]
+          },
+          {
+            "type": "states",
+            "caption": "A deposit’s status in Raushco.",
+            "states": [
+              {
+                "name": "Pending",
+                "note": "payment started"
+              },
+              {
+                "name": "KYC required",
+                "note": "paid, KYC open"
+              },
+              {
+                "name": "Active"
+              },
+              {
+                "name": "Matured",
+                "note": "or renewed"
+              }
+            ],
+            "exits": [
+              {
+                "from": "Pending",
+                "to": "Not counted",
+                "label": "payment failed"
+              },
+              {
+                "from": "Pending",
+                "to": "Refunded",
+                "label": "only on a confirmed refund"
+              },
+              {
+                "from": "Active",
+                "to": "Withdrawn",
+                "label": "early, after the lock-in"
+              }
+            ]
           }
         ],
-        "slipbook": [
-          "/assets/work/raushco-brand/slips/01.webp",
-          "/assets/work/raushco-brand/slips/02.webp",
-          "/assets/work/raushco-brand/slips/03.webp",
-          "/assets/work/raushco-brand/slips/04.webp",
-          "/assets/work/raushco-brand/slips/05.webp",
-          "/assets/work/raushco-brand/slips/06.webp",
-          "/assets/work/raushco-brand/slips/07.webp",
-          "/assets/work/raushco-brand/slips/08.webp",
-          "/assets/work/raushco-brand/slips/09.webp",
-          "/assets/work/raushco-brand/slips/10.webp",
-          "/assets/work/raushco-brand/slips/11.webp",
-          "/assets/work/raushco-brand/slips/12.webp",
-          "/assets/work/raushco-brand/slips/13.webp",
-          "/assets/work/raushco-brand/slips/14.webp",
-          "/assets/work/raushco-brand/slips/15.webp",
-          "/assets/work/raushco-brand/slips/16.webp",
-          "/assets/work/raushco-brand/slips/17.webp",
-          "/assets/work/raushco-brand/slips/18.webp"
+        "list": [
+          "Webhooks are de-duplicated by event, and every one triggers a background check against the partner, so a late or missing webhook can’t leave a wrong balance.",
+          "Status only moves forward: a late “started” event can never undo a payment.",
+          "A refund is recorded once, with one notification, and never reversed by a later sync.",
+          "Page-load events never trigger a notification; only real outcomes do."
         ]
+      },
+      {
+        "id": "constraints",
+        "heading": "Constraints",
+        "title": "Constraints we designed around",
+        "cards": [
+          {
+            "label": "Amounts",
+            "text": "FDs in ₹1,000 multiples, minimums of ₹1,000–₹15,000 by bank; RDs from ₹100 a month; card deposits ₹2,000–₹5,00,000."
+          },
+          {
+            "label": "Lock-ins",
+            "text": "Early withdrawal after 7 days at small finance banks and 90 days at NBFCs; tax-saver deposits locked for 5 years."
+          },
+          {
+            "label": "Hosted steps",
+            "text": "KYC, payment, video KYC and early withdrawal can only happen on the partner’s page, so the hand-off had to feel like part of the app."
+          },
+          {
+            "label": "Data limits",
+            "text": "No balance history endpoint and rate-limited partner APIs: we cache, reconcile by polling, and label projections honestly."
+          }
+        ]
+      },
+      {
+        "id": "challenges",
+        "heading": "Challenges & trade-offs",
+        "title": "Choices that shaped the product",
+        "list": [
+          "Bootstrapped by design — growth had to come from the product and word of mouth, not ad budgets.",
+          "Partner hand-off now, in-app later — gold and NPS launched through partners while the in-app flows were designed and ready.",
+          "Native over cross-platform for Raushco — two codebases, in exchange for the speed, security and polish a bank-grade app needs.",
+          "A new name without disruption — every customer, account and investment carried over through an update, not a reinstall."
+        ],
+        "body": [],
+        "images": []
       },
       {
         "id": "rollout",

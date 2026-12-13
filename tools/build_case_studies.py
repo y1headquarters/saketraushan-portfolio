@@ -57,6 +57,9 @@ def slipbook(srcs):
 
 def section(s, first):
     out = [] if first else ['<p class="sep">—</p>']
+    pt = s.get("part")
+    if pt:  # a part divider (e.g. Part 1 · Design) before this section
+        out = [f'<div class="part" id="part-{e(pt["n"])}"><small>Part {e(pt["n"])}</small><b>{e(pt["name"])}</b>' + (f'<p>{e(pt["text"])}</p>' if pt.get("text") else "") + "</div>"]
     out.append(f'<section class="chapter" id="{e(s["id"])}"><h2>{e(s.get("title") or s["heading"])}</h2>')
     out += [f"<p>{e(p)}</p>" for p in s.get("body", [])]
     if s.get("cards"):
@@ -90,7 +93,8 @@ def sidebar(cur, by):
         chapters = ""
         if on:
             chapters = '<div class="nav-chapters">' + "".join(
-                f'<a class="nav-link" href="#{e(s["id"])}" data-spy="{e(s["id"])}">{e(s["heading"])}</a>' for s in cur["sections"]) + "</div>"
+                (f'<span class="nav-part">{e(s["part"]["n"])} · {e(s["part"]["name"])}</span>' if s.get("part") else "")
+                + f'<a class="nav-link" href="#{e(s["id"])}" data-spy="{e(s["id"])}">{e(s["heading"])}</a>' for s in cur["sections"]) + "</div>"
         groups.append(f'<div class="nav-group{" is-open" if on else ""}"><a class="nav-group-title" href="/work/{slug}.html"><i></i>{e(SHORT.get(slug, by[slug]["name"]))}</a>{chapters}</div>')
     grid = '<svg width="30" height="14" viewBox="0 0 30 14" fill="none" stroke="currentColor"><rect x=".5" y=".5" width="7.5" height="13" rx="1"/><rect x="11.25" y=".5" width="7.5" height="13" rx="1"/><rect x="22" y=".5" width="7.5" height="13" rx="1"/></svg>'
     return f"""<aside class="side" aria-label="Case studies">

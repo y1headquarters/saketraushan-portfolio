@@ -207,6 +207,61 @@ def flow(b):
     return _fig("flow", f"<ol>{steps}</ol>", b.get("caption"))
 
 
+def tree(b):
+    """Information architecture tree. nodes: [{name, note?, tag?, children?}] (tag: native|web|sheet|hidden)."""
+    def ul(nodes):
+        return "<ul>" + "".join(
+            f'<li><span class="ia-n{(" ia-" + n["tag"]) if n.get("tag") else ""}"><b>{e(n["name"])}</b>'
+            + (f'<small>{e(n["note"])}</small>' if n.get("note") else "") + (f'<em>{e(n["tag"])}</em>' if n.get("tag") else "") + "</span>"
+            + (ul(n["children"]) if n.get("children") else "") + "</li>" for n in nodes) + "</ul>"
+    legend = "".join(f'<span class="ia-key ia-{k}"><i></i>{v}</span>' for k, v in (b.get("legend") or {}).items())
+    return _fig("tree", (f'<div class="ia-legend">{legend}</div>' if legend else "") + f'<div class="ia">{ul(b["nodes"])}</div>', b.get("caption"))
+
+
+def userflows(b):
+    """One or more user flows. steps: [{name, kind: screen|action|decision|system|end|error, text?, alt?}]."""
+    icons = {"screen": "▢", "action": "●", "decision": "◆", "system": "⚙", "end": "✓", "error": "!"}
+    out = []
+    for f in b["flows"]:
+        steps = "".join(
+            f'<li class="uf-{st.get("kind", "screen")}"><i aria-hidden="true">{icons.get(st.get("kind", "screen"), "▢")}</i><div><b>{e(st["name"])}</b>'
+            + (f'<p>{e(st["text"])}</p>' if st.get("text") else "")
+            + "".join(f'<p class="uf-alt">↳ {e(a)}</p>' for a in (st.get("alt") or [])) + "</div></li>" for st in f["steps"])
+        cons = ""
+        if f.get("constraints"):
+            cons = '<div class="uf-cons"><b>Constraints</b><ul>' + "".join(f"<li>{e(c)}</li>" for c in f["constraints"]) + "</ul></div>"
+        out.append(f'<div class="uf"><div class="uf-head"><b>{e(f["name"])}</b>' + (f'<small>{e(f["goal"])}</small>' if f.get("goal") else "")
+                   + f'</div><ol>{steps}</ol>{cons}</div>')
+    legend = "".join(f'<span class="uf-key uf-{k}"><i>{v}</i>{k}</span>' for k, v in icons.items())
+    return _fig("userflows", f'<div class="uf-legend">{legend}</div><div class="uf-grid">' + "".join(out) + "</div>", b.get("caption"))
+
+
+def states(b):
+    """State machine: a main chain of states, plus side exits."""
+    chain = "".join(f'<li><b>{e(st["name"])}</b>' + (f'<small>{e(st["note"])}</small>' if st.get("note") else "") + "</li>" for st in b["states"])
+    exits = "".join(f'<li><span>{e(x["from"])}</span><i>→</i><span class="st-to">{e(x["to"])}</span><small>{e(x.get("label", ""))}</small></li>' for x in (b.get("exits") or []))
+    return _fig("states", f'<ol class="st-chain">{chain}</ol>' + (f'<ul class="st-exits">{exits}</ul>' if exits else ""), b.get("caption"))
+
+
+def heuristics(b):
+    rows = "".join(f'<li><span>{i + 1:02d}</span><b>{e(h["name"])}</b><p>{e(h["how"])}</p></li>' for i, h in enumerate(b["items"]))
+    return _fig("heuristics", f"<ol>{rows}</ol>", b.get("caption"))
+
+
+def arch(b):
+    """Layered architecture diagram: layers top to bottom, each with components."""
+    layers = "".join(
+        f'<div class="ar-layer"><b>{e(l["name"])}</b><ul>' + "".join(f'<li>{e(c)}</li>' for c in l["items"]) + "</ul></div>"
+        + ('<div class="ar-arrow" aria-hidden="true">↓</div>' if i < len(b["layers"]) - 1 else "") for i, l in enumerate(b["layers"]))
+    return _fig("arch", layers, b.get("caption"))
+
+
+def chips(b):
+    """Labelled groups of short tags (e.g. a tech stack)."""
+    groups = "".join(f'<div class="ch-g"><b>{e(g["name"])}</b><ul>' + "".join(f"<li>{e(x)}</li>" for x in g["items"]) + "</ul></div>" for g in b["groups"])
+    return _fig("chips", groups, b.get("caption"))
+
+
 def render(blocks):
     return "".join(globals()[b["type"]](b) for b in (blocks or []))
 
