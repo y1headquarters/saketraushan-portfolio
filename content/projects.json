@@ -543,7 +543,7 @@
         "heading": "Workshops",
         "title": "Premortem and sailboat",
         "body": [
-          "Premortem. We imagined it was December 2025 and things had gone badly wrong, then each of us wrote down every reason why. It is a cheap way to see risks while there is still time to act. My own notes were about market need and the business model; the team’s were about trust, onboarding, focus and measurement. Seeing them side by side was the point."
+          "Premortem. We imagined it was December 2025 and things had gone badly wrong, then each of us wrote down every reason why. It is a cheap way to see risks while there is still time to act. My own notes were about trust and the business model; the team’s were about reliability, onboarding, focus and measurement. Seeing them side by side was the point."
         ],
         "images": [
           {
@@ -593,27 +593,27 @@
             },
             "groups": [
               {
-                "theme": "No real market need or business model",
+                "theme": "Trust and business model risks",
                 "notes": [
                   {
                     "by": "Founder",
-                    "text": "Solved a problem nobody would pay for. Nice to have, not must have."
+                    "text": "People don’t trust a new name with their savings, however good the rate."
                   },
                   {
                     "by": "Founder",
-                    "text": "Revenue per customer never covered the cost to acquire one."
+                    "text": "Thin margins on deposits never cover the cost of winning a customer."
                   },
                   {
                     "by": "Founder",
-                    "text": "Wrong timing: the market wasn’t ready, or regulation changed under us."
+                    "text": "A partner changes its terms or API and a product disappears overnight."
                   },
                   {
                     "by": "Founder",
-                    "text": "A bigger player shipped the same thing free, bundled into their platform."
+                    "text": "KYC and compliance rules change faster than we can ship."
                   },
                   {
                     "by": "Founder",
-                    "text": "Ran out of runway before we found product-market fit."
+                    "text": "We stay a one-product deposit app while bigger platforms bundle it in."
                   }
                 ]
               },
