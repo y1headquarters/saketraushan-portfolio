@@ -570,7 +570,7 @@
         "viz": [
           {
             "type": "board",
-            "caption": "Our premortem board: 23 notes, grouped into eight themes. Authors shown by role.",
+            "caption": "Our premortem board: 22 notes, grouped into eight themes. Authors shown by role.",
             "roles": {
               "Founder": "#fbd8b4",
               "Product": "#bdeee8",
@@ -595,10 +595,6 @@
               {
                 "theme": "Trust and business model risks",
                 "notes": [
-                  {
-                    "by": "Founder",
-                    "text": "People don’t trust a new name with their savings, however good the rate."
-                  },
                   {
                     "by": "Founder",
                     "text": "Thin margins on deposits never cover the cost of winning a customer."
@@ -1368,7 +1364,6 @@
                 ],
                 "constraints": [
                   "Indian mobile number linked to PAN and Aadhaar",
-                  "Must be 18 or older",
                   "Passkey login available after the first sign-in"
                 ]
               },
