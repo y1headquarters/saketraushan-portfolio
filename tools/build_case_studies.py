@@ -10,6 +10,9 @@ Usage:  python3 tools/build_case_studies.py [slug ...]   (no args = every publis
 """
 import html, json, os, re, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import case_viz  # noqa: E402  research charts + UX diagrams (section "viz" blocks)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORDER = ["raushco", "car-subscription", "contactless-retail", "customer-purchase-account"]
 SHORT = {"raushco": "Y1 Money → Raushco", "car-subscription": "Maruti Suzuki Subscribe",
@@ -61,6 +64,7 @@ def section(s, first):
     bullets = (s.get("list") or []) + (s.get("findings") or [])
     if bullets:
         out.append("<ul>" + "".join(f"<li>{e(b)}</li>" for b in bullets) + "</ul>")
+    out.append(case_viz.render(s.get("viz")))
     if s.get("slipbook"):
         out.append(slipbook(s["slipbook"]))
     out.append(stats(s.get("stats")))
@@ -192,6 +196,7 @@ def main():
         index.append({"href": f"/work/{slug}.html", "project": label, "title": p["name"], "text": p.get("summary", "")})
         for s in p["sections"]:
             text = " ".join(s.get("body", []) + (s.get("list") or []) + [f'{c.get("label", "")}: {c.get("text", "")}' for c in (s.get("cards") or [])])
+            text = (text + " " + case_viz.text(s.get("viz"))).strip()
             index.append({"href": f"/work/{slug}.html#{s['id']}", "project": label, "title": s.get("title") or s["heading"], "text": text})
     out = os.path.join(ROOT, "work", "search.json")
     open(out, "w").write(json.dumps(index, ensure_ascii=False))

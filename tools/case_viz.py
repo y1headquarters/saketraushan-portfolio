@@ -1,0 +1,208 @@
+"""Visual blocks for case studies: research charts and UX diagrams, rendered as plain HTML + inline SVG.
+
+A section in content/projects.json can carry  "viz": [{"type": "<name>", ...data}]  and each block is
+rendered by the function of that name below. Everything is static markup styled by css/case.css (.viz-*),
+so it prints, scales and stays readable without JavaScript.
+"""
+import html
+
+e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
+
+
+def _fig(kind, inner, caption=None, wide=False):
+    cap = f'<figcaption>{e(caption)}</figcaption>' if caption else ""
+    return f'<figure class="viz viz-{kind}{" viz-wide" if wide else ""}">{inner}{cap}</figure>'
+
+
+def funnel(b):
+    """Horizontal funnel. steps: [{label, value}] -> bar width relative to the first step."""
+    top = max(s["value"] for s in b["steps"]) or 1
+    rows = []
+    for i, s in enumerate(b["steps"]):
+        pct = s["value"] / top * 100
+        share = "" if i == 0 else f'<em>{s["value"] / top * 100:.0f}% of {e(b["steps"][0]["label"].lower())}</em>' if pct >= 1 else f'<em>{s["value"] / top * 100:.1f}% of {e(b["steps"][0]["label"].lower())}</em>'
+        rows.append(f'<div class="fn-row{" is-drop" if s.get("highlight") else ""}"><span class="fn-label">{e(s["label"])}</span>'
+                    f'<span class="fn-track"><i style="width:{max(pct, 1.2):.2f}%"></i></span>'
+                    f'<b>{e(s["value"])}</b>{share}</div>')
+    return _fig("funnel", "".join(rows), b.get("caption"))
+
+
+def process(b):
+    """Double Diamond: four phases, each with the methods used in it."""
+    svg = ('<svg viewBox="0 0 700 120" aria-hidden="true" preserveAspectRatio="none">'
+           '<path d="M2 60 L176 4 L350 60 L176 116 Z" class="dd-a"/><path d="M350 60 L524 4 L698 60 L524 116 Z" class="dd-b"/>'
+           '<line x1="176" y1="4" x2="176" y2="116" class="dd-l"/><line x1="524" y1="4" x2="524" y2="116" class="dd-l"/></svg>')
+    cols = "".join(
+        f'<div><b>{e(p["phase"])}</b><small>{e(p.get("mode", ""))}</small><ul>' + "".join(f"<li>{e(m)}</li>" for m in p["methods"]) + "</ul></div>"
+        for p in b["phases"])
+    return _fig("process", f'<div class="dd-shape">{svg}</div><div class="dd-cols">{cols}</div>', b.get("caption"))
+
+
+def usability(b):
+    """Task-by-participant result grid (pass / partial / fail / n-a)."""
+    head = "<tr><th></th>" + "".join(f'<th scope="col">{e(t)}</th>' for t in b["tasks"]) + "</tr>"
+    label = {"pass": "Pass", "partial": "Partial", "fail": "Fail", "na": "N/A"}
+    body = "".join(
+        f'<tr><th scope="row">{e(p["name"])}<small>{e(p.get("who", ""))}</small></th>'
+        + "".join(f'<td><span class="ut ut-{r}">{label[r]}</span></td>' for r in p["results"]) + "</tr>"
+        for p in b["people"])
+    legend = "".join(f'<span class="ut ut-{k}">{v}</span>' for k, v in label.items())
+    return _fig("usability", f'<div class="viz-scroll"><table>{head}{body}</table></div><div class="ut-legend">{legend}</div>', b.get("caption"))
+
+
+def sailboat(b):
+    """Sailboat retro: island = goals, wind/sail = drivers, anchor = barriers."""
+    svg = ('<svg class="sb-art" viewBox="0 0 640 230" aria-hidden="true">'
+           '<path d="M0 168 Q40 160 80 168 T160 168 T240 168 T320 168 T400 168 T480 168 T560 168 T640 168 V230 H0Z" class="sa-sea"/>'
+           '<path d="M470 168 Q520 112 600 168 Z" class="sa-island"/><path d="M530 136 v-34" class="sa-tree"/><path d="M530 104 q-14 -8 -26 2 M530 104 q12 -10 26 0 M530 104 q-4 -14 6 -22" class="sa-tree"/>'
+           '<path d="M150 160 L300 160 L282 184 L168 184 Z" class="sa-hull"/><path d="M226 160 V54" class="sa-mast"/>'
+           '<path d="M230 60 Q292 104 284 152 L230 152 Z" class="sa-sail"/><path d="M222 72 Q178 116 186 152 L222 152 Z" class="sa-sail sa-sail2"/>'
+           '<path d="M28 70 q26 -12 52 0 M40 92 q26 -12 52 0 M20 48 q22 -10 44 0" class="sa-wind"/>'
+           '<path d="M192 184 V212" class="sa-rope"/><path d="M182 222 q10 8 20 0 M192 212 v12 M186 214 h12" class="sa-anchor"/></svg>')
+    def col(cls, title, sub, items):
+        return (f'<div class="sa-col sa-{cls}"><b>{e(title)}</b><small>{e(sub)}</small><ul>'
+                + "".join(f"<li>{e(i)}</li>" for i in items) + "</ul></div>")
+    cols = col("goals", "Island · goals", "Where we are heading", b["goals"]) + \
+        col("drivers", "Wind · drivers", "What pushes us forward", b["drivers"]) + \
+        col("barriers", "Anchor · barriers", "What holds us back", b["barriers"])
+    return _fig("sailboat", svg + f'<div class="sa-cols">{cols}</div>', b.get("caption"))
+
+
+def themes(b):
+    """Grouped themes (e.g. premortem clusters) with a count of notes per theme."""
+    top = max(t.get("count", 1) for t in b["themes"]) or 1
+    rows = "".join(
+        f'<li><span class="th-name">{e(t["name"])}</span><span class="th-bar"><i style="width:{t.get("count", 1) / top * 100:.0f}%"></i></span>'
+        f'<b>{e(t.get("count", ""))}</b><small>{e(t.get("note", ""))}</small></li>' for t in b["themes"])
+    return _fig("themes", f'<ul>{rows}</ul>', b.get("caption"))
+
+
+def personas(b):
+    """Mind-map personas: a centre node with four branches each."""
+    out = []
+    for p in b["people"]:
+        br = p["branches"]
+        def node(k, side):
+            items = "".join(f"<li>{e(x)}</li>" for x in br[k])
+            return f'<div class="mm-node mm-{side}"><b>{e(k)}</b><ul>{items}</ul></div>'
+        keys = list(br.keys())
+        left, right = keys[:2], keys[2:4]
+        lines = ('<svg class="mm-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'
+                 '<path d="M50 50 C38 50 34 22 24 22"/><path d="M50 50 C38 50 34 78 24 78"/>'
+                 '<path d="M50 50 C62 50 66 22 76 22"/><path d="M50 50 C62 50 66 78 76 78"/></svg>')
+        centre = (f'<div class="mm-centre"><span class="mm-av" style="--c:{e(p.get("color", "#5266EB"))}">{e(p["initials"])}</span>'
+                  f'<b>{e(p["name"])}</b><small>{e(p["sub"])}</small>'
+                  + (f'<q>{e(p["quote"])}</q>' if p.get("quote") else "") + "</div>")
+        out.append(f'<div class="mm">{lines}<div class="mm-col">{node(left[0], "l")}{node(left[1], "l")}</div>{centre}'
+                   f'<div class="mm-col">{node(right[0], "r")}{node(right[1], "r")}</div></div>'
+                   + (f'<p class="mm-basis">{e(p["basis"])}</p>' if p.get("basis") else ""))
+    return _fig("personas", "".join(out), b.get("caption"))
+
+
+def journey(b):
+    """Journey map: an emotion curve (before vs after) over stages, then rows of detail per stage."""
+    n = len(b["stages"])
+    w, h, pad = 700, 150, 18
+    xs = [pad + (w - 2 * pad) * (i + .5) / n for i in range(n)]
+    def y(v):  # v in -2..2
+        return h / 2 - v * (h / 2 - pad) / 2
+    def line(vals, cls):
+        pts = " ".join(f"{xs[i]:.1f},{y(v):.1f}" for i, v in enumerate(vals))
+        dots = "".join(f'<circle cx="{xs[i]:.1f}" cy="{y(v):.1f}" r="4.5"/>' for i, v in enumerate(vals))
+        return f'<g class="jm-{cls}"><polyline points="{pts}"/>{dots}</g>'
+    grid = "".join(f'<line x1="{x:.1f}" y1="6" x2="{x:.1f}" y2="{h - 6}" class="jm-g"/>' for x in xs)
+    curve = (f'<svg viewBox="0 0 {w} {h}" class="jm-curve" role="img" aria-label="{e(b.get("curve_label", "Emotion across the journey"))}">'
+             f'<line x1="0" y1="{h / 2}" x2="{w}" y2="{h / 2}" class="jm-mid"/>{grid}'
+             + "".join(line(c["values"], c["cls"]) for c in b["curves"]) + "</svg>")
+    legend = "".join(f'<span class="jm-key jm-{c["cls"]}"><i></i>{e(c["label"])}</span>' for c in b["curves"])
+    head = "".join(f'<th scope="col">{e(s)}</th>' for s in b["stages"])
+    rows = "".join(
+        f'<tr><th scope="row">{e(r["label"])}</th>' + "".join(f"<td>{e(c)}</td>" for c in r["cells"]) + "</tr>"
+        for r in b["rows"])
+    table = f'<table><thead><tr><th></th>{head}</tr></thead><tbody><tr class="jm-curve-row"><th scope="row">Feeling</th><td colspan="{n}">{curve}</td></tr>{rows}</tbody></table>'
+    return _fig("journey", f'<div class="jm-legend">{legend}</div><div class="viz-scroll">{table}</div>', b.get("caption"), wide=True)
+
+
+def principles(b):
+    items = "".join(f'<li><span>{i + 1:02d}</span><b>{e(p["name"])}</b><p>{e(p["text"])}</p></li>' for i, p in enumerate(b["items"]))
+    return _fig("principles", f"<ol>{items}</ol>", b.get("caption"))
+
+
+def products(b):
+    """Product ecosystem: groups of products around one home."""
+    groups = "".join(
+        f'<div class="pe-group"><b>{e(g["name"])}</b><small>{e(g.get("job", ""))}</small><ul>'
+        + "".join(f'<li{" class=is-soon" if isinstance(x, dict) and x.get("soon") else ""}>{e(x["name"] if isinstance(x, dict) else x)}'
+                  + ('<em>soon</em>' if isinstance(x, dict) and x.get("soon") else "") + "</li>" for x in g["items"])
+        + "</ul></div>" for g in b["groups"])
+    hub = f'<div class="pe-hub"><b>{e(b["hub"])}</b><small>{e(b.get("hub_sub", ""))}</small></div>'
+    return _fig("products", hub + f'<div class="pe-grid">{groups}</div>', b.get("caption"))
+
+
+def positioning(b):
+    """2x2 positioning map. players: [{name, x, y (0..1), era, closed?, us?}]."""
+    W, H, P = 640, 420, 40
+    def px(v): return P + v * (W - 2 * P)
+    def py(v): return H - P - v * (H - 2 * P)
+    ax = b["axes"]
+    dots = []
+    for p in b["players"]:
+        cls = "pm-us" if p.get("us") else ("pm-closed" if p.get("closed") else "pm-them")
+        x, y_ = px(p["x"]), py(p["y"])
+        anchor = "end" if p["x"] > .78 else "start"
+        dx = -12 if anchor == "end" else 12
+        label = e(p["name"]) + (" (closed)" if p.get("closed") else "")
+        dots.append(f'<g class="{cls}"><circle cx="{x:.0f}" cy="{y_:.0f}" r="{9 if p.get("us") else 7}"/>'
+                    f'<text x="{x + dx:.0f}" y="{y_ + 4:.0f}" text-anchor="{anchor}">{label}</text>'
+                    + (f'<text x="{x + dx:.0f}" y="{y_ + 19:.0f}" text-anchor="{anchor}" class="pm-era">{e(p["era"])}</text>' if p.get("era") else "") + "</g>")
+    if b.get("arrow"):
+        a, z = b["arrow"]
+        dots.insert(0, f'<path d="M{px(a[0]):.0f} {py(a[1]):.0f} L{px(z[0]):.0f} {py(z[1]):.0f}" class="pm-arrow" marker-end="url(#pm-head)"/>')
+    svg = (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{e(b.get("label", "Positioning map"))}">'
+           '<defs><marker id="pm-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z"/></marker></defs>'
+           f'<rect x="{P}" y="{P}" width="{W - 2 * P}" height="{H - 2 * P}" class="pm-box"/>'
+           f'<line x1="{W / 2}" y1="{P}" x2="{W / 2}" y2="{H - P}" class="pm-axis"/><line x1="{P}" y1="{H / 2}" x2="{W - P}" y2="{H / 2}" class="pm-axis"/>'
+           f'<text x="{P}" y="{H - 12}" class="pm-ax">← {e(ax["x"][0])}</text><text x="{W - P}" y="{H - 12}" text-anchor="end" class="pm-ax">{e(ax["x"][1])} →</text>'
+           f'<text x="{P}" y="{P - 14}" class="pm-ax">↑ {e(ax["y"][1])}</text><text x="{P + 10}" y="{H - P - 12}" class="pm-ax">↓ {e(ax["y"][0])}</text>'
+           + "".join(dots) + "</svg>")
+    return _fig("positioning", svg, b.get("caption"))
+
+
+def milestones(b):
+    """Simple growth chart through a few real milestones (no invented points in between)."""
+    W, H, P, B = 640, 240, 30, 34
+    pts = b["points"]
+    top = max(p["value"] for p in pts) or 1
+    xmax = max(p["x"] for p in pts) or 1
+    def px(v): return P + 20 + v / xmax * (W - 2 * P - 60)
+    def py(v): return H - B - v / top * (H - B - P - 10)
+    path = " ".join(f"{'M' if i == 0 else 'L'}{px(p['x']):.0f} {py(p['value']):.0f}" for i, p in enumerate(pts))
+    area = path + f" L{px(pts[-1]['x']):.0f} {H - B} L{px(pts[0]['x']):.0f} {H - B} Z"
+    marks = "".join(
+        f'<g><circle cx="{px(p["x"]):.0f}" cy="{py(p["value"]):.0f}" r="5"/>'
+        f'<text x="{px(p["x"]):.0f}" y="{py(p["value"]) - 14:.0f}" text-anchor="middle" class="ms-v">{e(p["label"])}</text>'
+        f'<text x="{px(p["x"]):.0f}" y="{H - 12}" text-anchor="middle" class="ms-x">{e(p["when"])}</text></g>' for p in pts)
+    svg = (f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{e(b.get("label", "Growth milestones"))}">'
+           f'<line x1="{P}" y1="{H - B}" x2="{W - P}" y2="{H - B}" class="ms-base"/><path d="{area}" class="ms-area"/><path d="{path}" class="ms-line"/>{marks}</svg>')
+    return _fig("milestones", svg, b.get("caption"))
+
+
+def render(blocks):
+    return "".join(globals()[b["type"]](b) for b in (blocks or []))
+
+
+def text(blocks):
+    """Plain text of every block, for the search index and read time."""
+    out = []
+    def walk(v):
+        if isinstance(v, str):
+            out.append(v)
+        elif isinstance(v, dict):
+            for k, x in v.items():
+                if k not in ("type", "color", "cls", "x", "y", "values", "value", "arrow", "initials"):
+                    walk(x)
+        elif isinstance(v, list):
+            for x in v:
+                walk(x)
+    walk(blocks or [])
+    return " ".join(out)
