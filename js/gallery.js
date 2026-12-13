@@ -1,6 +1,6 @@
 /* Horizontal galleries: arrows, drag-to-scroll, wheel support and an end fade. */
 (() => {
-  document.querySelectorAll('.gallery:not(.wide)').forEach((g) => {
+  document.querySelectorAll('.gallery:not(.wide):not(.grid):not(.grid3)').forEach((g) => {
     const wrap = document.createElement('div'); wrap.className = 'gal-wrap';
     g.parentNode.insertBefore(wrap, g); wrap.append(g);
     const nav = document.createElement('div'); nav.className = 'gal-nav';

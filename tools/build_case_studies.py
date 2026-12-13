@@ -14,9 +14,13 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import case_viz  # noqa: E402  research charts + UX diagrams (section "viz" blocks)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ORDER = ["raushco", "car-subscription", "contactless-retail", "customer-purchase-account"]
+ORDER = ["raushco", "compounding-blueprint", "car-subscription", "contactless-retail", "customer-purchase-account", "tizen-community-forum",
+         "tctd-iit-bombay", "broadcast-media", "ayurvedachary", "uncle-moo", "typo-book", "verbatim", "dissecting-design", "save-the-earth", "india-post"]
 SHORT = {"raushco": "Y1 Money → Raushco", "car-subscription": "Maruti Suzuki Subscribe",
-         "contactless-retail": "Max & Lifestyle Buddy", "customer-purchase-account": "Customer Purchase & Account"}
+         "contactless-retail": "Max & Lifestyle Buddy", "customer-purchase-account": "Customer Purchase & Account",
+         "compounding-blueprint": "The Compounding Blueprint", "tizen-community-forum": "Samsung · TIZEN Forum", "tctd-iit-bombay": "TCTD, IIT Bombay",
+         "broadcast-media": "Broadcast Media", "ayurvedachary": "Ayurvedachary", "uncle-moo": "Uncle Moo", "typo-book": "The Typo Book",
+         "verbatim": "VERBATIM", "dissecting-design": "Dissecting Design", "save-the-earth": "Save the Earth", "india-post": "India Post"}
 SITE = "https://saketraushan.com"
 MARK = ('<svg viewBox="0 0 32 32" aria-hidden="true"><g fill="#fff"><rect x="12.23" y="5.85" width="11.8" height="3.3" rx="1.1"/>'
         '<rect x="7.98" y="10.1" width="3.3" height="3.3" rx="1.1"/><rect x="12.23" y="14.35" width="7.55" height="3.3" rx="1.1"/>'
@@ -25,7 +29,7 @@ MARK = ('<svg viewBox="0 0 32 32" aria-hidden="true"><g fill="#fff"><rect x="12.
 e = lambda s: html.escape(str(s or ""), quote=True)
 
 
-def gallery(images):
+def gallery(images, layout=None):
     if not images:
         return ""
     wide = all(not im["src"].split("/")[-1].startswith(("ui-", "screen")) for im in images) and (len(images) <= 3 or "raushco-brand" in images[0]["src"])
@@ -35,6 +39,8 @@ def gallery(images):
         + "</figure>"
         for im in images
     )
+    if layout in ("grid", "wide", "grid3"):
+        return f'<div class="gallery {layout}">{figs}</div>'
     return f'<div class="gallery{" wide" if wide else ""}">{figs}</div>'
 
 
@@ -71,7 +77,11 @@ def section(s, first):
     if s.get("slipbook"):
         out.append(slipbook(s["slipbook"]))
     out.append(stats(s.get("stats")))
-    out.append(gallery(s.get("images")))
+    out.append(gallery(s.get("images"), s.get("layout")))
+    if s.get("longform"):  # a tall presentation board, split into slices and stacked seamlessly
+        out.append('<div class="longform">' + "".join(f'<img src="{e(x)}" alt="" loading="lazy">' for x in s["longform"]) + "</div>")
+    if s.get("links"):
+        out.append('<p class="links">' + "".join(f'<a class="btn" href="{e(l["href"])}" target="_blank" rel="noopener">{e(l["label"])} ↗</a>' for l in s["links"]) + "</p>")
     q = s.get("quote")
     if q:
         out.append(f'<blockquote>“{e(q["text"])}”<cite>{e(q.get("author"))}{(" · " + e(q.get("role"))) if q.get("role") else ""}</cite></blockquote>')

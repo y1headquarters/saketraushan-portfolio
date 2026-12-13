@@ -2952,5 +2952,729 @@
       }
     ],
     "card_image": "/assets/work/customer-purchase-account/home-card.webp"
+  },
+  {
+    "slug": "compounding-blueprint",
+    "name": "The Compounding Blueprint",
+    "client": "Author · Notion Press",
+    "years": "2025",
+    "role": "Author; writing, structure and cover direction",
+    "tags": [
+      "Book",
+      "Personal finance",
+      "Writing"
+    ],
+    "summary": "A book I wrote and published during my entrepreneurial journey: how small, consistent efforts compound, in money, health, relationships and personal growth.",
+    "metric": {
+      "value": "78",
+      "caption": "pages, in paperback and Kindle"
+    },
+    "cover": "/assets/work/compounding-blueprint/cover.jpg",
+    "card_image": "/assets/work/compounding-blueprint/cover.jpg",
+    "tools": "Writing, Notion Press",
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "Overview",
+        "title": "Start small. Stay consistent. Think big.",
+        "body": [
+          "What if the smallest changes you make today could transform your life? The Compounding Blueprint is about the principle behind exponential growth, not just in wealth, but in health, relationships and personal growth.",
+          "I wrote it while building Y1, for the same people I was building for: anyone who believes safe, steady habits can’t build wealth. Through stories, practical strategies and real examples, it shows how to apply compounding to your finances, your productivity and your relationships, and the habits, mindset and discipline it takes."
+        ],
+        "cards": [
+          {
+            "label": "Published",
+            "text": "15 January 2025, Notion Press"
+          },
+          {
+            "label": "Formats",
+            "text": "Paperback and Kindle, 78 pages"
+          },
+          {
+            "label": "Theme",
+            "text": "Compounding in money, health, relationships and growth"
+          },
+          {
+            "label": "Why",
+            "text": "The same belief behind Y1: small, safe, consistent steps build real wealth."
+          }
+        ],
+        "quote": {
+          "text": "Success isn’t built in a day. It’s built daily.",
+          "author": "The Compounding Blueprint"
+        },
+        "links": [
+          {
+            "label": "Buy on Amazon",
+            "href": "https://www.amazon.in/Compounding-Blueprint-Start-small-consistent-ebook/dp/B0DTHMQKD6"
+          },
+          {
+            "label": "Read on Kindle",
+            "href": "https://www.amazon.in/dp/B0DTHMQKD6"
+          },
+          {
+            "label": "Buy on Flipkart",
+            "href": "https://www.flipkart.com/the-compounding-blueprint/p/itm66a606730d47a"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tizen-community-forum",
+    "name": "TIZEN Community Forum",
+    "client": "Samsung R&D Institute India, Bangalore",
+    "years": "2016",
+    "role": "UX/UI designer; sponsored degree project",
+    "tags": [
+      "Samsung",
+      "UX research",
+      "Community"
+    ],
+    "summary": "My sponsored degree project at Samsung R&D Institute India, Bangalore, for Symbiosis Institute of Design: rethinking the TIZEN community forum, from research and heuristic evaluation to personas, service design and the interface.",
+    "cover": "/assets/work/tizen-community-forum/01.jpg",
+    "card_image": "/assets/work/tizen-community-forum/01.jpg",
+    "tools": "Photoshop, Illustrator",
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "Overview",
+        "title": "A sponsored degree project at Samsung R&D",
+        "body": [
+          "The brief came from Samsung R&D Institute India (SRI-B): make the TIZEN community forum a place people want to come back to. The project ran as my final degree project at Symbiosis Institute of Design, April 2016.",
+          "The full project is under a non-disclosure agreement, so this is a glimpse of the process and the work."
+        ],
+        "cards": [
+          {
+            "label": "Sponsor",
+            "text": "Samsung R&D Institute India, Bangalore"
+          },
+          {
+            "label": "Programme",
+            "text": "Degree project, Symbiosis Institute of Design"
+          },
+          {
+            "label": "Scope",
+            "text": "Research, strategy, information architecture and UI"
+          },
+          {
+            "label": "Note",
+            "text": "Under NDA: only a glimpse is shared"
+          }
+        ]
+      },
+      {
+        "id": "process",
+        "heading": "Process",
+        "title": "How the project ran",
+        "list": [
+          "Project statement: the problem, the solution, benefits, MVP ideation and checklists, target users, tone and emotions.",
+          "Research and analysis: a blueprint of the existing forum, a heuristic evaluation against Nielsen’s ten usability heuristics, metric analysis, competitor and consumer studies.",
+          "Synthesis: problems, needs, motivations and emotions, personas and scenarios, a study of colour, and service design thinking.",
+          "Strategy: a single core idea, ecosystem mapping and featured listings, then the interface."
+        ]
+      },
+      {
+        "id": "work",
+        "heading": "The work",
+        "title": "A glimpse of the work",
+        "images": [
+          {
+            "src": "/assets/work/tizen-community-forum/01.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/02.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/03.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/04.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/05.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/06.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/07.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/08.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/09.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/10.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/11.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/12.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/13.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/14.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/15.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/16.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/17.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/18.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/19.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/20.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/21.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/22.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/23.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/24.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/25.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tizen-community-forum/26.jpg",
+            "caption": ""
+          }
+        ],
+        "layout": "grid"
+      }
+    ]
+  },
+  {
+    "slug": "tctd-iit-bombay",
+    "name": "Tata Centre for Technology and Design, IIT Bombay",
+    "client": "Tata Centre for Technology and Design, IIT Bombay",
+    "years": "2016–2017",
+    "role": "Visual designer; branding, game and campaign design",
+    "tags": [
+      "Branding",
+      "Game design",
+      "Health"
+    ],
+    "summary": "A rebrand for the Tata Centre for Technology and Design at IIT Bombay, the visual design of CHEMIO, a periodic-table card game for 10 to 12-year-olds that went to market in CBSE schools, and a cervical cancer awareness campaign.",
+    "metric": {
+      "value": "58",
+      "caption": "cards designed for CHEMIO, with 30 illustrations"
+    },
+    "cover": "/assets/work/tctd-iit-bombay/cervical-01.jpg",
+    "card_image": "/assets/work/tctd-iit-bombay/chemio-01.jpg",
+    "tools": "Photoshop, Illustrator",
+    "sections": [
+      {
+        "id": "rebrand",
+        "heading": "Rebrand",
+        "title": "A new identity for the centre",
+        "body": [
+          "A rebrand for the Tata Centre for Technology and Design at IIT Bombay: the mark, the logotype and type, colour, and the system across stationery and merchandise."
+        ],
+        "longform": [
+          "/assets/work/tctd-iit-bombay/brand-01-1.jpg",
+          "/assets/work/tctd-iit-bombay/brand-01-2.jpg",
+          "/assets/work/tctd-iit-bombay/brand-01-3.jpg",
+          "/assets/work/tctd-iit-bombay/brand-01-4.jpg",
+          "/assets/work/tctd-iit-bombay/brand-01-5.jpg",
+          "/assets/work/tctd-iit-bombay/brand-01-6.jpg",
+          "/assets/work/tctd-iit-bombay/brand-01-7.jpg",
+          "/assets/work/tctd-iit-bombay/brand-01-8.jpg",
+          "/assets/work/tctd-iit-bombay/brand-01-9.jpg",
+          "/assets/work/tctd-iit-bombay/brand-01-10.jpg"
+        ]
+      },
+      {
+        "id": "chemio",
+        "heading": "CHEMIO",
+        "title": "CHEMIO, a game based on the periodic table",
+        "body": [
+          "CHEMIO is a playing-card game inspired by the periodic table, made for students in 7th and 8th standard, around 10 to 12 years old, though anyone can play.",
+          "I designed all 58 cards in three sets: elements 1 to 30, each with atomic number, mass, valency, symbol, name, an illustration and a fact; four blank cards; and ten wild cards featuring legends of chemistry. Each element’s illustration comes from something made with it, lithium is a battery, and each card’s colour reflects the element’s character.",
+          "The game went to market as the centre’s first product, in CBSE schools and beyond."
+        ],
+        "cards": [
+          {
+            "label": "Audience",
+            "text": "Students aged 10 to 12"
+          },
+          {
+            "label": "Cards",
+            "text": "58 in three sets, 30 illustrated elements"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/work/tctd-iit-bombay/chemio-01.jpg",
+            "caption": ""
+          }
+        ],
+        "layout": "wide",
+        "longform": [
+          "/assets/work/tctd-iit-bombay/chemio-02-1.jpg",
+          "/assets/work/tctd-iit-bombay/chemio-02-2.jpg",
+          "/assets/work/tctd-iit-bombay/chemio-02-3.jpg",
+          "/assets/work/tctd-iit-bombay/chemio-02-4.jpg"
+        ]
+      },
+      {
+        "id": "cervical",
+        "heading": "Cervical cancer campaign",
+        "title": "Don’t be afraid. Just speak out.",
+        "body": [
+          "An awareness campaign for the centre: who should get checked and how often, the symptoms to watch for, and the risk factors, in plain words, with women at the centre of the image."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/tctd-iit-bombay/cervical-01.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tctd-iit-bombay/cervical-02.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/tctd-iit-bombay/cervical-03.jpg",
+            "caption": ""
+          }
+        ],
+        "layout": "grid"
+      }
+    ]
+  },
+  {
+    "slug": "broadcast-media",
+    "name": "Broadcast Media",
+    "client": "Broadcast Media (freelance)",
+    "years": "2015–2016",
+    "role": "Brand and web designer; freelance",
+    "tags": [
+      "Branding",
+      "Web design",
+      "Entertainment PR"
+    ],
+    "summary": "A rebrand and website for Broadcast Media, a PR firm that runs promotions for films and shows. The site tells the story of a celebrity’s promotional journey, the way the firm actually works.",
+    "cover": "/assets/work/broadcast-media/brand-01-1.jpg",
+    "card_image": "/assets/work/broadcast-media/web-01-1.jpg",
+    "tools": "Photoshop, Illustrator",
+    "sections": [
+      {
+        "id": "branding",
+        "heading": "Branding",
+        "title": "Rebranding a PR firm",
+        "body": [
+          "The brief: rebrand a PR firm that handles promotional activity for movies and shows. The identity had to feel like entertainment, and still read as a serious agency."
+        ],
+        "longform": [
+          "/assets/work/broadcast-media/brand-01-1.jpg",
+          "/assets/work/broadcast-media/brand-01-2.jpg",
+          "/assets/work/broadcast-media/brand-01-3.jpg",
+          "/assets/work/broadcast-media/brand-01-4.jpg",
+          "/assets/work/broadcast-media/brand-01-5.jpg"
+        ]
+      },
+      {
+        "id": "website",
+        "heading": "Website",
+        "title": "A website that tells the journey",
+        "body": [
+          "As part of the rebrand, the website recreates the visual story of a celebrity’s journey through a promotion, to show the work the firm does instead of listing it."
+        ],
+        "longform": [
+          "/assets/work/broadcast-media/web-01-1.jpg",
+          "/assets/work/broadcast-media/web-01-2.jpg",
+          "/assets/work/broadcast-media/web-01-3.jpg",
+          "/assets/work/broadcast-media/web-01-4.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ayurvedachary",
+    "name": "Ayurvedachary",
+    "client": "Ayurvedachary (freelance)",
+    "years": "2016",
+    "role": "Brand and UI designer; freelance",
+    "tags": [
+      "Healthcare",
+      "Branding",
+      "UI/UX"
+    ],
+    "summary": "Branding and interface design for Ayurvedachary, an Ayurveda healthcare platform: consult anytime, anywhere.",
+    "cover": "/assets/work/ayurvedachary/01-1.jpg",
+    "card_image": "/assets/work/ayurvedachary/01-1.jpg",
+    "tools": "Photoshop, Illustrator",
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "Overview",
+        "title": "Consult anytime, anywhere",
+        "body": [
+          "Ayurvedachary set out to make Ayurvedic consultation available anytime, anywhere. I designed the brand and the interface."
+        ],
+        "longform": [
+          "/assets/work/ayurvedachary/01-1.jpg",
+          "/assets/work/ayurvedachary/01-2.jpg",
+          "/assets/work/ayurvedachary/01-3.jpg",
+          "/assets/work/ayurvedachary/01-4.jpg",
+          "/assets/work/ayurvedachary/01-5.jpg",
+          "/assets/work/ayurvedachary/01-6.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "uncle-moo",
+    "name": "Uncle Moo: Bonjour Shake",
+    "client": "Uncle Moo (freelance)",
+    "years": "2016",
+    "role": "Packaging and identity designer; freelance",
+    "tags": [
+      "Packaging",
+      "Identity",
+      "Illustration"
+    ],
+    "summary": "Packaging and visual identity for Uncle Moo’s Bonjour Shake, a series of milkshakes where each flavour carries the essence of a different city.",
+    "cover": "/assets/work/uncle-moo/01-1.jpg",
+    "card_image": "/assets/work/uncle-moo/01-1.jpg",
+    "tools": "Photoshop, Illustrator",
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "Overview",
+        "title": "A milkshake for every city",
+        "body": [
+          "The Bonjour Shake series gives each flavour the character of a city. The identity and packaging had to hold together as one brand while letting every bottle tell its own place."
+        ],
+        "longform": [
+          "/assets/work/uncle-moo/01-1.jpg",
+          "/assets/work/uncle-moo/01-2.jpg",
+          "/assets/work/uncle-moo/01-3.jpg",
+          "/assets/work/uncle-moo/01-4.jpg",
+          "/assets/work/uncle-moo/01-5.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "typo-book",
+    "name": "The Typo Book",
+    "client": "College project",
+    "years": "2016",
+    "role": "Editorial designer",
+    "tags": [
+      "Editorial",
+      "Typography",
+      "Print"
+    ],
+    "summary": "Editorial design for The Typo Book, a study on typography, made to spread the importance and understanding of type.",
+    "cover": "/assets/work/typo-book/01.jpg",
+    "card_image": "/assets/work/typo-book/02.jpg",
+    "tools": "InDesign, Illustrator, Photoshop",
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "Overview",
+        "title": "A study on typography",
+        "body": [
+          "A publication design project: a book on typography, designed to spread its importance and understanding."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/typo-book/01.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/typo-book/02.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/typo-book/03.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/typo-book/04.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/typo-book/05.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/typo-book/06.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/typo-book/07.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/typo-book/08.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/typo-book/09.jpg",
+            "caption": ""
+          }
+        ],
+        "layout": "grid"
+      }
+    ]
+  },
+  {
+    "slug": "verbatim",
+    "name": "VERBATIM, Vol. 1",
+    "client": "Personal project",
+    "years": "2017",
+    "role": "Illustrator and art director",
+    "tags": [
+      "Illustration",
+      "Poster",
+      "Music"
+    ],
+    "summary": "A tribute to music bands: an illustrated poster series, one band at a time.",
+    "cover": "/assets/work/verbatim/01.jpg",
+    "card_image": "/assets/work/verbatim/01.jpg",
+    "tools": "Illustrator, Photoshop",
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "Overview",
+        "title": "A tribute to music bands",
+        "body": [
+          "Volume one of an illustrated series: each poster distils a band into a single image."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/verbatim/01.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/verbatim/02.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/verbatim/03.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/verbatim/04.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/verbatim/05.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/verbatim/06.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/verbatim/07.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/verbatim/08.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/verbatim/09.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/verbatim/10.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/verbatim/11.jpg",
+            "caption": ""
+          }
+        ],
+        "layout": "grid"
+      }
+    ]
+  },
+  {
+    "slug": "dissecting-design",
+    "name": "Dissecting Design",
+    "client": "Personal project",
+    "years": "2017",
+    "role": "Illustrator and art director",
+    "tags": [
+      "Illustration",
+      "Poster",
+      "Portraits"
+    ],
+    "summary": "An illustrated poster series of portraits of designers, each paired with a short profile.",
+    "cover": "/assets/work/dissecting-design/01.jpg",
+    "card_image": "/assets/work/dissecting-design/01.jpg",
+    "tools": "Photoshop, Illustrator",
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "Overview",
+        "title": "Portraits of designers",
+        "body": [
+          "A series of posters: a portrait of a designer, with their profile set in type around it."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/dissecting-design/01.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/dissecting-design/02.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/dissecting-design/03.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/dissecting-design/04.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/dissecting-design/05.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/dissecting-design/06.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/dissecting-design/07.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/dissecting-design/08.jpg",
+            "caption": ""
+          }
+        ],
+        "layout": "grid"
+      }
+    ]
+  },
+  {
+    "slug": "save-the-earth",
+    "name": "Save the Earth",
+    "client": "Personal project",
+    "years": "2016",
+    "role": "Graphic designer",
+    "tags": [
+      "Advertising",
+      "Poster",
+      "Environment"
+    ],
+    "summary": "Two posters on deforestation: one with a direct message, one with a sarcastic one.",
+    "cover": "/assets/work/save-the-earth/01.jpg",
+    "card_image": "/assets/work/save-the-earth/01.jpg",
+    "tools": "Photoshop",
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "Overview",
+        "title": "Two ways to say the same thing",
+        "body": [
+          "The same message about deforestation, said twice: once directly, once with sarcasm."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/save-the-earth/01.jpg",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/save-the-earth/02.jpg",
+            "caption": ""
+          }
+        ],
+        "layout": "grid"
+      }
+    ]
+  },
+  {
+    "slug": "india-post",
+    "name": "India Post Campaign",
+    "client": "Campaign concept",
+    "years": "2016",
+    "role": "Graphic designer and illustrator",
+    "tags": [
+      "Advertising",
+      "Poster",
+      "Illustration"
+    ],
+    "summary": "A poster campaign for India Post.",
+    "cover": "/assets/work/india-post/01.gif",
+    "card_image": "/assets/work/india-post/01.gif",
+    "tools": "Photoshop, Illustrator",
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "Overview",
+        "title": "A poster campaign for India Post",
+        "body": [
+          "A series of three illustrated posters for India Post."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/india-post/01.gif",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/india-post/02.gif",
+            "caption": ""
+          },
+          {
+            "src": "/assets/work/india-post/03.gif",
+            "caption": ""
+          }
+        ],
+        "layout": "grid3"
+      }
+    ]
   }
 ]

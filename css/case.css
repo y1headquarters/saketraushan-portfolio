@@ -500,3 +500,13 @@ h1 { font-weight: 700; letter-spacing: -.035em; }
 .em-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .em-open { display: inline-block; margin-top: 10px; font-size: 13.5px; font-weight: 500; color: var(--ink); }
 @media (max-width: 560px) { .em-frame { aspect-ratio: 3 / 4; } }
+
+/* v11: grid galleries + longform boards */
+.gallery.grid, .gallery.grid3 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; overflow: visible; }
+.gallery.grid3 { grid-template-columns: repeat(3, 1fr); }
+.gallery.grid figure, .gallery.grid3 figure { width: auto; }
+.gal-wrap .gallery.grid, .gal-wrap .gallery.grid3 { cursor: default; }
+.longform { margin: 0 0 30px; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); line-height: 0; }
+.longform img { display: block; width: 100%; height: auto; }
+@media (max-width: 560px) { .gallery.grid3 { grid-template-columns: 1fr 1fr; } }
+.chapter .links { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 30px; } .chapter .links .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; background: #000; color: #fff; font-size: 14px; font-weight: 500; text-decoration: none; }
