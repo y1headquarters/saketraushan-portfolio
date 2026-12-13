@@ -494,3 +494,9 @@ h1 { font-weight: 700; letter-spacing: -.035em; }
 .viz-snapshots dl { margin: 0; font-size: 12.5px; line-height: 17px; } .viz-snapshots dt { font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-top: 6px; } .viz-snapshots dd { margin: 0; color: var(--ink-2); }
 @media (max-width: 900px) { .viz-snapshots ul { grid-template-columns: 1fr 1fr; } .bd-groups { grid-template-columns: 1fr; } }
 @media (max-width: 560px) { .bd-group ul { grid-template-columns: 1fr; } .bd-prompt ol { columns: 1; } }
+
+/* v10: interactive embed (Figma) */
+.em-frame { position: relative; aspect-ratio: 16 / 11; border-radius: 12px; overflow: hidden; border: 1px solid var(--line); background: #f3f3f3; }
+.em-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.em-open { display: inline-block; margin-top: 10px; font-size: 13.5px; font-weight: 500; color: var(--ink); }
+@media (max-width: 560px) { .em-frame { aspect-ratio: 3 / 4; } }

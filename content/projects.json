@@ -2921,6 +2921,23 @@
         ]
       },
       {
+        "id": "figma",
+        "heading": "Design file",
+        "title": "Explore the design file",
+        "body": [
+          "The working Figma file behind this project: flows, screens and components. Drag to pan, and scroll or pinch to zoom."
+        ],
+        "viz": [
+          {
+            "type": "embed",
+            "title": "Customer purchase and account experience, Figma file",
+            "src": "https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/design/thi47KPbQJxINMOMnHi7n6/Rausco-Americas-Corporation",
+            "open": "https://www.figma.com/design/thi47KPbQJxINMOMnHi7n6/Rausco-Americas-Corporation",
+            "caption": "Live Figma file. Use the Figma controls to move between pages."
+          }
+        ]
+      },
+      {
         "id": "outcome",
         "heading": "Impact",
         "body": [

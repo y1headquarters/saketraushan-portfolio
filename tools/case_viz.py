@@ -287,6 +287,16 @@ def snapshots(b):
     return _fig("snapshots", f"<ul>{cards}</ul>", b.get("caption"))
 
 
+def embed(b):
+    """An interactive embed (e.g. a Figma file), lazy-loaded, with a link to open it full screen."""
+    src = b["src"]
+    ok = src.startswith("https://www.figma.com/embed")
+    if not ok:
+        raise ValueError("embed: only Figma embeds are allowed")
+    link = f'<a class="em-open" href="{e(b["open"])}" target="_blank" rel="noopener">Open in Figma ↗</a>' if b.get("open") else ""
+    return _fig("embed", f'<div class="em-frame"><iframe src="{e(src)}" title="{e(b.get("title", "Design file"))}" loading="lazy" allowfullscreen></iframe></div>{link}', b.get("caption"))
+
+
 def render(blocks):
     return "".join(globals()[b["type"]](b) for b in (blocks or []))
 
