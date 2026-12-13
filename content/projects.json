@@ -3989,5 +3989,66 @@
         "layout": "wide"
       }
     ]
+  },
+  {
+    "slug": "dhl",
+    "name": "DHL: business process models",
+    "client": "DHL (at Nagarro)",
+    "years": null,
+    "role": "Designer; information design and illustration",
+    "tags": [
+      "Logistics",
+      "Poster",
+      "Information design"
+    ],
+    "summary": "Two large-format posters mapping how a parcel moves through DHL’s domestic and international business processes, from a customer preparing a shipment to last-mile delivery, with the system behind every step.",
+    "cover": "/assets/work/dhl/domestic.jpg",
+    "card_image": "/assets/work/dhl/domestic.jpg",
+    "tools": "Illustrator, Photoshop",
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "Overview",
+        "title": "A whole process on one wall",
+        "body": [
+          "A shipment passes through many hands and many systems. These posters put the whole journey on one wall, so teams could see where their work sits and which system supports each step.",
+          "Each poster follows the parcel along an isometric road: the customer prepares the shipment, pickup, mail item processing, inter-terminal transport, sorting, outbound transport and last-mile delivery. Every stage lists its tasks and the tools behind them, colour-coded by system."
+        ],
+        "cards": [
+          {
+            "label": "Format",
+            "text": "Two large-format posters"
+          },
+          {
+            "label": "Domestic model",
+            "text": "Six stages, with last-mile delivery by the postal partner"
+          },
+          {
+            "label": "International model",
+            "text": "The same journey, adding inter-terminal transport by air or ground"
+          },
+          {
+            "label": "Style",
+            "text": "Isometric illustration in DHL yellow and red"
+          }
+        ]
+      },
+      {
+        "id": "posters",
+        "heading": "Posters",
+        "title": "Domestic and international",
+        "images": [
+          {
+            "src": "/assets/work/dhl/domestic.jpg",
+            "caption": "Domestic business process model"
+          },
+          {
+            "src": "/assets/work/dhl/international.jpg",
+            "caption": "International business process model"
+          }
+        ],
+        "layout": "wide"
+      }
+    ]
   }
 ]
