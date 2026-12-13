@@ -3910,5 +3910,84 @@
         "layout": "grid3"
       }
     ]
+  },
+  {
+    "slug": "ttx",
+    "name": "TTX × Nagarro: workshop booklet",
+    "client": "TTX (at Nagarro)",
+    "years": "2017",
+    "role": "Designer; editorial and information design",
+    "tags": [
+      "Editorial",
+      "Print",
+      "Information design"
+    ],
+    "summary": "The workshop agenda booklet for TTX’s visit to Nagarro in India, 18–22 March 2017: one printed piece that introduced Nagarro, framed TTX’s strategic objectives, and showed where Nagarro’s capabilities fit.",
+    "cover": "/assets/work/ttx/01.jpg",
+    "card_image": "/assets/work/ttx/01.jpg",
+    "tools": "InDesign, Illustrator, Photoshop",
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "Overview",
+        "title": "A booklet for a client visit",
+        "body": [
+          "When TTX visited Nagarro in India for a week of workshops, every attendee got this booklet: the agenda, who Nagarro is and how it works, and the conversation the week was built around.",
+          "The heart of it is one spread: TTX’s strategic objectives on one side, Nagarro’s matching capabilities on the other, joined by a single diagram."
+        ],
+        "cards": [
+          {
+            "label": "Occasion",
+            "text": "TTX visit to Nagarro, India, 18–22 March 2017"
+          },
+          {
+            "label": "Format",
+            "text": "Square printed booklet"
+          },
+          {
+            "label": "Key spread",
+            "text": "TTX’s objectives mapped to Nagarro’s capabilities"
+          },
+          {
+            "label": "Also inside",
+            "text": "Culture, success stories, offices worldwide"
+          }
+        ],
+        "images": [
+          {
+            "src": "/assets/work/ttx/01.jpg",
+            "caption": "Cover"
+          },
+          {
+            "src": "/assets/work/ttx/05.jpg",
+            "caption": "About Nagarro and the cover, open flat"
+          }
+        ],
+        "layout": "wide"
+      },
+      {
+        "id": "spreads",
+        "heading": "Spreads",
+        "title": "Inside the booklet",
+        "body": [
+          "Strategic objectives, safety, data, digital services, operational excellence and the reliability of critical systems, are set in a single colour-coded arc, so each one could be pointed at in the room."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/ttx/03.jpg",
+            "caption": "Objectives and matching capabilities"
+          },
+          {
+            "src": "/assets/work/ttx/02.jpg",
+            "caption": "Culture and philosophy"
+          },
+          {
+            "src": "/assets/work/ttx/04.jpg",
+            "caption": "Success stories"
+          }
+        ],
+        "layout": "wide"
+      }
+    ]
   }
 ]
