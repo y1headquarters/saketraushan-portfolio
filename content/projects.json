@@ -2954,6 +2954,240 @@
     "card_image": "/assets/work/customer-purchase-account/home-card.webp"
   },
   {
+    "slug": "dehaat",
+    "name": "DeHaat: a home for India’s agri-evolution",
+    "client": "DeHaat · Green Agrevolution (freelance)",
+    "years": "2025–2026",
+    "role": "Freelance designer; UX, UI and Webflow build",
+    "tags": [
+      "Agritech",
+      "Web design",
+      "Webflow"
+    ],
+    "summary": "A corporate website for Green Agrevolution, DeHaat’s parent company, done freelance alongside building Y1: one place that explains a full-stack agritech platform, its six businesses and five brands, to farmers, partners, investors and future hires.",
+    "metric": {
+      "value": "1.8Mn",
+      "caption": "active farmers in the network the site speaks for"
+    },
+    "cover": "/assets/work/dehaat/page-our-company.jpg",
+    "card_image": "/assets/work/dehaat/home-1.jpg",
+    "tools": "Webflow",
+    "sections": [
+      {
+        "id": "overview",
+        "heading": "Overview",
+        "title": "Driving India’s agri-evolution",
+        "body": [
+          "DeHaat runs a full-stack agritech platform: inputs, crop advice, credit, insurance and market access for farmers, plus consumer, supply-chain and export brands. The parent company needed one website that made all of that legible at a glance.",
+          "I took it freelance from March 2025 to 2026, in parallel with building Y1, and designed and built the site end to end in Webflow."
+        ],
+        "cards": [
+          {
+            "label": "Client",
+            "text": "Green Agrevolution, DeHaat’s parent company"
+          },
+          {
+            "label": "Audiences",
+            "text": "Farmers, agri-businesses, investors, partners and candidates"
+          },
+          {
+            "label": "Scope",
+            "text": "Information architecture, UX, UI, responsive build in Webflow"
+          },
+          {
+            "label": "Timeline",
+            "text": "March 2025 – 2026, alongside Y1"
+          }
+        ],
+        "stats": [
+          {
+            "value": "1.8Mn",
+            "caption": "active farmer network"
+          },
+          {
+            "value": "11,000+",
+            "caption": "agri-businesses"
+          },
+          {
+            "value": "26,320",
+            "caption": "product orders a month"
+          },
+          {
+            "value": "95%",
+            "caption": "happy farmers"
+          }
+        ]
+      },
+      {
+        "id": "ia",
+        "heading": "Information architecture",
+        "title": "Many businesses, one clear map",
+        "body": [
+          "The challenge was breadth. The site had to explain six businesses and five brands without turning into a directory, so the structure leads with what DeHaat does for farmers, then branches into each business and brand."
+        ],
+        "viz": [
+          {
+            "type": "tree",
+            "caption": "The site map.",
+            "nodes": [
+              {
+                "name": "DeHaat",
+                "note": "home",
+                "children": [
+                  {
+                    "name": "Our company",
+                    "note": "story, founders, scale",
+                    "children": [
+                      {
+                        "name": "Culture",
+                        "note": "values and leadership"
+                      },
+                      {
+                        "name": "Investors",
+                        "note": "network and investor relations"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Businesses",
+                    "children": [
+                      {
+                        "name": "Farmer support services"
+                      },
+                      {
+                        "name": "Agri-biologicals"
+                      },
+                      {
+                        "name": "Farm intelligence"
+                      },
+                      {
+                        "name": "Agri commodities & market linkages"
+                      },
+                      {
+                        "name": "Dairy input"
+                      },
+                      {
+                        "name": "Seeds"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Brands",
+                    "note": "D2C food, B2B supply chain, fresh-produce export, fruit export, processed food"
+                  },
+                  {
+                    "name": "Blog",
+                    "note": "news and stories"
+                  },
+                  {
+                    "name": "Careers"
+                  },
+                  {
+                    "name": "Contact"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "homepage",
+        "heading": "Homepage",
+        "title": "The homepage, top to bottom",
+        "list": [
+          "A clear promise first: Driving India’s Agri Evolution, rooted in relationships and built for farmers.",
+          "Businesses as a visual grid, each with its own photograph, so a visitor finds their area in one scan.",
+          "Brands explained in a sentence each, from the D2C food brand to the export businesses.",
+          "Proof in numbers: farmers, agri-businesses, monthly orders and satisfaction.",
+          "The brand film with the actor Pankaj Tripathi, and the latest news, before a footer that lists every app."
+        ],
+        "longform": [
+          "/assets/work/dehaat/home-1.jpg",
+          "/assets/work/dehaat/home-2.jpg",
+          "/assets/work/dehaat/home-3.jpg"
+        ]
+      },
+      {
+        "id": "pages",
+        "heading": "Inner pages",
+        "title": "One system across every page",
+        "body": [
+          "Every page uses the same dark-green hero, a single call to action and the same type and spacing, so the company, its culture, each business, investors and careers feel like one organisation."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/dehaat/page-our-company.jpg",
+            "caption": "Our company"
+          },
+          {
+            "src": "/assets/work/dehaat/page-culture.jpg",
+            "caption": "Culture"
+          },
+          {
+            "src": "/assets/work/dehaat/page-farmer-support-services.jpg",
+            "caption": "A business page"
+          },
+          {
+            "src": "/assets/work/dehaat/page-biologicals.jpg",
+            "caption": "Agri-biologicals"
+          },
+          {
+            "src": "/assets/work/dehaat/page-farm-intelligence.jpg",
+            "caption": "Farm intelligence"
+          },
+          {
+            "src": "/assets/work/dehaat/page-seeds.jpg",
+            "caption": "Seeds"
+          },
+          {
+            "src": "/assets/work/dehaat/page-network-and-investor-relations.jpg",
+            "caption": "Investors"
+          },
+          {
+            "src": "/assets/work/dehaat/page-careers.jpg",
+            "caption": "Careers"
+          },
+          {
+            "src": "/assets/work/dehaat/page-blog.jpg",
+            "caption": "Blog"
+          },
+          {
+            "src": "/assets/work/dehaat/page-contact.jpg",
+            "caption": "Contact"
+          }
+        ],
+        "layout": "grid"
+      },
+      {
+        "id": "mobile",
+        "heading": "Mobile",
+        "title": "Built for the phone first",
+        "body": [
+          "Every section reflows into a single column on phones, keeping the same hierarchy and calls to action."
+        ],
+        "images": [
+          {
+            "src": "/assets/work/dehaat/mobile-home.jpg",
+            "caption": "Home"
+          },
+          {
+            "src": "/assets/work/dehaat/mobile-our-company.jpg",
+            "caption": "Our company"
+          },
+          {
+            "src": "/assets/work/dehaat/mobile-farmer-support-services.jpg",
+            "caption": "A business page"
+          },
+          {
+            "src": "/assets/work/dehaat/mobile-careers.jpg",
+            "caption": "Careers"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "slug": "compounding-blueprint",
     "name": "The Compounding Blueprint",
     "client": "Author · Notion Press",

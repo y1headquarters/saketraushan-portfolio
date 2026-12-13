@@ -14,11 +14,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import case_viz  # noqa: E402  research charts + UX diagrams (section "viz" blocks)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ORDER = ["raushco", "compounding-blueprint", "car-subscription", "contactless-retail", "customer-purchase-account", "tizen-community-forum",
+ORDER = ["raushco", "compounding-blueprint", "dehaat", "car-subscription", "contactless-retail", "customer-purchase-account", "tizen-community-forum",
          "tctd-iit-bombay", "broadcast-media", "ayurvedachary", "uncle-moo", "typo-book", "verbatim", "dissecting-design", "save-the-earth", "india-post"]
 SHORT = {"raushco": "Y1 Money → Raushco", "car-subscription": "Maruti Suzuki Subscribe",
          "contactless-retail": "Max & Lifestyle Buddy", "customer-purchase-account": "Customer Purchase & Account",
-         "compounding-blueprint": "The Compounding Blueprint", "tizen-community-forum": "Samsung · TIZEN Forum", "tctd-iit-bombay": "TCTD, IIT Bombay",
+         "compounding-blueprint": "The Compounding Blueprint", "dehaat": "DeHaat", "tizen-community-forum": "Samsung · TIZEN Forum", "tctd-iit-bombay": "TCTD, IIT Bombay",
          "broadcast-media": "Broadcast Media", "ayurvedachary": "Ayurvedachary", "uncle-moo": "Uncle Moo", "typo-book": "The Typo Book",
          "verbatim": "VERBATIM", "dissecting-design": "Dissecting Design", "save-the-earth": "Save the Earth", "india-post": "India Post"}
 SITE = "https://saketraushan.com"
