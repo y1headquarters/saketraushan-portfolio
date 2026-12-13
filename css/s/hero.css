@@ -31,7 +31,7 @@
 .tun__brand, .tun__role { color: var(--ink); transition: color .4s var(--ease-in-out); }
 .tun--dark :is(.tun__brand, .tun__role), :is(.tun__brand, .tun__role).is-light { color: var(--n0); }
 :is(.tun__brand, .tun__role).is-ink { color: var(--ink); }
-.tun__tpl { pointer-events: auto; margin-left: 10px; display: inline-flex; align-items: center; gap: 7px; padding: 7px 13px; border: 1.5px solid currentColor; border-radius: 10px; line-height: 1; transition: background-color .3s var(--ease-out), color .3s var(--ease-out); }
+.tun__tpl { pointer-events: auto; margin-left: 10px; display: inline-flex; align-items: center; gap: 5px; padding: 7px 12px; border: 1.25px solid currentColor; border-radius: 8px; line-height: 1; font-weight: 400; transition: background-color .3s var(--ease-out), color .3s var(--ease-out); }
 .tun__tpl-arrow { flex: none; }
 .tun__tpl:hover, .tun__tpl:focus-visible { background-color: color-mix(in srgb, currentColor 8%, transparent); }
 .tun__role { align-items: center; }
